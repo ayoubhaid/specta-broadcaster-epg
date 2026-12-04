@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T08:02:39.000Z",
+  "generatedAt": "2026-12-04T20:53:34.000Z",
   "diagnostic": false,
   "window": {
-    "from": "2026-12-04T06:02:39.000Z",
-    "to": "2026-12-06T00:02:39.000Z",
+    "from": "2026-12-04T18:53:34.000Z",
+    "to": "2026-12-06T12:53:34.000Z",
     "maxPerChannel": 80
   },
   "totals": {
     "channels": 197,
-    "programmes": 7683
+    "programmes": 7471
   },
   "providers": [
     {
@@ -34,9 +34,9 @@
       "providerName": "beIN SPORTS France",
       "file": "data/source-feeds/bein_fr.json",
       "channels": 10,
-      "programmes": 545,
+      "programmes": 544,
       "publishedChannels": 9,
-      "publishedProgrammes": 429,
+      "publishedProgrammes": 428,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -52,16 +52,16 @@
       "providerName": "beIN SPORTS MENA",
       "file": "data/source-feeds/bein_mena.json",
       "channels": 40,
-      "programmes": 2503,
+      "programmes": 2554,
       "publishedChannels": 30,
-      "publishedProgrammes": 1666,
+      "publishedProgrammes": 1715,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
         "title": 0,
         "time": 0,
         "range": 0,
-        "duration": 2
+        "duration": 1
       },
       "error": null
     },
@@ -70,9 +70,9 @@
       "providerName": "beIN SPORTS US",
       "file": "data/source-feeds/bein_us.json",
       "channels": 13,
-      "programmes": 1020,
+      "programmes": 1022,
       "publishedChannels": 6,
-      "publishedProgrammes": 325,
+      "publishedProgrammes": 327,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -88,9 +88,9 @@
       "providerName": "CANAL+ France",
       "file": "data/review/canalplus_fr_unclassified.json",
       "channels": 6,
-      "programmes": 201,
+      "programmes": 203,
       "publishedChannels": 6,
-      "publishedProgrammes": 201,
+      "publishedProgrammes": 203,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -106,9 +106,9 @@
       "providerName": "DAZN",
       "file": "data/review/dazn_unclassified.json",
       "channels": 83,
-      "programmes": 6755,
+      "programmes": 5763,
       "publishedChannels": 11,
-      "publishedProgrammes": 555,
+      "publishedProgrammes": 437,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -124,9 +124,9 @@
       "providerName": "elCinema Arabic TV Guide",
       "file": "data/review/elcinema_ar_unclassified.json",
       "channels": 94,
-      "programmes": 3337,
+      "programmes": 3193,
       "publishedChannels": 17,
-      "publishedProgrammes": 686,
+      "publishedProgrammes": 634,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -178,9 +178,9 @@
       "providerName": "Sky Sports UK",
       "file": "data/review/sky_uk_unclassified.json",
       "channels": 21,
-      "programmes": 2697,
+      "programmes": 2689,
       "publishedChannels": 21,
-      "publishedProgrammes": 2697,
+      "publishedProgrammes": 2689,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -196,9 +196,9 @@
       "providerName": "SNRT Morocco",
       "file": "data/source-feeds/snrt_ma.json",
       "channels": 7,
-      "programmes": 1845,
+      "programmes": 1919,
       "publishedChannels": 7,
-      "publishedProgrammes": 1815,
+      "publishedProgrammes": 1889,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -214,7 +214,7 @@
       "providerName": "SuperSport",
       "file": "data/review/supersport_unclassified.json",
       "channels": 64,
-      "programmes": 8181,
+      "programmes": 8183,
       "publishedChannels": 17,
       "publishedProgrammes": 2588,
       "autoResolved": 0,
@@ -2298,30 +2298,23 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1323",
+        "key": "elcinema:1317",
         "provider": "elcinema",
-        "name": "BEIN MOVIES ACTION",
+        "name": "Oman",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1390",
+        "key": "elcinema:1213",
         "provider": "elcinema",
-        "name": "OSN TV Yahala Bil Arabi",
+        "name": "OSN TV Movies Premiere",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1392",
+        "key": "elcinema:1391",
         "provider": "elcinema",
-        "name": "OSN TV Movies Family",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1329",
-        "provider": "elcinema",
-        "name": "Star World",
+        "name": "OSN TV Movies Hollywood",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2333,30 +2326,30 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1176",
+        "key": "elcinema:1330",
         "provider": "elcinema",
-        "name": "Cima",
+        "name": "Star Action",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1211",
+        "key": "elcinema:1405",
         "provider": "elcinema",
-        "name": "OSN TV Movies Action",
+        "name": "One Drama",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1324",
+        "key": "elcinema:1216",
         "provider": "elcinema",
-        "name": "BEIN MOVIES DRAMA",
+        "name": "Al Jadeed TV",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1198",
+        "key": "elcinema:1390",
         "provider": "elcinema",
-        "name": "CBC",
+        "name": "OSN TV Yahala Bil Arabi",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2385,13 +2378,6 @@
         "key": "elcinema:1136",
         "provider": "elcinema",
         "name": "Abu Dhabi TV",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1317",
-        "provider": "elcinema",
-        "name": "Oman",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2508,13 +2494,6 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1391",
-        "provider": "elcinema",
-        "name": "OSN TV Movies Hollywood",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1383",
         "provider": "elcinema",
         "name": "WTV",
@@ -2529,16 +2508,16 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1213",
+        "key": "elcinema:1134",
         "provider": "elcinema",
-        "name": "OSN TV Movies Premiere",
+        "name": "ON Drama",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1134",
+        "key": "elcinema:1323",
         "provider": "elcinema",
-        "name": "ON Drama",
+        "name": "BEIN MOVIES ACTION",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2564,9 +2543,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1216",
+        "key": "elcinema:1324",
         "provider": "elcinema",
-        "name": "Al Jadeed TV",
+        "name": "BEIN MOVIES DRAMA",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2613,9 +2592,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1405",
+        "key": "elcinema:1392",
         "provider": "elcinema",
-        "name": "One Drama",
+        "name": "OSN TV Movies Family",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2637,6 +2616,13 @@
         "key": "elcinema:1156",
         "provider": "elcinema",
         "name": "Nile Drama",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1198",
+        "provider": "elcinema",
+        "name": "CBC",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2669,9 +2655,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1330",
+        "key": "elcinema:1329",
         "provider": "elcinema",
-        "name": "Star Action",
+        "name": "Star World",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2718,6 +2704,13 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1176",
+        "provider": "elcinema",
+        "name": "Cima",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1290",
         "provider": "elcinema",
         "name": "DMC",
@@ -2742,6 +2735,13 @@
         "key": "elcinema:1298",
         "provider": "elcinema",
         "name": "Amman",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1211",
+        "provider": "elcinema",
+        "name": "OSN TV Movies Action",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4637,6 +4637,6 @@
     "title": 0,
     "time": 0,
     "range": 0,
-    "duration": 32
+    "duration": 31
   }
 }

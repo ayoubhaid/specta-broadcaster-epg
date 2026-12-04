@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "fr-fr",
   "timezone": "UTC",
-  "generatedAt": "2026-12-04T07:56:37.768Z",
+  "generatedAt": "2026-12-04T20:48:48.079Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 10,
-    "programmesFound": 545,
+    "programmesFound": 544,
     "successfulRequests": 50,
     "failedRequests": 0
   },
@@ -468,12 +468,22 @@
           "source": "bein_fr"
         },
         {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796396400000:salon vip",
-          "title": "Salon VIP",
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796396400000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
           "description": "",
           "start": "2026-12-04T15:00:00.000Z",
-          "end": "2026-12-04T15:30:00.000Z",
+          "end": "2026-12-04T15:15:00.000Z",
           "startEpochSeconds": 1796396400,
+          "endEpochSeconds": 1796397300,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796397300000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-04T15:15:00.000Z",
+          "end": "2026-12-04T15:30:00.000Z",
+          "startEpochSeconds": 1796397300,
           "endEpochSeconds": 1796398200,
           "source": "bein_fr"
         },
@@ -748,22 +758,12 @@
           "source": "bein_fr"
         },
         {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796487300000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-05T16:15:00.000Z",
-          "end": "2026-12-05T16:30:00.000Z",
-          "startEpochSeconds": 1796487300,
-          "endEpochSeconds": 1796488200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796488200000:handball : avant-match",
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1796487300000:handball : avant-match",
           "title": "Handball : avant-match",
           "description": "",
-          "start": "2026-12-05T16:30:00.000Z",
+          "start": "2026-12-05T16:15:00.000Z",
           "end": "2026-12-05T17:00:00.000Z",
-          "startEpochSeconds": 1796488200,
+          "startEpochSeconds": 1796487300,
           "endEpochSeconds": 1796490000,
           "source": "bein_fr"
         },
@@ -3507,18 +3507,8 @@
           "title": "This is Paris",
           "description": "",
           "start": "2026-12-04T11:30:00.000Z",
-          "end": "2026-12-04T12:00:00.000Z",
-          "startEpochSeconds": 1796383800,
-          "endEpochSeconds": 1796385600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1796385600000:a point",
-          "title": "A point",
-          "description": "",
-          "start": "2026-12-04T12:00:00.000Z",
           "end": "2026-12-04T13:00:00.000Z",
-          "startEpochSeconds": 1796385600,
+          "startEpochSeconds": 1796383800,
           "endEpochSeconds": 1796389200,
           "source": "bein_fr"
         },

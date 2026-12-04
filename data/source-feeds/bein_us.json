@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-us",
   "timezone": "UTC",
-  "generatedAt": "2026-12-04T07:57:42.936Z",
+  "generatedAt": "2026-12-04T20:49:46.439Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 13,
-    "programmesFound": 1020,
+    "programmesFound": 1022,
     "successfulRequests": 65,
     "failedRequests": 0
   },
@@ -2464,7 +2464,7 @@
         {
           "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796536800000:premier padel",
           "title": "Premier Padel",
-          "description": "México, Final Femenina",
+          "description": "México, final femenina",
           "start": "2026-12-06T06:00:00.000Z",
           "end": "2026-12-06T08:00:00.000Z",
           "startEpochSeconds": 1796536800,
@@ -2864,7 +2864,7 @@
         {
           "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796659200000:premier padel",
           "title": "Premier Padel",
-          "description": "México, Final Femenina",
+          "description": "México, final femenina",
           "start": "2026-12-07T16:00:00.000Z",
           "end": "2026-12-07T17:55:00.000Z",
           "startEpochSeconds": 1796659200,
@@ -5485,7 +5485,7 @@
         {
           "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796536800000:premier padel",
           "title": "Premier Padel",
-          "description": "México, Final Femenina",
+          "description": "México, final femenina",
           "start": "2026-12-06T06:00:00.000Z",
           "end": "2026-12-06T08:00:00.000Z",
           "startEpochSeconds": 1796536800,
@@ -5885,7 +5885,7 @@
         {
           "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796659200000:premier padel",
           "title": "Premier Padel",
-          "description": "México, Final Femenina",
+          "description": "México, final femenina",
           "start": "2026-12-07T16:00:00.000Z",
           "end": "2026-12-07T17:55:00.000Z",
           "startEpochSeconds": 1796659200,
@@ -6302,7 +6302,7 @@
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796367600000:premier padel",
           "title": "Premier Padel",
-          "description": "México, Final Femenina",
+          "description": "México, final femenina",
           "start": "2026-12-04T07:00:00.000Z",
           "end": "2026-12-04T09:00:00.000Z",
           "startEpochSeconds": 1796367600,
@@ -9235,8 +9235,18 @@
           "title": "Taekwondo",
           "description": "World Finals: Astana, Men's U58 kg",
           "start": "2026-12-08T01:00:00.000Z",
-          "end": "2026-12-08T02:00:00.000Z",
+          "end": "2026-12-08T01:30:00.000Z",
           "startEpochSeconds": 1796691600,
+          "endEpochSeconds": 1796693400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796693400000:taekwondo",
+          "title": "Taekwondo",
+          "description": "World Finals: Men's U80 kg",
+          "start": "2026-12-08T01:30:00.000Z",
+          "end": "2026-12-08T02:00:00.000Z",
+          "startEpochSeconds": 1796693400,
           "endEpochSeconds": 1796695200,
           "source": "bein_us"
         },
@@ -9275,8 +9285,18 @@
           "title": "Taekwondo",
           "description": "World Finals: Astana, Men's U58 kg",
           "start": "2026-12-08T06:00:00.000Z",
-          "end": "2026-12-08T07:00:00.000Z",
+          "end": "2026-12-08T06:30:00.000Z",
           "startEpochSeconds": 1796709600,
+          "endEpochSeconds": 1796711400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796711400000:taekwondo",
+          "title": "Taekwondo",
+          "description": "World Finals: Men's U80 kg",
+          "start": "2026-12-08T06:30:00.000Z",
+          "end": "2026-12-08T07:00:00.000Z",
+          "startEpochSeconds": 1796711400,
           "endEpochSeconds": 1796713200,
           "source": "bein_us"
         },
