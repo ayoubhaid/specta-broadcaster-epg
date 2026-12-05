@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T07:46:20.000Z",
+  "generatedAt": "2026-12-05T20:33:25.000Z",
   "diagnostic": false,
   "window": {
-    "from": "2026-12-05T05:46:20.000Z",
-    "to": "2026-12-06T23:46:20.000Z",
+    "from": "2026-12-05T18:33:25.000Z",
+    "to": "2026-12-07T12:33:25.000Z",
     "maxPerChannel": 80
   },
   "totals": {
     "channels": 197,
-    "programmes": 7692
+    "programmes": 7506
   },
   "providers": [
     {
@@ -52,16 +52,16 @@
       "providerName": "beIN SPORTS MENA",
       "file": "data/source-feeds/bein_mena.json",
       "channels": 40,
-      "programmes": 2507,
+      "programmes": 2548,
       "publishedChannels": 30,
-      "publishedProgrammes": 1668,
+      "publishedProgrammes": 1710,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
         "title": 0,
         "time": 0,
         "range": 0,
-        "duration": 1
+        "duration": 0
       },
       "error": null
     },
@@ -70,9 +70,9 @@
       "providerName": "beIN SPORTS US",
       "file": "data/source-feeds/bein_us.json",
       "channels": 13,
-      "programmes": 1027,
+      "programmes": 1028,
       "publishedChannels": 6,
-      "publishedProgrammes": 328,
+      "publishedProgrammes": 329,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -106,9 +106,9 @@
       "providerName": "DAZN",
       "file": "data/review/dazn_unclassified.json",
       "channels": 83,
-      "programmes": 6830,
+      "programmes": 5702,
       "publishedChannels": 11,
-      "publishedProgrammes": 576,
+      "publishedProgrammes": 495,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -124,9 +124,9 @@
       "providerName": "elCinema Arabic TV Guide",
       "file": "data/review/elcinema_ar_unclassified.json",
       "channels": 93,
-      "programmes": 3014,
+      "programmes": 2661,
       "publishedChannels": 17,
-      "publishedProgrammes": 569,
+      "publishedProgrammes": 494,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -214,9 +214,9 @@
       "providerName": "SuperSport",
       "file": "data/review/supersport_unclassified.json",
       "channels": 64,
-      "programmes": 8172,
+      "programmes": 8173,
       "publishedChannels": 17,
-      "publishedProgrammes": 2582,
+      "publishedProgrammes": 2583,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -2298,6 +2298,48 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1212",
+        "provider": "elcinema",
+        "name": "Star Movies",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1394",
+        "provider": "elcinema",
+        "name": "OSN TV Showcase",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1366",
+        "provider": "elcinema",
+        "name": "Thikrayat Tv",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1312",
+        "provider": "elcinema",
+        "name": "Al Aoula Morocco",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1257",
+        "provider": "elcinema",
+        "name": "OSN TV Comedy",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1393",
+        "provider": "elcinema",
+        "name": "OSN TV One",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1176",
         "provider": "elcinema",
         "name": "Cima",
@@ -2312,44 +2354,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1398",
-        "provider": "elcinema",
-        "name": "Althania",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1223",
-        "provider": "elcinema",
-        "name": "Al Nahar Drama",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1134",
-        "provider": "elcinema",
-        "name": "ON Drama",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1199",
-        "provider": "elcinema",
-        "name": "CBC Drama",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1290",
         "provider": "elcinema",
         "name": "DMC",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1264",
-        "provider": "elcinema",
-        "name": "Al Dafrah",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2385,13 +2392,6 @@
         "key": "elcinema:1317",
         "provider": "elcinema",
         "name": "Oman",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1366",
-        "provider": "elcinema",
-        "name": "Thikrayat Tv",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2466,13 +2466,6 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1312",
-        "provider": "elcinema",
-        "name": "Al Aoula Morocco",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1261",
         "provider": "elcinema",
         "name": "Zee alwan",
@@ -2501,9 +2494,23 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1199",
+        "provider": "elcinema",
+        "name": "CBC Drama",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1213",
         "provider": "elcinema",
         "name": "OSN TV Movies Premiere",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1134",
+        "provider": "elcinema",
+        "name": "ON Drama",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2518,6 +2525,13 @@
         "key": "elcinema:1374",
         "provider": "elcinema",
         "name": "Hadhramaut TV",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1264",
+        "provider": "elcinema",
+        "name": "Al Dafrah",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2550,23 +2564,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1212",
-        "provider": "elcinema",
-        "name": "Star Movies",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1399",
         "provider": "elcinema",
         "name": "MBC Masr Drama",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1394",
-        "provider": "elcinema",
-        "name": "OSN TV Showcase",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2669,6 +2669,13 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1398",
+        "provider": "elcinema",
+        "name": "Althania",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1336",
         "provider": "elcinema",
         "name": "Maspero Zaman",
@@ -2739,13 +2746,6 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1393",
-        "provider": "elcinema",
-        "name": "OSN TV One",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1297",
         "provider": "elcinema",
         "name": "SBC",
@@ -2788,16 +2788,16 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1296",
+        "key": "elcinema:1223",
         "provider": "elcinema",
-        "name": "MTV",
+        "name": "Al Nahar Drama",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1257",
+        "key": "elcinema:1296",
         "provider": "elcinema",
-        "name": "OSN TV Comedy",
+        "name": "MTV",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4630,6 +4630,6 @@
     "title": 0,
     "time": 0,
     "range": 0,
-    "duration": 31
+    "duration": 30
   }
 }
