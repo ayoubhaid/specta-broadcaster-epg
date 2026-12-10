@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-us",
   "timezone": "UTC",
-  "generatedAt": "2026-12-09T20:55:34.059Z",
+  "generatedAt": "2026-12-10T14:29:49.606Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 13,
-    "programmesFound": 1011,
+    "programmesFound": 1001,
     "successfulRequests": 65,
     "failedRequests": 0
   },
@@ -20,66 +20,6 @@
       "name": "beIN SPORTS 7",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "831591C8-DA65-4528-B837-0E5A147887FB:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -339,6 +279,66 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "831591C8-DA65-4528-B837-0E5A147887FB:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -347,66 +347,6 @@
       "name": "BEINS8C",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -656,6 +596,66 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "520D107A-71D4-4CB7-B141-1C6B089A7FFC:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -664,256 +664,6 @@
       "name": "BEINC",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796774400000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T01:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796778000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796778000000:taekwondo",
-          "title": "Taekwondo",
-          "description": "World Finals: Astana, Men's U68 kg",
-          "start": "2026-12-09T01:00:00.000Z",
-          "end": "2026-12-09T02:00:00.000Z",
-          "startEpochSeconds": 1796778000,
-          "endEpochSeconds": 1796781600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796781600000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong, Quarterfinal",
-          "start": "2026-12-09T02:00:00.000Z",
-          "end": "2026-12-09T02:30:00.000Z",
-          "startEpochSeconds": 1796781600,
-          "endEpochSeconds": 1796783400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796783400000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong, Quarterfinal",
-          "start": "2026-12-09T02:30:00.000Z",
-          "end": "2026-12-09T03:01:00.000Z",
-          "startEpochSeconds": 1796783400,
-          "endEpochSeconds": 1796785260,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796785260000:one friday fights 167",
-          "title": "ONE Friday Fights 167",
-          "description": "",
-          "start": "2026-12-09T03:01:00.000Z",
-          "end": "2026-12-09T06:00:00.000Z",
-          "startEpochSeconds": 1796785260,
-          "endEpochSeconds": 1796796000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796796000000:world climbing series",
-          "title": "World Climbing Series",
-          "description": "IFSC World Cup, Koper Lead Men's Final",
-          "start": "2026-12-09T06:00:00.000Z",
-          "end": "2026-12-09T08:00:00.000Z",
-          "startEpochSeconds": 1796796000,
-          "endEpochSeconds": 1796803200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796803200000:outdoor sports show",
-          "title": "Outdoor Sports Show",
-          "description": "",
-          "start": "2026-12-09T08:00:00.000Z",
-          "end": "2026-12-09T08:30:00.000Z",
-          "startEpochSeconds": 1796803200,
-          "endEpochSeconds": 1796805000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796805000000:turkish super lig soccer",
-          "title": "Turkish Super Lig Soccer",
-          "description": "Galatasaray vs. Çaykur Rizespor",
-          "start": "2026-12-09T08:30:00.000Z",
-          "end": "2026-12-09T10:30:00.000Z",
-          "startEpochSeconds": 1796805000,
-          "endEpochSeconds": 1796812200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796812200000:fei ride",
-          "title": "FEI Ride",
-          "description": "",
-          "start": "2026-12-09T10:30:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796812200,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796814000000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796817600000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T13:00:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796821200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796821200000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T13:00:00.000Z",
-          "end": "2026-12-09T14:00:00.000Z",
-          "startEpochSeconds": 1796821200,
-          "endEpochSeconds": 1796824800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796824800000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T14:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796824800,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796828400000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796832000000:fei eventing nations cup",
-          "title": "FEI Eventing Nations Cup",
-          "description": "Episode 5 - Germany",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T16:30:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796833800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796833800000:fei eventing nations cup",
-          "title": "FEI Eventing Nations Cup",
-          "description": "Episode 6 - Great Britain",
-          "start": "2026-12-09T16:30:00.000Z",
-          "end": "2026-12-09T17:00:00.000Z",
-          "startEpochSeconds": 1796833800,
-          "endEpochSeconds": 1796835600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796835600000:gearing up",
-          "title": "Gearing Up",
-          "description": "",
-          "start": "2026-12-09T17:00:00.000Z",
-          "end": "2026-12-09T17:30:00.000Z",
-          "startEpochSeconds": 1796835600,
-          "endEpochSeconds": 1796837400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796837400000:going pro",
-          "title": "Going Pro",
-          "description": "",
-          "start": "2026-12-09T17:30:00.000Z",
-          "end": "2026-12-09T18:00:00.000Z",
-          "startEpochSeconds": 1796837400,
-          "endEpochSeconds": 1796839200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796839200000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2025-26: Istanbul Basaksehir vs. Fenerbahce",
-          "start": "2026-12-09T18:00:00.000Z",
-          "end": "2026-12-09T18:30:00.000Z",
-          "startEpochSeconds": 1796839200,
-          "endEpochSeconds": 1796841000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796841000000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2026-27: Galatasaray vs. Rizespor",
-          "start": "2026-12-09T18:30:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796841000,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796842800000:taekwondo",
-          "title": "Taekwondo",
-          "description": "World Finals: Astana, Men's U68 kg",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796846400000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Hong Kong, Semifinal",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T20:30:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796848200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796848200000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Hong Kong, Semifinal",
-          "start": "2026-12-09T20:30:00.000Z",
-          "end": "2026-12-09T21:00:00.000Z",
-          "startEpochSeconds": 1796848200,
-          "endEpochSeconds": 1796850000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796850000000:world climbing series",
-          "title": "World Climbing Series",
-          "description": "Guiyang Speed Finals",
-          "start": "2026-12-09T21:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796850000,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796857200000:boundless",
-          "title": "Boundless",
-          "description": "",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796860800000:boundless",
           "title": "Boundless",
@@ -1205,8 +955,8 @@
           "source": "bein_us"
         },
         {
-          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796977800000:fútbol turco superliga",
-          "title": "Fútbol Turco Superliga",
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1796977800000:turkish super lig soccer",
+          "title": "Turkish Super Lig Soccer",
           "description": "Istanbul Basaksehir vs. Fenerbahçe",
           "start": "2026-12-11T08:30:00.000Z",
           "end": "2026-12-11T10:30:00.000Z",
@@ -1793,6 +1543,246 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797210000,
           "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797210000000:turkish super league soccer",
+          "title": "Turkish Super League Soccer",
+          "description": "",
+          "start": "2026-12-14T01:00:00.000Z",
+          "end": "2026-12-14T03:00:00.000Z",
+          "startEpochSeconds": 1797210000,
+          "endEpochSeconds": 1797217200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797217200000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T04:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797220800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797220800000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T04:00:00.000Z",
+          "end": "2026-12-14T05:00:00.000Z",
+          "startEpochSeconds": 1797220800,
+          "endEpochSeconds": 1797224400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797224400000:byb xtreme fighting series",
+          "title": "BYB Xtreme Fighting Series",
+          "description": "",
+          "start": "2026-12-14T05:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797224400,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797231600000:byb xtreme fighting series",
+          "title": "BYB Xtreme Fighting Series",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T08:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797235200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797235200000:the knockout room",
+          "title": "The Knockout Room",
+          "description": "",
+          "start": "2026-12-14T08:00:00.000Z",
+          "end": "2026-12-14T08:30:00.000Z",
+          "startEpochSeconds": 1797235200,
+          "endEpochSeconds": 1797237000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797237000000:french ligue 1 soccer",
+          "title": "French Ligue 1 Soccer",
+          "description": "",
+          "start": "2026-12-14T08:30:00.000Z",
+          "end": "2026-12-14T10:30:00.000Z",
+          "startEpochSeconds": 1797237000,
+          "endEpochSeconds": 1797244200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797244200000:the sports rundown",
+          "title": "The Sports Rundown",
+          "description": "",
+          "start": "2026-12-14T10:30:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797244200,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797246000000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797249600000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T13:00:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797253200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797253200000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T13:00:00.000Z",
+          "end": "2026-12-14T14:00:00.000Z",
+          "startEpochSeconds": 1797253200,
+          "endEpochSeconds": 1797256800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797256800000:boundless",
+          "title": "Boundless",
+          "description": "",
+          "start": "2026-12-14T14:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797256800,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797260400000:the sports rundown",
+          "title": "The Sports Rundown",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T15:30:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797262200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797262200000:outdoor sports show",
+          "title": "Outdoor Sports Show",
+          "description": "",
+          "start": "2026-12-14T15:30:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797262200,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797264000000:90 in 30",
+          "title": "90 in 30",
+          "description": "",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T16:30:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797265800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797265800000:ligue 1 show",
+          "title": "Ligue 1 Show",
+          "description": "",
+          "start": "2026-12-14T16:30:00.000Z",
+          "end": "2026-12-14T16:55:00.000Z",
+          "startEpochSeconds": 1797265800,
+          "endEpochSeconds": 1797267300,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797267300000:turkish super league soccer",
+          "title": "Turkish Super League Soccer",
+          "description": "",
+          "start": "2026-12-14T16:55:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797267300,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797274800000:the sports rundown",
+          "title": "The Sports Rundown",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797276600000:the sports rundown",
+          "title": "The Sports Rundown",
+          "description": "",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T20:00:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797278400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797278400000:footvolley",
+          "title": "Footvolley",
+          "description": "",
+          "start": "2026-12-14T20:00:00.000Z",
+          "end": "2026-12-14T21:00:00.000Z",
+          "startEpochSeconds": 1797278400,
+          "endEpochSeconds": 1797282000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797282000000:footvolley",
+          "title": "Footvolley",
+          "description": "",
+          "start": "2026-12-14T21:00:00.000Z",
+          "end": "2026-12-14T22:00:00.000Z",
+          "startEpochSeconds": 1797282000,
+          "endEpochSeconds": 1797285600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797285600000:90 in 30",
+          "title": "90 in 30",
+          "description": "",
+          "start": "2026-12-14T22:00:00.000Z",
+          "end": "2026-12-14T22:30:00.000Z",
+          "startEpochSeconds": 1797285600,
+          "endEpochSeconds": 1797287400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797287400000:ligue 1 show",
+          "title": "Ligue 1 Show",
+          "description": "",
+          "start": "2026-12-14T22:30:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797287400,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5ED9E1C4-BEF4-4AC2-8F90-28B3DCA26375:1797289200000:padel magic",
+          "title": "Padel Magic",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T01:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797296400,
+          "source": "bein_us"
         }
       ]
     },
@@ -1801,286 +1791,6 @@
       "name": "BEINSSC",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796774400000:gt world challenge america",
-          "title": "GT World Challenge America",
-          "description": "GT America: Carrera 1",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T01:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796778000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796778000000:fútbol portugués primeira liga",
-          "title": "Fútbol Portugués Primeira Liga",
-          "description": "Sporting Club de Portugal vs. CS Marítimo",
-          "start": "2026-12-09T01:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796778000,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796785200000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T04:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796788800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796788800000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Olympique de Marsella vs. OGC Nice",
-          "start": "2026-12-09T04:00:00.000Z",
-          "end": "2026-12-09T06:00:00.000Z",
-          "startEpochSeconds": 1796788800,
-          "endEpochSeconds": 1796796000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796796000000:sailgp",
-          "title": "SailGP",
-          "description": "Valencia, Día 1",
-          "start": "2026-12-09T06:00:00.000Z",
-          "end": "2026-12-09T07:30:00.000Z",
-          "startEpochSeconds": 1796796000,
-          "endEpochSeconds": 1796801400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796801400000:el mejor box de la historia",
-          "title": "El mejor box de la historia",
-          "description": "",
-          "start": "2026-12-09T07:30:00.000Z",
-          "end": "2026-12-09T08:00:00.000Z",
-          "startEpochSeconds": 1796801400,
-          "endEpochSeconds": 1796803200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796803200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T08:00:00.000Z",
-          "end": "2026-12-09T08:30:00.000Z",
-          "startEpochSeconds": 1796803200,
-          "endEpochSeconds": 1796805000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796805000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T08:30:00.000Z",
-          "end": "2026-12-09T09:00:00.000Z",
-          "startEpochSeconds": 1796805000,
-          "endEpochSeconds": 1796806800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796806800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:00:00.000Z",
-          "end": "2026-12-09T09:30:00.000Z",
-          "startEpochSeconds": 1796806800,
-          "endEpochSeconds": 1796808600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796808600000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:30:00.000Z",
-          "end": "2026-12-09T10:00:00.000Z",
-          "startEpochSeconds": 1796808600,
-          "endEpochSeconds": 1796810400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796810400000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:00:00.000Z",
-          "end": "2026-12-09T10:30:00.000Z",
-          "startEpochSeconds": 1796810400,
-          "endEpochSeconds": 1796812200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796812200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:30:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796812200,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796814000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T11:30:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796815800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796815800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:30:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796815800,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796817600000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T13:00:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796821200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796821200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T13:00:00.000Z",
-          "end": "2026-12-09T13:30:00.000Z",
-          "startEpochSeconds": 1796821200,
-          "endEpochSeconds": 1796823000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796823000000:sailgp",
-          "title": "SailGP",
-          "description": "Valencia, Día 2",
-          "start": "2026-12-09T13:30:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796823000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796828400000:90 in 30",
-          "title": "90 in 30",
-          "description": "Ligue 1 2026-27: Toulouse vs. Paris Saint-Germain",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T15:30:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796830200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796830200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T15:30:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796830200,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796832000000:los mejores goles",
-          "title": "Los mejores goles",
-          "description": "Copas Mundiales",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T16:30:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796833800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796833800000:the express preview",
-          "title": "The Express Preview",
-          "description": "",
-          "start": "2026-12-09T16:30:00.000Z",
-          "end": "2026-12-09T16:55:00.000Z",
-          "startEpochSeconds": 1796833800,
-          "endEpochSeconds": 1796835300,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796835300000:copa intercontinental de la fifa",
-          "title": "Copa Intercontinental de la FIFA",
-          "description": "Palmeiras vs. Toluca",
-          "start": "2026-12-09T16:55:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796835300,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796842800000:the express preview",
-          "title": "The Express Preview",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T19:30:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796844600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796844600000:ligue 1 -- highlight show",
-          "title": "Ligue 1 -- Highlight Show",
-          "description": "2026/27: Matchday 13",
-          "start": "2026-12-09T19:30:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796844600,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796846400000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Monaco FC vs. Angers SCO",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T22:00:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796853600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796853600000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T22:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796853600,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796857200000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-09T23:30:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796859000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796859000000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Toronto vs. Shibuya",
-          "start": "2026-12-09T23:30:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796859000,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1796860800000:gt world challenge america",
           "title": "GT World Challenge America",
@@ -2824,7 +2534,7 @@
         {
           "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797094500000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-12T16:55:00.000Z",
           "end": "2026-12-12T19:00:00.000Z",
           "startEpochSeconds": 1797094500,
@@ -2894,7 +2604,7 @@
         {
           "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797127200000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-13T02:00:00.000Z",
           "end": "2026-12-13T04:00:00.000Z",
           "startEpochSeconds": 1797127200,
@@ -3140,6 +2850,276 @@
           "startEpochSeconds": 1797205500,
           "endEpochSeconds": 1797206400,
           "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797206400000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Stade Rennais vs. Monaco FC",
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T02:00:00.000Z",
+          "startEpochSeconds": 1797206400,
+          "endEpochSeconds": 1797213600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797213600000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Fenerbahçe vs. Trabzonspor",
+          "start": "2026-12-14T02:00:00.000Z",
+          "end": "2026-12-14T04:00:00.000Z",
+          "startEpochSeconds": 1797213600,
+          "endEpochSeconds": 1797220800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797220800000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Olympique Lyonnais vs. Olympique de Marsella",
+          "start": "2026-12-14T04:00:00.000Z",
+          "end": "2026-12-14T06:00:00.000Z",
+          "startEpochSeconds": 1797220800,
+          "endEpochSeconds": 1797228000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797228000000:premier padel tennis",
+          "title": "Premier Padel Tennis",
+          "description": "Madrid, Men's Final",
+          "start": "2026-12-14T06:00:00.000Z",
+          "end": "2026-12-14T08:00:00.000Z",
+          "startEpochSeconds": 1797228000,
+          "endEpochSeconds": 1797235200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797235200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T08:00:00.000Z",
+          "end": "2026-12-14T08:30:00.000Z",
+          "startEpochSeconds": 1797235200,
+          "endEpochSeconds": 1797237000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797237000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T08:30:00.000Z",
+          "end": "2026-12-14T09:00:00.000Z",
+          "startEpochSeconds": 1797237000,
+          "endEpochSeconds": 1797238800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797238800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:00:00.000Z",
+          "end": "2026-12-14T09:30:00.000Z",
+          "startEpochSeconds": 1797238800,
+          "endEpochSeconds": 1797240600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797240600000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:30:00.000Z",
+          "end": "2026-12-14T10:00:00.000Z",
+          "startEpochSeconds": 1797240600,
+          "endEpochSeconds": 1797242400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797242400000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:00:00.000Z",
+          "end": "2026-12-14T10:30:00.000Z",
+          "startEpochSeconds": 1797242400,
+          "endEpochSeconds": 1797244200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797244200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:30:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797244200,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797246000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T11:30:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797247800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797247800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:30:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797247800,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797249600000:the xtra",
+          "title": "The Xtra",
+          "description": "",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T13:00:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797253200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797253200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T13:00:00.000Z",
+          "end": "2026-12-14T13:30:00.000Z",
+          "startEpochSeconds": 1797253200,
+          "endEpochSeconds": 1797255000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797255000000:sailgp",
+          "title": "SailGP",
+          "description": "Dubái, Día 1",
+          "start": "2026-12-14T13:30:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797255000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797260400000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Stade Rennes vs. AS Monaco",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T15:30:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797262200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797262200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T15:30:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797262200,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797264000000:los 100 mejores knockouts de la historia",
+          "title": "Los 100 mejores knockouts de la historia",
+          "description": "",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T16:30:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797265800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797265800000:los 100 mejores knockouts de la historia",
+          "title": "Los 100 mejores knockouts de la historia",
+          "description": "",
+          "start": "2026-12-14T16:30:00.000Z",
+          "end": "2026-12-14T16:55:00.000Z",
+          "startEpochSeconds": 1797265800,
+          "endEpochSeconds": 1797267300,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797267300000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Gaziantep FK vs. Besiktas",
+          "start": "2026-12-14T16:55:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797267300,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797274800000:90 in 30",
+          "title": "90 in 30",
+          "description": "Superliga 2026-27: Fenerbahce vs. Trabzonspor",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797276600000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Lyon vs. Marseille",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T20:00:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797278400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797278400000:the express preview",
+          "title": "The Express Preview",
+          "description": "",
+          "start": "2026-12-14T20:00:00.000Z",
+          "end": "2026-12-14T20:10:00.000Z",
+          "startEpochSeconds": 1797278400,
+          "endEpochSeconds": 1797279000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797279000000:fútbol portugués primeira liga",
+          "title": "Fútbol Portugués Primeira Liga",
+          "description": "Benfica vs. SC Braga",
+          "start": "2026-12-14T20:10:00.000Z",
+          "end": "2026-12-14T22:15:00.000Z",
+          "startEpochSeconds": 1797279000,
+          "endEpochSeconds": 1797286500,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797286500000:the xtra",
+          "title": "The Xtra",
+          "description": "",
+          "start": "2026-12-14T22:15:00.000Z",
+          "end": "2026-12-14T23:15:00.000Z",
+          "startEpochSeconds": 1797286500,
+          "endEpochSeconds": 1797290100,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797290100000:best of bein",
+          "title": "Best of beIN",
+          "description": "",
+          "start": "2026-12-14T23:15:00.000Z",
+          "end": "2026-12-14T23:30:00.000Z",
+          "startEpochSeconds": 1797290100,
+          "endEpochSeconds": 1797291000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5824C394-7211-4004-AC46-35BD58B9D1EE:1797291000000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Paris Saint-Germain vs. Paris FC",
+          "start": "2026-12-14T23:30:00.000Z",
+          "end": "2026-12-15T00:00:00.000Z",
+          "startEpochSeconds": 1797291000,
+          "endEpochSeconds": 1797292800,
+          "source": "bein_us"
         }
       ]
     },
@@ -3148,276 +3128,6 @@
       "name": "beIN SPORTS XTRA",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796774400000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Toulouse FC vs. Paris Saint-Germain",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T02:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796781600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796781600000:ferrari challenge uk",
-          "title": "Ferrari Challenge UK",
-          "description": "Fuji, Race 2",
-          "start": "2026-12-09T02:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796781600,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796785200000:t100 triathlon world tour",
-          "title": "T100 Triathlon World Tour",
-          "description": "Singapore",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T03:30:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796787000,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796787000000:uipm modern pentathlon highlights",
-          "title": "UIPM Modern Pentathlon Highlights",
-          "description": "World Cup: Bulgaria",
-          "start": "2026-12-09T03:30:00.000Z",
-          "end": "2026-12-09T04:00:00.000Z",
-          "startEpochSeconds": 1796787000,
-          "endEpochSeconds": 1796788800,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796788800000:90 in 30",
-          "title": "90 in 30",
-          "description": "Copa Sudamericana 2026, Final: Atlético Mineiro vs. Boca Juniors",
-          "start": "2026-12-09T04:00:00.000Z",
-          "end": "2026-12-09T04:30:00.000Z",
-          "startEpochSeconds": 1796788800,
-          "endEpochSeconds": 1796790600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796790600000:90 in 30",
-          "title": "90 in 30",
-          "description": "Copa Libertadores 2026, Final: Palmeiras vs. Estudiantes",
-          "start": "2026-12-09T04:30:00.000Z",
-          "end": "2026-12-09T05:00:00.000Z",
-          "startEpochSeconds": 1796790600,
-          "endEpochSeconds": 1796792400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796792400000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Toulouse FC vs. Paris Saint-Germain",
-          "start": "2026-12-09T05:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796792400,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796799600000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Manama: Cibona Ph.Classic vs. Skyliners",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T07:30:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796801400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796801400000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Manama, Fourth Quarterfinal",
-          "start": "2026-12-09T07:30:00.000Z",
-          "end": "2026-12-09T08:00:00.000Z",
-          "startEpochSeconds": 1796801400,
-          "endEpochSeconds": 1796803200,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796803200000:ferrari challenge uk",
-          "title": "Ferrari Challenge UK",
-          "description": "Fuji, Race 2",
-          "start": "2026-12-09T08:00:00.000Z",
-          "end": "2026-12-09T09:00:00.000Z",
-          "startEpochSeconds": 1796803200,
-          "endEpochSeconds": 1796806800,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796806800000:premier padel tennis",
-          "title": "Premier Padel Tennis",
-          "description": "Mexico: Men's Final",
-          "start": "2026-12-09T09:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796806800,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796814000000:x-games reaction sports",
-          "title": "X-Games Reaction Sports",
-          "description": "March 2026",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796817600000:t100 triathlon world tour highlights",
-          "title": "T100 Triathlon World Tour Highlights",
-          "description": "Spain",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T12:30:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796819400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796819400000:modern pentathlon highlights",
-          "title": "Modern Pentathlon Highlights",
-          "description": "UIPM World Cup, Hungary",
-          "start": "2026-12-09T12:30:00.000Z",
-          "end": "2026-12-09T13:00:00.000Z",
-          "startEpochSeconds": 1796819400,
-          "endEpochSeconds": 1796821200,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796821200000:premier padel tennis",
-          "title": "Premier Padel Tennis",
-          "description": "Mexico: Women's Final",
-          "start": "2026-12-09T13:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796821200,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796828400000:ferrari challenge racing series",
-          "title": "Ferrari Challenge Racing Series",
-          "description": "Suzuka",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796832000000:gearing up",
-          "title": "Gearing Up",
-          "description": "",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T16:30:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796833800,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796833800000:going pro",
-          "title": "Going Pro",
-          "description": "",
-          "start": "2026-12-09T16:30:00.000Z",
-          "end": "2026-12-09T17:00:00.000Z",
-          "startEpochSeconds": 1796833800,
-          "endEpochSeconds": 1796835600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796835600000:outdoor sports show",
-          "title": "Outdoor Sports Show",
-          "description": "",
-          "start": "2026-12-09T17:00:00.000Z",
-          "end": "2026-12-09T17:30:00.000Z",
-          "startEpochSeconds": 1796835600,
-          "endEpochSeconds": 1796837400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796837400000:sailing to the games",
-          "title": "Sailing to the Games",
-          "description": "",
-          "start": "2026-12-09T17:30:00.000Z",
-          "end": "2026-12-09T18:00:00.000Z",
-          "startEpochSeconds": 1796837400,
-          "endEpochSeconds": 1796839200,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796839200000:uspa polo: breakaway, polo in college",
-          "title": "USPA Polo: Breakaway, Polo IN College",
-          "description": "",
-          "start": "2026-12-09T18:00:00.000Z",
-          "end": "2026-12-09T18:30:00.000Z",
-          "startEpochSeconds": 1796839200,
-          "endEpochSeconds": 1796841000,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796841000000:uspa polo - breakaway polo in europe",
-          "title": "USPA Polo - Breakaway Polo in Europe",
-          "description": "",
-          "start": "2026-12-09T18:30:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796841000,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796842800000:ligue 1 highlights show",
-          "title": "Ligue 1 Highlights Show",
-          "description": "2026-27: Matchday 12",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T19:30:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796844600,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796844600000:ligue 1 -- highlight show",
-          "title": "Ligue 1 -- Highlight Show",
-          "description": "2026/27: Matchday 13",
-          "start": "2026-12-09T19:30:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796844600,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796846400000:world climbing series",
-          "title": "World Climbing Series",
-          "description": "Koper Lead Final Women",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796857200000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Manama: Ub vs. Baskets Bonn",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-09T23:30:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796859000,
-          "source": "bein_us"
-        },
-        {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796859000000:fiba 3x3 basketball world tour",
-          "title": "FIBA 3x3 Basketball World Tour",
-          "description": "Manama: Skyliners vs. Toronto",
-          "start": "2026-12-09T23:30:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796859000,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1796860800000:fútbol ligue 1",
           "title": "Fútbol Ligue 1",
@@ -3889,8 +3599,8 @@
           "source": "bein_us"
         },
         {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797033600000:fútbol turco superliga",
-          "title": "Fútbol Turco Superliga",
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797033600000:turkish super lig soccer",
+          "title": "Turkish Super Lig Soccer",
           "description": "Istanbul Basaksehir vs. Fenerbahçe",
           "start": "2026-12-12T00:00:00.000Z",
           "end": "2026-12-12T02:00:00.000Z",
@@ -3949,8 +3659,8 @@
           "source": "bein_us"
         },
         {
-          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797051600000:fútbol turco superliga",
-          "title": "Fútbol Turco Superliga",
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797051600000:turkish super lig soccer",
+          "title": "Turkish Super Lig Soccer",
           "description": "Istanbul Basaksehir vs. Fenerbahçe",
           "start": "2026-12-12T05:00:00.000Z",
           "end": "2026-12-12T07:00:00.000Z",
@@ -4307,6 +4017,226 @@
           "startEpochSeconds": 1797204600,
           "endEpochSeconds": 1797206400,
           "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797206400000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Fenerbahçe vs. Trabzonspor",
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T02:00:00.000Z",
+          "startEpochSeconds": 1797206400,
+          "endEpochSeconds": 1797213600,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797213600000:world climbing series",
+          "title": "World Climbing Series",
+          "description": "Chamonix: Mixed Lead Finals",
+          "start": "2026-12-14T02:00:00.000Z",
+          "end": "2026-12-14T05:00:00.000Z",
+          "startEpochSeconds": 1797213600,
+          "endEpochSeconds": 1797224400,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797224400000:mma",
+          "title": "MMA",
+          "description": "Naiza Fighting Championship 86",
+          "start": "2026-12-14T05:00:00.000Z",
+          "end": "2026-12-14T08:00:00.000Z",
+          "startEpochSeconds": 1797224400,
+          "endEpochSeconds": 1797235200,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797235200000:world climbing series",
+          "title": "World Climbing Series",
+          "description": "Chamonix: Mixed Lead Finals",
+          "start": "2026-12-14T08:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797235200,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797246000000:x-games reaction sports",
+          "title": "X-Games Reaction Sports",
+          "description": "June 2026",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797249600000:inside sailing",
+          "title": "Inside Sailing",
+          "description": "",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T12:30:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797251400,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797251400000:sailing to the games",
+          "title": "Sailing to the Games",
+          "description": "",
+          "start": "2026-12-14T12:30:00.000Z",
+          "end": "2026-12-14T13:00:00.000Z",
+          "startEpochSeconds": 1797251400,
+          "endEpochSeconds": 1797253200,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797253200000:premier padel tennis",
+          "title": "Premier Padel Tennis",
+          "description": "Riyadh, Men's Final",
+          "start": "2026-12-14T13:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797253200,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797260400000:gt world challenge europe",
+          "title": "GT World Challenge Europe",
+          "description": "Brands Hatch, Great Britain",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797264000000:gt world challenge america",
+          "title": "GT World Challenge America",
+          "description": "Sonoma Highlights",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T17:00:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797267600,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797267600000:gearing up",
+          "title": "Gearing Up",
+          "description": "",
+          "start": "2026-12-14T17:00:00.000Z",
+          "end": "2026-12-14T17:30:00.000Z",
+          "startEpochSeconds": 1797267600,
+          "endEpochSeconds": 1797269400,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797269400000:gearing up",
+          "title": "Gearing Up",
+          "description": "",
+          "start": "2026-12-14T17:30:00.000Z",
+          "end": "2026-12-14T18:00:00.000Z",
+          "startEpochSeconds": 1797269400,
+          "endEpochSeconds": 1797271200,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797271200000:fei eventing nations cup",
+          "title": "FEI Eventing Nations Cup",
+          "description": "Episode 5 - Germany",
+          "start": "2026-12-14T18:00:00.000Z",
+          "end": "2026-12-14T18:30:00.000Z",
+          "startEpochSeconds": 1797271200,
+          "endEpochSeconds": 1797273000,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797273000000:fei eventing nations cup",
+          "title": "FEI Eventing Nations Cup",
+          "description": "Episode 6 - Great Britain",
+          "start": "2026-12-14T18:30:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797273000,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797274800000:this is paris",
+          "title": "This is Paris",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797276600000:best of bein sports",
+          "title": "Best of beIN Sports",
+          "description": "",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T19:40:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797277200,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797277200000:fútbol ligue 2",
+          "title": "Fútbol Ligue 2",
+          "description": "FC Sochaux-Montbéliard vs. Montpellier HSC",
+          "start": "2026-12-14T19:40:00.000Z",
+          "end": "2026-12-14T21:45:00.000Z",
+          "startEpochSeconds": 1797277200,
+          "endEpochSeconds": 1797284700,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797284700000:best of bein sports",
+          "title": "Best of beIN Sports",
+          "description": "",
+          "start": "2026-12-14T21:45:00.000Z",
+          "end": "2026-12-14T22:00:00.000Z",
+          "startEpochSeconds": 1797284700,
+          "endEpochSeconds": 1797285600,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797285600000:outdoor sports show",
+          "title": "Outdoor Sports Show",
+          "description": "",
+          "start": "2026-12-14T22:00:00.000Z",
+          "end": "2026-12-14T22:30:00.000Z",
+          "startEpochSeconds": 1797285600,
+          "endEpochSeconds": 1797287400,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797287400000:2026 world taekwondo grand prix series",
+          "title": "2026 World Taekwondo Grand Prix Series",
+          "description": "Finals, Astana- Men's U58 kg",
+          "start": "2026-12-14T22:30:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797287400,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797289200000:fiba 3x3 basketball world tour",
+          "title": "FIBA 3x3 Basketball World Tour",
+          "description": "Hong Kong, Quarterfinals: Ub vs. Baskets Bonn",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-14T23:30:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797291000,
+          "source": "bein_us"
+        },
+        {
+          "id": "1ACADCF1-DFAC-480B-872C-53D51FE1B45D:1797291000000:fiba 3x3 basketball world tour",
+          "title": "FIBA 3x3 Basketball World Tour",
+          "description": "Hong Kong Quarterfinal: Liman vs. Hangzhou Jingwei",
+          "start": "2026-12-14T23:30:00.000Z",
+          "end": "2026-12-15T00:00:00.000Z",
+          "startEpochSeconds": 1797291000,
+          "endEpochSeconds": 1797292800,
+          "source": "bein_us"
         }
       ]
     },
@@ -4315,66 +4245,6 @@
       "name": "beIN SPORTS 5",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -4500,18 +4370,28 @@
           "title": "SIGN OFF",
           "description": "",
           "start": "2026-12-11T23:00:00.000Z",
-          "end": "2026-12-12T03:00:00.000Z",
+          "end": "2026-12-12T01:40:00.000Z",
           "startEpochSeconds": 1797030000,
-          "endEpochSeconds": 1797044400,
+          "endEpochSeconds": 1797039600,
           "source": "bein_us"
         },
         {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797044400000:sign off",
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797039600000:marathon",
+          "title": "Marathon",
+          "description": "Abu Dhabi",
+          "start": "2026-12-12T01:40:00.000Z",
+          "end": "2026-12-12T04:45:00.000Z",
+          "startEpochSeconds": 1797039600,
+          "endEpochSeconds": 1797050700,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797050700000:sign off",
           "title": "SIGN OFF",
           "description": "",
-          "start": "2026-12-12T03:00:00.000Z",
+          "start": "2026-12-12T04:45:00.000Z",
           "end": "2026-12-12T07:00:00.000Z",
-          "startEpochSeconds": 1797044400,
+          "startEpochSeconds": 1797050700,
           "endEpochSeconds": 1797058800,
           "source": "bein_us"
         },
@@ -4654,6 +4534,66 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -4662,286 +4602,6 @@
       "name": "beIN SPORTS Español",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796774400000:gt world challenge america",
-          "title": "GT World Challenge America",
-          "description": "GT America: Carrera 1",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T01:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796778000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796778000000:fútbol portugués primeira liga",
-          "title": "Fútbol Portugués Primeira Liga",
-          "description": "Sporting Club de Portugal vs. CS Marítimo",
-          "start": "2026-12-09T01:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796778000,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796785200000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T04:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796788800,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796788800000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Olympique de Marsella vs. OGC Nice",
-          "start": "2026-12-09T04:00:00.000Z",
-          "end": "2026-12-09T06:00:00.000Z",
-          "startEpochSeconds": 1796788800,
-          "endEpochSeconds": 1796796000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796796000000:sailgp",
-          "title": "SailGP",
-          "description": "Valencia, Día 1",
-          "start": "2026-12-09T06:00:00.000Z",
-          "end": "2026-12-09T07:30:00.000Z",
-          "startEpochSeconds": 1796796000,
-          "endEpochSeconds": 1796801400,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796801400000:el mejor box de la historia",
-          "title": "El mejor box de la historia",
-          "description": "",
-          "start": "2026-12-09T07:30:00.000Z",
-          "end": "2026-12-09T08:00:00.000Z",
-          "startEpochSeconds": 1796801400,
-          "endEpochSeconds": 1796803200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796803200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T08:00:00.000Z",
-          "end": "2026-12-09T08:30:00.000Z",
-          "startEpochSeconds": 1796803200,
-          "endEpochSeconds": 1796805000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796805000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T08:30:00.000Z",
-          "end": "2026-12-09T09:00:00.000Z",
-          "startEpochSeconds": 1796805000,
-          "endEpochSeconds": 1796806800,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796806800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:00:00.000Z",
-          "end": "2026-12-09T09:30:00.000Z",
-          "startEpochSeconds": 1796806800,
-          "endEpochSeconds": 1796808600,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796808600000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:30:00.000Z",
-          "end": "2026-12-09T10:00:00.000Z",
-          "startEpochSeconds": 1796808600,
-          "endEpochSeconds": 1796810400,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796810400000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:00:00.000Z",
-          "end": "2026-12-09T10:30:00.000Z",
-          "startEpochSeconds": 1796810400,
-          "endEpochSeconds": 1796812200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796812200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:30:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796812200,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796814000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T11:30:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796815800,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796815800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:30:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796815800,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796817600000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T13:00:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796821200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796821200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T13:00:00.000Z",
-          "end": "2026-12-09T13:30:00.000Z",
-          "startEpochSeconds": 1796821200,
-          "endEpochSeconds": 1796823000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796823000000:sailgp",
-          "title": "SailGP",
-          "description": "Valencia, Día 2",
-          "start": "2026-12-09T13:30:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796823000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796828400000:90 in 30",
-          "title": "90 in 30",
-          "description": "Ligue 1 2026-27: Toulouse vs. Paris Saint-Germain",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T15:30:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796830200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796830200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T15:30:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796830200,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796832000000:los mejores goles",
-          "title": "Los mejores goles",
-          "description": "Copas Mundiales",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T16:30:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796833800,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796833800000:the express preview",
-          "title": "The Express Preview",
-          "description": "",
-          "start": "2026-12-09T16:30:00.000Z",
-          "end": "2026-12-09T16:55:00.000Z",
-          "startEpochSeconds": 1796833800,
-          "endEpochSeconds": 1796835300,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796835300000:copa intercontinental de la fifa",
-          "title": "Copa Intercontinental de la FIFA",
-          "description": "Palmeiras vs. Toluca",
-          "start": "2026-12-09T16:55:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796835300,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796842800000:the express preview",
-          "title": "The Express Preview",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T19:30:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796844600,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796844600000:ligue 1 -- highlight show",
-          "title": "Ligue 1 -- Highlight Show",
-          "description": "2026/27: Matchday 13",
-          "start": "2026-12-09T19:30:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796844600,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796846400000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Monaco FC vs. Angers SCO",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T22:00:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796853600,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796853600000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T22:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796853600,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796857200000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-09T23:30:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796859000,
-          "source": "bein_us"
-        },
-        {
-          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796859000000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Toronto vs. Shibuya",
-          "start": "2026-12-09T23:30:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796859000,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1796860800000:gt world challenge america",
           "title": "GT World Challenge America",
@@ -5685,7 +5345,7 @@
         {
           "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797094500000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-12T16:55:00.000Z",
           "end": "2026-12-12T19:00:00.000Z",
           "startEpochSeconds": 1797094500,
@@ -5755,7 +5415,7 @@
         {
           "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797127200000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-13T02:00:00.000Z",
           "end": "2026-12-13T04:00:00.000Z",
           "startEpochSeconds": 1797127200,
@@ -6001,6 +5661,276 @@
           "startEpochSeconds": 1797205500,
           "endEpochSeconds": 1797206400,
           "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797206400000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Stade Rennais vs. Monaco FC",
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T02:00:00.000Z",
+          "startEpochSeconds": 1797206400,
+          "endEpochSeconds": 1797213600,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797213600000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Fenerbahçe vs. Trabzonspor",
+          "start": "2026-12-14T02:00:00.000Z",
+          "end": "2026-12-14T04:00:00.000Z",
+          "startEpochSeconds": 1797213600,
+          "endEpochSeconds": 1797220800,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797220800000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Olympique Lyonnais vs. Olympique de Marsella",
+          "start": "2026-12-14T04:00:00.000Z",
+          "end": "2026-12-14T06:00:00.000Z",
+          "startEpochSeconds": 1797220800,
+          "endEpochSeconds": 1797228000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797228000000:premier padel tennis",
+          "title": "Premier Padel Tennis",
+          "description": "Madrid, Men's Final",
+          "start": "2026-12-14T06:00:00.000Z",
+          "end": "2026-12-14T08:00:00.000Z",
+          "startEpochSeconds": 1797228000,
+          "endEpochSeconds": 1797235200,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797235200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T08:00:00.000Z",
+          "end": "2026-12-14T08:30:00.000Z",
+          "startEpochSeconds": 1797235200,
+          "endEpochSeconds": 1797237000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797237000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T08:30:00.000Z",
+          "end": "2026-12-14T09:00:00.000Z",
+          "startEpochSeconds": 1797237000,
+          "endEpochSeconds": 1797238800,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797238800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:00:00.000Z",
+          "end": "2026-12-14T09:30:00.000Z",
+          "startEpochSeconds": 1797238800,
+          "endEpochSeconds": 1797240600,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797240600000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:30:00.000Z",
+          "end": "2026-12-14T10:00:00.000Z",
+          "startEpochSeconds": 1797240600,
+          "endEpochSeconds": 1797242400,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797242400000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:00:00.000Z",
+          "end": "2026-12-14T10:30:00.000Z",
+          "startEpochSeconds": 1797242400,
+          "endEpochSeconds": 1797244200,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797244200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:30:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797244200,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797246000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T11:30:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797247800,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797247800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:30:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797247800,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797249600000:the xtra",
+          "title": "The Xtra",
+          "description": "",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T13:00:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797253200,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797253200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T13:00:00.000Z",
+          "end": "2026-12-14T13:30:00.000Z",
+          "startEpochSeconds": 1797253200,
+          "endEpochSeconds": 1797255000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797255000000:sailgp",
+          "title": "SailGP",
+          "description": "Dubái, Día 1",
+          "start": "2026-12-14T13:30:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797255000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797260400000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Stade Rennes vs. AS Monaco",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T15:30:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797262200,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797262200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T15:30:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797262200,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797264000000:los 100 mejores knockouts de la historia",
+          "title": "Los 100 mejores knockouts de la historia",
+          "description": "",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T16:30:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797265800,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797265800000:los 100 mejores knockouts de la historia",
+          "title": "Los 100 mejores knockouts de la historia",
+          "description": "",
+          "start": "2026-12-14T16:30:00.000Z",
+          "end": "2026-12-14T16:55:00.000Z",
+          "startEpochSeconds": 1797265800,
+          "endEpochSeconds": 1797267300,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797267300000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Gaziantep FK vs. Besiktas",
+          "start": "2026-12-14T16:55:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797267300,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797274800000:90 in 30",
+          "title": "90 in 30",
+          "description": "Superliga 2026-27: Fenerbahce vs. Trabzonspor",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797276600000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Lyon vs. Marseille",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T20:00:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797278400,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797278400000:the express preview",
+          "title": "The Express Preview",
+          "description": "",
+          "start": "2026-12-14T20:00:00.000Z",
+          "end": "2026-12-14T20:10:00.000Z",
+          "startEpochSeconds": 1797278400,
+          "endEpochSeconds": 1797279000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797279000000:fútbol portugués primeira liga",
+          "title": "Fútbol Portugués Primeira Liga",
+          "description": "Benfica vs. SC Braga",
+          "start": "2026-12-14T20:10:00.000Z",
+          "end": "2026-12-14T22:15:00.000Z",
+          "startEpochSeconds": 1797279000,
+          "endEpochSeconds": 1797286500,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797286500000:the xtra",
+          "title": "The Xtra",
+          "description": "",
+          "start": "2026-12-14T22:15:00.000Z",
+          "end": "2026-12-14T23:15:00.000Z",
+          "startEpochSeconds": 1797286500,
+          "endEpochSeconds": 1797290100,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797290100000:best of bein",
+          "title": "Best of beIN",
+          "description": "",
+          "start": "2026-12-14T23:15:00.000Z",
+          "end": "2026-12-14T23:30:00.000Z",
+          "startEpochSeconds": 1797290100,
+          "endEpochSeconds": 1797291000,
+          "source": "bein_us"
+        },
+        {
+          "id": "4083661E-F588-4700-943C-8FDF65F1B5EB:1797291000000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Paris Saint-Germain vs. Paris FC",
+          "start": "2026-12-14T23:30:00.000Z",
+          "end": "2026-12-15T00:00:00.000Z",
+          "startEpochSeconds": 1797291000,
+          "endEpochSeconds": 1797292800,
+          "source": "bein_us"
         }
       ]
     },
@@ -6009,266 +5939,6 @@
       "name": "beIN SPORTS XTRA ñ",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796774400000:fútbol turco superliga",
-          "title": "Fútbol Turco Superliga",
-          "description": "?stanbul Ba?ak?ehir vs. Fenerbahçe",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T02:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796781600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796781600000:the knockout room",
-          "title": "The Knockout Room",
-          "description": "",
-          "start": "2026-12-09T02:00:00.000Z",
-          "end": "2026-12-09T02:30:00.000Z",
-          "startEpochSeconds": 1796781600,
-          "endEpochSeconds": 1796783400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796783400000:los mejores goles de la eurocopa",
-          "title": "Los mejores goles de la Eurocopa",
-          "description": "",
-          "start": "2026-12-09T02:30:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796783400,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796785200000:this is paris",
-          "title": "This is Paris",
-          "description": "Ligue 1 2026-27: Paris Saint-Germain vs. Troyes",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T03:30:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796787000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796787000000:ligue 1 highlights show",
-          "title": "Ligue 1 Highlights Show",
-          "description": "2026-27: Matchday 11",
-          "start": "2026-12-09T03:30:00.000Z",
-          "end": "2026-12-09T04:00:00.000Z",
-          "startEpochSeconds": 1796787000,
-          "endEpochSeconds": 1796788800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796788800000:90 in 30",
-          "title": "90 in 30",
-          "description": "Ligue 1 2026-27: Toulouse vs. Paris Saint-Germain",
-          "start": "2026-12-09T04:00:00.000Z",
-          "end": "2026-12-09T04:30:00.000Z",
-          "startEpochSeconds": 1796788800,
-          "endEpochSeconds": 1796790600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796790600000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2026-27: Galatasaray vs. Rizespor",
-          "start": "2026-12-09T04:30:00.000Z",
-          "end": "2026-12-09T05:00:00.000Z",
-          "startEpochSeconds": 1796790600,
-          "endEpochSeconds": 1796792400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796792400000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T05:00:00.000Z",
-          "end": "2026-12-09T06:00:00.000Z",
-          "startEpochSeconds": 1796792400,
-          "endEpochSeconds": 1796796000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796796000000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Ub vs. Baskets Bonn",
-          "start": "2026-12-09T06:00:00.000Z",
-          "end": "2026-12-09T06:30:00.000Z",
-          "startEpochSeconds": 1796796000,
-          "endEpochSeconds": 1796797800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796797800000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Liman vs. Hangzhou Jingwei",
-          "start": "2026-12-09T06:30:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796797800,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796799600000:premier padel",
-          "title": "Premier Padel",
-          "description": "Kuwait: Final femenina",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T09:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796806800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796806800000:90 in 60",
-          "title": "90 in 60",
-          "description": "Copa Libertadores 2017: Lanús vs Gremio",
-          "start": "2026-12-09T09:00:00.000Z",
-          "end": "2026-12-09T10:00:00.000Z",
-          "startEpochSeconds": 1796806800,
-          "endEpochSeconds": 1796810400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796810400000:pro footvolley tour",
-          "title": "Pro Footvolley Tour",
-          "description": "Estados Unidos vs. Italia; Brasil vs. Paraguay",
-          "start": "2026-12-09T10:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796810400,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796814000000:90 in 30",
-          "title": "90 in 30",
-          "description": "Ligue 1 2026-27: AS Monaco vs. Angers",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T11:30:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796815800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796815800000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2026-27: Istanbul Basaksehir vs. Fenerbahce",
-          "start": "2026-12-09T11:30:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796815800,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796817600000:pádel",
-          "title": "Pádel",
-          "description": "FIP World Cup: Final masculina",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T14:00:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796824800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796824800000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T14:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796824800,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796828400000:90 in 60",
-          "title": "90 in 60",
-          "description": "Copa Sudamericana 2018: Athletico Paranaense vs. Junior",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796832000000:fútbol ligue 1",
-          "title": "Fútbol Ligue 1",
-          "description": "Toulouse FC vs. Paris Saint-Germain",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T18:00:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796839200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796839200000:pro footvolley tour",
-          "title": "Pro Footvolley Tour",
-          "description": "Estados Unidos vs. Brasil; Brasil vs. Paraguay",
-          "start": "2026-12-09T18:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796839200,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796842800000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T19:30:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796844600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796844600000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
-          "start": "2026-12-09T19:30:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796844600,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796846400000:fútbol conmebol copa libertadores",
-          "title": "Fútbol CONMEBOL Copa Libertadores",
-          "description": "River Plate vs. Palmeiras",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T22:00:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796853600,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796853600000:the xtra",
-          "title": "The Xtra",
-          "description": "",
-          "start": "2026-12-09T22:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796853600,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796857200000:90 in 30",
-          "title": "90 in 30",
-          "description": "Ligue 1 2026-27: Lens vs. Le Havre",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-09T23:30:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796859000,
-          "source": "bein_us"
-        },
-        {
-          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796859000000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2026-27: Istanbul Basaksehir vs. Fenerbahce",
-          "start": "2026-12-09T23:30:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796859000,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796860800000:fútbol ligue 1",
           "title": "Fútbol Ligue 1",
@@ -6352,7 +6022,7 @@
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796882400000:tour mundial de baloncesto 3x3 de la fiba",
           "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
+          "description": "Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy",
           "start": "2026-12-10T06:00:00.000Z",
           "end": "2026-12-10T06:30:00.000Z",
           "startEpochSeconds": 1796882400,
@@ -6362,7 +6032,7 @@
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796884200000:tour mundial de baloncesto 3x3 de la fiba",
           "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
+          "description": "Toronto vs. Shibuya",
           "start": "2026-12-10T06:30:00.000Z",
           "end": "2026-12-10T07:00:00.000Z",
           "startEpochSeconds": 1796884200,
@@ -6462,7 +6132,7 @@
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796929200000:tour mundial de baloncesto 3x3 de la fiba",
           "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
+          "description": "Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy",
           "start": "2026-12-10T19:00:00.000Z",
           "end": "2026-12-10T19:30:00.000Z",
           "startEpochSeconds": 1796929200,
@@ -6472,7 +6142,7 @@
         {
           "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1796931000000:tour mundial de baloncesto 3x3 de la fiba",
           "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong: Cuartos de final",
+          "description": "Toronto vs. Shibuya",
           "start": "2026-12-10T19:30:00.000Z",
           "end": "2026-12-10T20:00:00.000Z",
           "startEpochSeconds": 1796931000,
@@ -7228,6 +6898,236 @@
           "startEpochSeconds": 1797199200,
           "endEpochSeconds": 1797206400,
           "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797206400000:los mejores goles",
+          "title": "Los mejores goles",
+          "description": "Historia",
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T00:30:00.000Z",
+          "startEpochSeconds": 1797206400,
+          "endEpochSeconds": 1797208200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797208200000:los mejores goles",
+          "title": "Los mejores goles",
+          "description": "Historia",
+          "start": "2026-12-14T00:30:00.000Z",
+          "end": "2026-12-14T01:00:00.000Z",
+          "startEpochSeconds": 1797208200,
+          "endEpochSeconds": 1797210000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797210000000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "RC Strasbourg Alsace vs. Paris Saint-Germain",
+          "start": "2026-12-14T01:00:00.000Z",
+          "end": "2026-12-14T03:00:00.000Z",
+          "startEpochSeconds": 1797210000,
+          "endEpochSeconds": 1797217200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797217200000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Olympique Lyonnais vs. Monaco FC",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T05:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797224400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797224400000:copa africana de naciones sub-17 2026",
+          "title": "Copa Africana de Naciones Sub-17 2026",
+          "description": "Final: Senegal Sub-17 vs. Tanzania U17",
+          "start": "2026-12-14T05:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797224400,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797231600000:premier padel",
+          "title": "Premier Padel",
+          "description": "Miami, Final femenina",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T09:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797238800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797238800000:90 in 60",
+          "title": "90 in 60",
+          "description": "Copa Libertadores 2005: Sao Paulo vs. Athletico Paranaense",
+          "start": "2026-12-14T09:00:00.000Z",
+          "end": "2026-12-14T10:00:00.000Z",
+          "startEpochSeconds": 1797238800,
+          "endEpochSeconds": 1797242400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797242400000:pro footvolley tour",
+          "title": "Pro Footvolley Tour",
+          "description": "",
+          "start": "2026-12-14T10:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797242400,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797246000000:90 in 30",
+          "title": "90 in 30",
+          "description": "Superliga 2026-27: Galatasaray vs. Rizespor",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T11:30:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797247800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797247800000:90 in 30",
+          "title": "90 in 30",
+          "description": "Copa Intercontinental 2026: Palmeiras vs. Toluca",
+          "start": "2026-12-14T11:30:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797247800,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797249600000:premier padel",
+          "title": "Premier Padel",
+          "description": "New Giza, final masculina",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T14:00:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797256800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797256800000:this is paris",
+          "title": "This is Paris",
+          "description": "Ligue 1 2026-27: Toulouse vs. Paris Saint-Germain",
+          "start": "2026-12-14T14:00:00.000Z",
+          "end": "2026-12-14T14:30:00.000Z",
+          "startEpochSeconds": 1797256800,
+          "endEpochSeconds": 1797258600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797258600000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Toulouse vs. Paris Saint-Germain",
+          "start": "2026-12-14T14:30:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797258600,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797260400000:90 in 60",
+          "title": "90 in 60",
+          "description": "Copa Libertadores 2009: Cruzeiro vs. Estudiantes (LP)",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797264000000:copa intercontinental de la fifa",
+          "title": "Copa Intercontinental de la FIFA",
+          "description": "Palmeiras vs. Toluca",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T18:00:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797271200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797271200000:pro footvolley tour",
+          "title": "Pro Footvolley Tour",
+          "description": "",
+          "start": "2026-12-14T18:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797271200,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797274800000:fiba 3x3 americup 2026",
+          "title": "FIBA 3x3 AmeriCup 2026",
+          "description": "masculino y femenino: Semifinales",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797276600000:best of bein",
+          "title": "Best of beIN",
+          "description": "",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T19:40:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797277200,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797277200000:fútbol ligue 2",
+          "title": "Fútbol Ligue 2",
+          "description": "FC Sochaux-Montbéliard vs. Montpellier HSC",
+          "start": "2026-12-14T19:40:00.000Z",
+          "end": "2026-12-14T21:45:00.000Z",
+          "startEpochSeconds": 1797277200,
+          "endEpochSeconds": 1797284700,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797284700000:90 in 30",
+          "title": "90 in 30",
+          "description": "Superliga 2026-27: Galatasaray vs. Rizespor",
+          "start": "2026-12-14T21:45:00.000Z",
+          "end": "2026-12-14T22:15:00.000Z",
+          "startEpochSeconds": 1797284700,
+          "endEpochSeconds": 1797286500,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797286500000:the xtra",
+          "title": "The Xtra",
+          "description": "",
+          "start": "2026-12-14T22:15:00.000Z",
+          "end": "2026-12-14T23:15:00.000Z",
+          "startEpochSeconds": 1797286500,
+          "endEpochSeconds": 1797290100,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797290100000:best of bein",
+          "title": "Best of beIN",
+          "description": "",
+          "start": "2026-12-14T23:15:00.000Z",
+          "end": "2026-12-14T23:30:00.000Z",
+          "startEpochSeconds": 1797290100,
+          "endEpochSeconds": 1797291000,
+          "source": "bein_us"
+        },
+        {
+          "id": "5223E3D7-FB4E-4155-885A-9165996B22FA:1797291000000:90 in 30",
+          "title": "90 in 30",
+          "description": "Copa Intercontinental 2026: Palmeiras vs. Toluca",
+          "start": "2026-12-14T23:30:00.000Z",
+          "end": "2026-12-15T00:00:00.000Z",
+          "startEpochSeconds": 1797291000,
+          "endEpochSeconds": 1797292800,
+          "source": "bein_us"
         }
       ]
     },
@@ -7236,66 +7136,6 @@
       "name": "beIN SPORTS 8",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -7545,6 +7385,66 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "9A424246-EC89-43C3-9239-AA3A40540F94:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -7553,66 +7453,6 @@
       "name": "beIN SPORTS 4",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -7826,7 +7666,7 @@
         {
           "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797094500000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-12T16:55:00.000Z",
           "end": "2026-12-12T19:00:00.000Z",
           "startEpochSeconds": 1797094500,
@@ -7952,6 +7792,66 @@
           "startEpochSeconds": 1797201000,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "D0546ED7-9DB2-4924-9E32-C4F077E7BFC7:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -7960,316 +7860,6 @@
       "name": "beIN SPORTS",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796774400000:2025 daytona 24 hour highlights",
-          "title": "2025 Daytona 24 Hour Highlights",
-          "description": "",
-          "start": "2026-12-09T00:00:00.000Z",
-          "end": "2026-12-09T01:00:00.000Z",
-          "startEpochSeconds": 1796774400,
-          "endEpochSeconds": 1796778000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796778000000:taekwondo",
-          "title": "Taekwondo",
-          "description": "World Finals: Astana, Men's U68 kg",
-          "start": "2026-12-09T01:00:00.000Z",
-          "end": "2026-12-09T02:00:00.000Z",
-          "startEpochSeconds": 1796778000,
-          "endEpochSeconds": 1796781600,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796781600000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong Quarterfinal: Amsterdam RABOBANK vs. Ulaanbaatar MMC Energy",
-          "start": "2026-12-09T02:00:00.000Z",
-          "end": "2026-12-09T02:30:00.000Z",
-          "startEpochSeconds": 1796781600,
-          "endEpochSeconds": 1796783400,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796783400000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong Quarterfinal: Toronto vs. Shibuya",
-          "start": "2026-12-09T02:30:00.000Z",
-          "end": "2026-12-09T03:01:00.000Z",
-          "startEpochSeconds": 1796783400,
-          "endEpochSeconds": 1796785260,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796785260000:one friday fights 167",
-          "title": "ONE Friday Fights 167",
-          "description": "",
-          "start": "2026-12-09T03:01:00.000Z",
-          "end": "2026-12-09T06:00:00.000Z",
-          "startEpochSeconds": 1796785260,
-          "endEpochSeconds": 1796796000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796796000000:world climbing series",
-          "title": "World Climbing Series",
-          "description": "Chamonix Speed Finals",
-          "start": "2026-12-09T06:00:00.000Z",
-          "end": "2026-12-09T08:00:00.000Z",
-          "startEpochSeconds": 1796796000,
-          "endEpochSeconds": 1796803200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796803200000:outdoor sports show",
-          "title": "Outdoor Sports Show",
-          "description": "",
-          "start": "2026-12-09T08:00:00.000Z",
-          "end": "2026-12-09T08:30:00.000Z",
-          "startEpochSeconds": 1796803200,
-          "endEpochSeconds": 1796805000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796805000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T08:30:00.000Z",
-          "end": "2026-12-09T09:00:00.000Z",
-          "startEpochSeconds": 1796805000,
-          "endEpochSeconds": 1796806800,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796806800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:00:00.000Z",
-          "end": "2026-12-09T09:30:00.000Z",
-          "startEpochSeconds": 1796806800,
-          "endEpochSeconds": 1796808600,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796808600000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T09:30:00.000Z",
-          "end": "2026-12-09T10:00:00.000Z",
-          "startEpochSeconds": 1796808600,
-          "endEpochSeconds": 1796810400,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796810400000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:00:00.000Z",
-          "end": "2026-12-09T10:30:00.000Z",
-          "startEpochSeconds": 1796810400,
-          "endEpochSeconds": 1796812200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796812200000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T10:30:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796812200,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796814000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T11:30:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796815800,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796815800000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T11:30:00.000Z",
-          "end": "2026-12-09T12:00:00.000Z",
-          "startEpochSeconds": 1796815800,
-          "endEpochSeconds": 1796817600,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796817600000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T12:00:00.000Z",
-          "end": "2026-12-09T12:30:00.000Z",
-          "startEpochSeconds": 1796817600,
-          "endEpochSeconds": 1796819400,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796819400000:outdoor sports show",
-          "title": "Outdoor Sports Show",
-          "description": "",
-          "start": "2026-12-09T12:30:00.000Z",
-          "end": "2026-12-09T13:00:00.000Z",
-          "startEpochSeconds": 1796819400,
-          "endEpochSeconds": 1796821200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796821200000:inside sailing",
-          "title": "Inside Sailing",
-          "description": "",
-          "start": "2026-12-09T13:00:00.000Z",
-          "end": "2026-12-09T13:30:00.000Z",
-          "startEpochSeconds": 1796821200,
-          "endEpochSeconds": 1796823000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796823000000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T13:30:00.000Z",
-          "end": "2026-12-09T14:00:00.000Z",
-          "startEpochSeconds": 1796823000,
-          "endEpochSeconds": 1796824800,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796824800000:x-games reaction sports",
-          "title": "X-Games Reaction Sports",
-          "description": "October 2026",
-          "start": "2026-12-09T14:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796824800,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796828400000:programa pagado",
-          "title": "Programa pagado",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T15:30:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796830200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796830200000:absa cape epic",
-          "title": "ABSA Cape Epic",
-          "description": "",
-          "start": "2026-12-09T15:30:00.000Z",
-          "end": "2026-12-09T16:00:00.000Z",
-          "startEpochSeconds": 1796830200,
-          "endEpochSeconds": 1796832000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796832000000:fei eventing nations cup",
-          "title": "FEI Eventing Nations Cup",
-          "description": "Episode 5 - Germany",
-          "start": "2026-12-09T16:00:00.000Z",
-          "end": "2026-12-09T16:30:00.000Z",
-          "startEpochSeconds": 1796832000,
-          "endEpochSeconds": 1796833800,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796833800000:the express preview",
-          "title": "The Express Preview",
-          "description": "",
-          "start": "2026-12-09T16:30:00.000Z",
-          "end": "2026-12-09T16:55:00.000Z",
-          "startEpochSeconds": 1796833800,
-          "endEpochSeconds": 1796835300,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796835300000:copa intercontinental de la fifa",
-          "title": "Copa Intercontinental de la FIFA",
-          "description": "Palmeiras vs. Toluca",
-          "start": "2026-12-09T16:55:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796835300,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796842800000:the express",
-          "title": "The Express",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T19:30:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796844600,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796844600000:2026 phygital games of the future",
-          "title": "2026 Phygital Games of the Future",
-          "description": "",
-          "start": "2026-12-09T19:30:00.000Z",
-          "end": "2026-12-09T20:00:00.000Z",
-          "startEpochSeconds": 1796844600,
-          "endEpochSeconds": 1796846400,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796846400000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong, First Semifinal: Baskets Bonn vs. Liman",
-          "start": "2026-12-09T20:00:00.000Z",
-          "end": "2026-12-09T20:30:00.000Z",
-          "startEpochSeconds": 1796846400,
-          "endEpochSeconds": 1796848200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796848200000:tour mundial de baloncesto 3x3 de la fiba",
-          "title": "Tour Mundial de Baloncesto 3x3 de la FIBA",
-          "description": "Hong Kong, Second Semifinal: Amsterdam RABOBANK vs. Toronto",
-          "start": "2026-12-09T20:30:00.000Z",
-          "end": "2026-12-09T21:00:00.000Z",
-          "startEpochSeconds": 1796848200,
-          "endEpochSeconds": 1796850000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796850000000:world climbing series",
-          "title": "World Climbing Series",
-          "description": "Guiyang Speed Finals",
-          "start": "2026-12-09T21:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796850000,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796857200000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2025-26: Istanbul Basaksehir vs. Fenerbahce",
-          "start": "2026-12-09T23:00:00.000Z",
-          "end": "2026-12-09T23:30:00.000Z",
-          "startEpochSeconds": 1796857200,
-          "endEpochSeconds": 1796859000,
-          "source": "bein_us"
-        },
-        {
-          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796859000000:90 in 30",
-          "title": "90 in 30",
-          "description": "Superliga 2026-27: Galatasaray vs. Rizespor",
-          "start": "2026-12-09T23:30:00.000Z",
-          "end": "2026-12-10T00:00:00.000Z",
-          "startEpochSeconds": 1796859000,
-          "endEpochSeconds": 1796860800,
-          "source": "bein_us"
-        },
         {
           "id": "C244C48D-3B54-406A-94C9-D63B16318267:1796860800000:gearing up",
           "title": "Gearing Up",
@@ -9183,7 +8773,7 @@
         {
           "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797120000000:copa intercontinental de la fifa",
           "title": "Copa Intercontinental de la FIFA",
-          "description": "TBA vs. Mamelodi Sundowns",
+          "description": "Palmeiras vs. Mamelodi Sundowns",
           "start": "2026-12-13T00:00:00.000Z",
           "end": "2026-12-13T02:00:00.000Z",
           "startEpochSeconds": 1797120000,
@@ -9429,6 +9019,326 @@
           "startEpochSeconds": 1797205500,
           "endEpochSeconds": 1797206400,
           "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797206400000:fútbol portugués primeira liga",
+          "title": "Fútbol Portugués Primeira Liga",
+          "description": "Gil Vicente FC vs. Sporting CP",
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T00:30:00.000Z",
+          "startEpochSeconds": 1797206400,
+          "endEpochSeconds": 1797208200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797208200000:90 in 30",
+          "title": "90 in 30",
+          "description": "Superliga 2026-27: Eyupspor vs. Galatasaray",
+          "start": "2026-12-14T00:30:00.000Z",
+          "end": "2026-12-14T01:00:00.000Z",
+          "startEpochSeconds": 1797208200,
+          "endEpochSeconds": 1797210000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797210000000:fútbol ligue 1",
+          "title": "Fútbol Ligue 1",
+          "description": "Stade Rennais vs. AS Monaco",
+          "start": "2026-12-14T01:00:00.000Z",
+          "end": "2026-12-14T03:00:00.000Z",
+          "startEpochSeconds": 1797210000,
+          "endEpochSeconds": 1797217200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797217200000:one friday fights",
+          "title": "ONE Friday Fights",
+          "description": "OFF 171",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T06:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797228000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797228000000:one vault",
+          "title": "ONE Vault",
+          "description": "Volume 26",
+          "start": "2026-12-14T06:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797228000,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797231600000:one vault",
+          "title": "ONE Vault",
+          "description": "Volume 27",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T08:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797235200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797235200000:the knockout room",
+          "title": "The Knockout Room",
+          "description": "",
+          "start": "2026-12-14T08:00:00.000Z",
+          "end": "2026-12-14T08:30:00.000Z",
+          "startEpochSeconds": 1797235200,
+          "endEpochSeconds": 1797237000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797237000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T08:30:00.000Z",
+          "end": "2026-12-14T09:00:00.000Z",
+          "startEpochSeconds": 1797237000,
+          "endEpochSeconds": 1797238800,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797238800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:00:00.000Z",
+          "end": "2026-12-14T09:30:00.000Z",
+          "startEpochSeconds": 1797238800,
+          "endEpochSeconds": 1797240600,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797240600000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T09:30:00.000Z",
+          "end": "2026-12-14T10:00:00.000Z",
+          "startEpochSeconds": 1797240600,
+          "endEpochSeconds": 1797242400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797242400000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:00:00.000Z",
+          "end": "2026-12-14T10:30:00.000Z",
+          "startEpochSeconds": 1797242400,
+          "endEpochSeconds": 1797244200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797244200000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T10:30:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797244200,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797246000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T11:30:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797247800,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797247800000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T11:30:00.000Z",
+          "end": "2026-12-14T12:00:00.000Z",
+          "startEpochSeconds": 1797247800,
+          "endEpochSeconds": 1797249600,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797249600000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T12:00:00.000Z",
+          "end": "2026-12-14T12:30:00.000Z",
+          "startEpochSeconds": 1797249600,
+          "endEpochSeconds": 1797251400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797251400000:the sports rundown",
+          "title": "The Sports Rundown",
+          "description": "",
+          "start": "2026-12-14T12:30:00.000Z",
+          "end": "2026-12-14T13:00:00.000Z",
+          "startEpochSeconds": 1797251400,
+          "endEpochSeconds": 1797253200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797253200000:sailing to the games",
+          "title": "Sailing to the Games",
+          "description": "",
+          "start": "2026-12-14T13:00:00.000Z",
+          "end": "2026-12-14T13:30:00.000Z",
+          "startEpochSeconds": 1797253200,
+          "endEpochSeconds": 1797255000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797255000000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T13:30:00.000Z",
+          "end": "2026-12-14T14:00:00.000Z",
+          "startEpochSeconds": 1797255000,
+          "endEpochSeconds": 1797256800,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797256800000:canoeing",
+          "title": "Canoeing",
+          "description": "ICF Slalom World Cup: Tacen, Slovenia",
+          "start": "2026-12-14T14:00:00.000Z",
+          "end": "2026-12-14T14:30:00.000Z",
+          "startEpochSeconds": 1797256800,
+          "endEpochSeconds": 1797258600,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797258600000:surfing",
+          "title": "Surfing",
+          "description": "SFT Surf Foil World Cup Tour",
+          "start": "2026-12-14T14:30:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797258600,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797260400000:programa pagado",
+          "title": "Programa pagado",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T15:30:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797262200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797262200000:fise world series",
+          "title": "FISE World Series",
+          "description": "",
+          "start": "2026-12-14T15:30:00.000Z",
+          "end": "2026-12-14T16:00:00.000Z",
+          "startEpochSeconds": 1797262200,
+          "endEpochSeconds": 1797264000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797264000000:equestrian",
+          "title": "Equestrian",
+          "description": "Global Champions League : Verona",
+          "start": "2026-12-14T16:00:00.000Z",
+          "end": "2026-12-14T16:30:00.000Z",
+          "startEpochSeconds": 1797264000,
+          "endEpochSeconds": 1797265800,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797265800000:equestrian",
+          "title": "Equestrian",
+          "description": "Global Champions League : Verona",
+          "start": "2026-12-14T16:30:00.000Z",
+          "end": "2026-12-14T16:55:00.000Z",
+          "startEpochSeconds": 1797265800,
+          "endEpochSeconds": 1797267300,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797267300000:fútbol turco superliga",
+          "title": "Fútbol Turco Superliga",
+          "description": "Gaziantep FK vs. Besiktas",
+          "start": "2026-12-14T16:55:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797267300,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797274800000:90 in 30",
+          "title": "90 in 30",
+          "description": "2026 FIFA Intercontinental Cup: Mamelodi Sundowns vs. TBD",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T19:30:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797276600,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797276600000:90 in 30",
+          "title": "90 in 30",
+          "description": "Ligue 1 2026-27: Paris Saint-Germain vs. Paris FC",
+          "start": "2026-12-14T19:30:00.000Z",
+          "end": "2026-12-14T20:00:00.000Z",
+          "startEpochSeconds": 1797276600,
+          "endEpochSeconds": 1797278400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797278400000:the express preview",
+          "title": "The Express Preview",
+          "description": "",
+          "start": "2026-12-14T20:00:00.000Z",
+          "end": "2026-12-14T20:10:00.000Z",
+          "startEpochSeconds": 1797278400,
+          "endEpochSeconds": 1797279000,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797279000000:fútbol portugués primeira liga",
+          "title": "Fútbol Portugués Primeira Liga",
+          "description": "Benfica vs. SC Braga",
+          "start": "2026-12-14T20:10:00.000Z",
+          "end": "2026-12-14T22:15:00.000Z",
+          "startEpochSeconds": 1797279000,
+          "endEpochSeconds": 1797286500,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797286500000:best of bein sports",
+          "title": "Best of beIN Sports",
+          "description": "",
+          "start": "2026-12-14T22:15:00.000Z",
+          "end": "2026-12-14T22:30:00.000Z",
+          "startEpochSeconds": 1797286500,
+          "endEpochSeconds": 1797287400,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797287400000:ligue 1 -- highlight show",
+          "title": "Ligue 1 -- Highlight Show",
+          "description": "2026/27: Matchday 14",
+          "start": "2026-12-14T22:30:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797287400,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "C244C48D-3B54-406A-94C9-D63B16318267:1797289200000:pro footvolley tour",
+          "title": "Pro Footvolley Tour",
+          "description": "Hollywood Beach",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T00:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797292800,
+          "source": "bein_us"
         }
       ]
     },
@@ -9437,66 +9347,6 @@
       "name": "beIN SPORTS 6",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:00:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796799600,
-          "source": "bein_us"
-        },
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796799600000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:00:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796799600,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -9776,6 +9626,66 @@
           "startEpochSeconds": 1797202800,
           "endEpochSeconds": 1797217200,
           "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:00:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797231600,
+          "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797231600000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:00:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797231600,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "E56B0905-F99F-4DB1-931E-E6002B530867:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
+          "source": "bein_us"
         }
       ]
     },
@@ -9784,76 +9694,6 @@
       "name": "beIN SPORTS 3",
       "region": "en-us",
       "programmes": [
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796770800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-08T23:00:00.000Z",
-          "end": "2026-12-09T03:00:00.000Z",
-          "startEpochSeconds": 1796770800,
-          "endEpochSeconds": 1796785200,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796785200000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T03:00:00.000Z",
-          "end": "2026-12-09T07:30:00.000Z",
-          "startEpochSeconds": 1796785200,
-          "endEpochSeconds": 1796801400,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796801400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T07:30:00.000Z",
-          "end": "2026-12-09T11:00:00.000Z",
-          "startEpochSeconds": 1796801400,
-          "endEpochSeconds": 1796814000,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796814000000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T11:00:00.000Z",
-          "end": "2026-12-09T15:00:00.000Z",
-          "startEpochSeconds": 1796814000,
-          "endEpochSeconds": 1796828400,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796828400000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T15:00:00.000Z",
-          "end": "2026-12-09T16:55:00.000Z",
-          "startEpochSeconds": 1796828400,
-          "endEpochSeconds": 1796835300,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796835300000:copa intercontinental de la fifa",
-          "title": "Copa Intercontinental de la FIFA",
-          "description": "Palmeiras vs. Toluca",
-          "start": "2026-12-09T16:55:00.000Z",
-          "end": "2026-12-09T19:00:00.000Z",
-          "startEpochSeconds": 1796835300,
-          "endEpochSeconds": 1796842800,
-          "source": "bein_us"
-        },
-        {
-          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796842800000:sign off",
-          "title": "SIGN OFF",
-          "description": "",
-          "start": "2026-12-09T19:00:00.000Z",
-          "end": "2026-12-09T23:00:00.000Z",
-          "startEpochSeconds": 1796842800,
-          "endEpochSeconds": 1796857200,
-          "source": "bein_us"
-        },
         {
           "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1796857200000:sign off",
           "title": "SIGN OFF",
@@ -10212,6 +10052,66 @@
           "end": "2026-12-14T03:00:00.000Z",
           "startEpochSeconds": 1797198300,
           "endEpochSeconds": 1797217200,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797217200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T03:00:00.000Z",
+          "end": "2026-12-14T07:30:00.000Z",
+          "startEpochSeconds": 1797217200,
+          "endEpochSeconds": 1797233400,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797233400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T07:30:00.000Z",
+          "end": "2026-12-14T11:00:00.000Z",
+          "startEpochSeconds": 1797233400,
+          "endEpochSeconds": 1797246000,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797246000000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T11:00:00.000Z",
+          "end": "2026-12-14T15:00:00.000Z",
+          "startEpochSeconds": 1797246000,
+          "endEpochSeconds": 1797260400,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797260400000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T15:00:00.000Z",
+          "end": "2026-12-14T19:00:00.000Z",
+          "startEpochSeconds": 1797260400,
+          "endEpochSeconds": 1797274800,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797274800000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T19:00:00.000Z",
+          "end": "2026-12-14T23:00:00.000Z",
+          "startEpochSeconds": 1797274800,
+          "endEpochSeconds": 1797289200,
+          "source": "bein_us"
+        },
+        {
+          "id": "90E69FC7-AA8C-40F2-B35F-EBD174495F76:1797289200000:sign off",
+          "title": "SIGN OFF",
+          "description": "",
+          "start": "2026-12-14T23:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z",
+          "startEpochSeconds": 1797289200,
+          "endEpochSeconds": 1797303600,
           "source": "bein_us"
         }
       ]
