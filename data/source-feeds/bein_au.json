@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-au",
   "timezone": "UTC",
-  "generatedAt": "2026-12-10T14:30:06.995Z",
+  "generatedAt": "2026-12-11T09:16:39.640Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 4,
-    "programmesFound": 424,
+    "programmesFound": 434,
     "successfulRequests": 20,
     "failedRequests": 0
   },
@@ -20,336 +20,6 @@
       "name": "beIN SPORTS XTRA",
       "region": "en-au",
       "programmes": [
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796860800000:frosinone vs inter",
-          "title": "Frosinone vs Inter",
-          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
-          "start": "2026-12-10T00:00:00.000Z",
-          "end": "2026-12-10T00:30:00.000Z",
-          "startEpochSeconds": 1796860800,
-          "endEpochSeconds": 1796862600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796862600000:matchday 14",
-          "title": "Matchday 14",
-          "description": "Full Impact captures the excitement and tension of the weekend highlights, delivering an unparalleled review of Serie A.",
-          "start": "2026-12-10T00:30:00.000Z",
-          "end": "2026-12-10T01:00:00.000Z",
-          "startEpochSeconds": 1796862600,
-          "endEpochSeconds": 1796864400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796864400000:matchday 19",
-          "title": "Matchday 19",
-          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
-          "start": "2026-12-10T01:00:00.000Z",
-          "end": "2026-12-10T01:30:00.000Z",
-          "startEpochSeconds": 1796864400,
-          "endEpochSeconds": 1796866200,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796866200000:matchday 12",
-          "title": "Matchday 12",
-          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
-          "start": "2026-12-10T01:30:00.000Z",
-          "end": "2026-12-10T02:30:00.000Z",
-          "startEpochSeconds": 1796866200,
-          "endEpochSeconds": 1796869800,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796869800000:matchday 15",
-          "title": "Matchday 15",
-          "description": "Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.",
-          "start": "2026-12-10T02:30:00.000Z",
-          "end": "2026-12-10T03:00:00.000Z",
-          "startEpochSeconds": 1796869800,
-          "endEpochSeconds": 1796871600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796871600000:napoli vs lecce",
-          "title": "Napoli vs Lecce",
-          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
-          "start": "2026-12-10T03:00:00.000Z",
-          "end": "2026-12-10T03:30:00.000Z",
-          "startEpochSeconds": 1796871600,
-          "endEpochSeconds": 1796873400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796873400000:matchday 14",
-          "title": "Matchday 14",
-          "description": "Full Impact captures the excitement and tension of the weekend highlights, delivering an unparalleled review of Serie A.",
-          "start": "2026-12-10T03:30:00.000Z",
-          "end": "2026-12-10T04:00:00.000Z",
-          "startEpochSeconds": 1796873400,
-          "endEpochSeconds": 1796875200,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796875200000:matchday 19",
-          "title": "Matchday 19",
-          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
-          "start": "2026-12-10T04:00:00.000Z",
-          "end": "2026-12-10T04:30:00.000Z",
-          "startEpochSeconds": 1796875200,
-          "endEpochSeconds": 1796877000,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796877000000:matchday 12",
-          "title": "Matchday 12",
-          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
-          "start": "2026-12-10T04:30:00.000Z",
-          "end": "2026-12-10T05:30:00.000Z",
-          "startEpochSeconds": 1796877000,
-          "endEpochSeconds": 1796880600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796880600000:matchday 15",
-          "title": "Matchday 15",
-          "description": "Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.",
-          "start": "2026-12-10T05:30:00.000Z",
-          "end": "2026-12-10T06:00:00.000Z",
-          "startEpochSeconds": 1796880600,
-          "endEpochSeconds": 1796882400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796882400000:napoli vs lecce",
-          "title": "Napoli vs Lecce",
-          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
-          "start": "2026-12-10T06:00:00.000Z",
-          "end": "2026-12-10T06:30:00.000Z",
-          "startEpochSeconds": 1796882400,
-          "endEpochSeconds": 1796884200,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796884200000:matchday 14",
-          "title": "Matchday 14",
-          "description": "Full Impact captures the excitement and tension of the weekend highlights, delivering an unparalleled review of Serie A.",
-          "start": "2026-12-10T06:30:00.000Z",
-          "end": "2026-12-10T07:00:00.000Z",
-          "startEpochSeconds": 1796884200,
-          "endEpochSeconds": 1796886000,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796886000000:best of november",
-          "title": "Best of November",
-          "description": "Unique insights and behind the scenes stories about Bundesliga clubs and players.Unique insights and behind the scenes stories about Bundesliga clubs and players.",
-          "start": "2026-12-10T07:00:00.000Z",
-          "end": "2026-12-10T07:30:00.000Z",
-          "startEpochSeconds": 1796886000,
-          "endEpochSeconds": 1796887800,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796887800000:episode number 16",
-          "title": "Episode Number 16",
-          "description": "Weekly preview show with all relevant information on upcoming matches and the latest news from the BundesligaWeekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga",
-          "start": "2026-12-10T07:30:00.000Z",
-          "end": "2026-12-10T08:00:00.000Z",
-          "startEpochSeconds": 1796887800,
-          "endEpochSeconds": 1796889600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796889600000:frankfurt vs werder bremen",
-          "title": "Frankfurt vs Werder Bremen",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T08:00:00.000Z",
-          "end": "2026-12-10T08:30:00.000Z",
-          "startEpochSeconds": 1796889600,
-          "endEpochSeconds": 1796891400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796891400000:schalke vs dortmund",
-          "title": "Schalke vs Dortmund",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T08:30:00.000Z",
-          "end": "2026-12-10T09:00:00.000Z",
-          "startEpochSeconds": 1796891400,
-          "endEpochSeconds": 1796893200,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796893200000:matchday 12",
-          "title": "Matchday 12",
-          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
-          "start": "2026-12-10T09:00:00.000Z",
-          "end": "2026-12-10T10:00:00.000Z",
-          "startEpochSeconds": 1796893200,
-          "endEpochSeconds": 1796896800,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796896800000:newcastle vs man united",
-          "title": "Newcastle vs Man United",
-          "description": "Enjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTSEnjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTS",
-          "start": "2026-12-10T10:00:00.000Z",
-          "end": "2026-12-10T12:00:00.000Z",
-          "startEpochSeconds": 1796896800,
-          "endEpochSeconds": 1796904000,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796904000000:van nistelrooy",
-          "title": "Van Nistelrooy",
-          "description": "Enjoy exclusive access to programming related to the Red Devils as part of MUTV, only on beIN SportsIn this MUTV special, enjoy every goal from this United legend, from 1 yard tap-ins to 30 yard screamers and everything in between.",
-          "start": "2026-12-10T12:00:00.000Z",
-          "end": "2026-12-10T13:00:00.000Z",
-          "startEpochSeconds": 1796904000,
-          "endEpochSeconds": 1796907600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796907600000:internacional vs chivas guadalajara - final 2010",
-          "title": "Internacional vs Chivas Guadalajara - Final 2010",
-          "description": "2010: Guadalajara was playing in their first finals and is the second Mexican team to reach this stage of the Copa Libertadores. Internacional was making their third finals appearance, having finished 2nd in 1980 and winning it in 2006.",
-          "start": "2026-12-10T13:00:00.000Z",
-          "end": "2026-12-10T13:50:00.000Z",
-          "startEpochSeconds": 1796907600,
-          "endEpochSeconds": 1796910600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796910600000:cruzeiro vs estudiantes - final 2009",
-          "title": "Cruzeiro vs Estudiantes - Final 2009",
-          "description": "2009: Kléber scored two goals in less than five minutes, bringing Cruzeiro to victory and two champion of the Libertadores.",
-          "start": "2026-12-10T13:50:00.000Z",
-          "end": "2026-12-10T14:40:00.000Z",
-          "startEpochSeconds": 1796910600,
-          "endEpochSeconds": 1796913600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796913600000:corinthians vs colo colo - r16 2018",
-          "title": "Corinthians vs Colo Colo - R16 2018",
-          "description": "2018: After 11 years of absence in the international league, Chillean football team Colo Colo also known as Los Albos finally reposition itself by defeating the Brazilian Corinthians 1-0.",
-          "start": "2026-12-10T14:40:00.000Z",
-          "end": "2026-12-10T15:30:00.000Z",
-          "startEpochSeconds": 1796913600,
-          "endEpochSeconds": 1796916600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796916600000:atletico mg vs newell's - sf 2013",
-          "title": "Atletico MG vs Newell's - SF 2013",
-          "description": "This was the Atlético Mineiro team led by Ronaldinho in 2013. Atlético has lost the first leg in Argentina by 2-0. Playing the second leg at home, Atlético came strong and scored right in the beginning of the match, at the 3 minute mark. The Brazilian team won the second leg by 2-0 and the match went to penalties.",
-          "start": "2026-12-10T15:30:00.000Z",
-          "end": "2026-12-10T16:20:00.000Z",
-          "startEpochSeconds": 1796916600,
-          "endEpochSeconds": 1796919600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796919600000:corinthians vs santos - sf 2012",
-          "title": "Corinthians vs Santos - SF 2012",
-          "description": "This semifinal match was between Santos, current champions led by Neymar and the undefeated Corinthians, which was trying to reach the finals for the first time.",
-          "start": "2026-12-10T16:20:00.000Z",
-          "end": "2026-12-10T17:10:00.000Z",
-          "startEpochSeconds": 1796919600,
-          "endEpochSeconds": 1796922600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796922600000:lanus vs gremio - final 2017",
-          "title": "Lanus vs Gremio - Final 2017",
-          "description": "2017: Gremio's coach Renato Portaluppi won his first continental title as a manager through goals from Fernandinho and Luan.",
-          "start": "2026-12-10T17:10:00.000Z",
-          "end": "2026-12-10T18:00:00.000Z",
-          "startEpochSeconds": 1796922600,
-          "endEpochSeconds": 1796925600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796925600000:road to the final",
-          "title": "Road to the Final",
-          "description": "All the highlights from every round of the 2026 Copa Libertadores. South America's premier club football tournament.All the highlights from every round of the 2026 Copa Libertadores. South America's premier club football tournament.",
-          "start": "2026-12-10T18:00:00.000Z",
-          "end": "2026-12-10T18:30:00.000Z",
-          "startEpochSeconds": 1796925600,
-          "endEpochSeconds": 1796927400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796927400000:final",
-          "title": "Final",
-          "description": "All the highlights from every round of the 2026 Copa Libertadores. South America's premier club football tournament.All the highlights from every round of the 2026 Copa Libertadores. South America's premier club football tournament.",
-          "start": "2026-12-10T18:30:00.000Z",
-          "end": "2026-12-10T19:00:00.000Z",
-          "startEpochSeconds": 1796927400,
-          "endEpochSeconds": 1796929200,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796929200000:best of november",
-          "title": "Best of November",
-          "description": "Unique insights and behind the scenes stories about Bundesliga clubs and players.Unique insights and behind the scenes stories about Bundesliga clubs and players.",
-          "start": "2026-12-10T19:00:00.000Z",
-          "end": "2026-12-10T19:30:00.000Z",
-          "startEpochSeconds": 1796929200,
-          "endEpochSeconds": 1796931000,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796931000000:episode number 16",
-          "title": "Episode Number 16",
-          "description": "Weekly preview show with all relevant information on upcoming matches and the latest news from the BundesligaWeekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga",
-          "start": "2026-12-10T19:30:00.000Z",
-          "end": "2026-12-10T20:00:00.000Z",
-          "startEpochSeconds": 1796931000,
-          "endEpochSeconds": 1796932800,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796932800000:frankfurt vs werder bremen",
-          "title": "Frankfurt vs Werder Bremen",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T20:00:00.000Z",
-          "end": "2026-12-10T20:30:00.000Z",
-          "startEpochSeconds": 1796932800,
-          "endEpochSeconds": 1796934600,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796934600000:schalke vs dortmund",
-          "title": "Schalke vs Dortmund",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T20:30:00.000Z",
-          "end": "2026-12-10T21:00:00.000Z",
-          "startEpochSeconds": 1796934600,
-          "endEpochSeconds": 1796936400,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796936400000:matchday 12",
-          "title": "Matchday 12",
-          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
-          "start": "2026-12-10T21:00:00.000Z",
-          "end": "2026-12-10T22:00:00.000Z",
-          "startEpochSeconds": 1796936400,
-          "endEpochSeconds": 1796940000,
-          "source": "bein_au"
-        },
-        {
-          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796940000000:newcastle vs man united",
-          "title": "Newcastle vs Man United",
-          "description": "Enjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTSEnjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTS",
-          "start": "2026-12-10T22:00:00.000Z",
-          "end": "2026-12-11T00:00:00.000Z",
-          "startEpochSeconds": 1796940000,
-          "endEpochSeconds": 1796947200,
-          "source": "bein_au"
-        },
         {
           "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1796947200000:van nistelrooy",
           "title": "Van Nistelrooy",
@@ -1299,6 +969,296 @@
           "startEpochSeconds": 1797289800,
           "endEpochSeconds": 1797292800,
           "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797292800000:road to the final",
+          "title": "Road to the Final",
+          "description": "All the thrilling highlights from the 2026 edition of the Copa Sudamericana.All the thrilling highlights from the 2026 edition of the Copa Sudamericana.",
+          "start": "2026-12-15T00:00:00.000Z",
+          "end": "2026-12-15T00:30:00.000Z",
+          "startEpochSeconds": 1797292800,
+          "endEpochSeconds": 1797294600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797294600000:final",
+          "title": "Final",
+          "description": "All the thrilling highlights from the 2026 edition of the Copa Sudamericana.All the thrilling highlights from the 2026 edition of the Copa Sudamericana.",
+          "start": "2026-12-15T00:30:00.000Z",
+          "end": "2026-12-15T01:00:00.000Z",
+          "startEpochSeconds": 1797294600,
+          "endEpochSeconds": 1797296400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797296400000:england vs spain",
+          "title": "England vs Spain",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T02:50:00.000Z",
+          "startEpochSeconds": 1797296400,
+          "endEpochSeconds": 1797303000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797303000000:croatia vs england",
+          "title": "Croatia vs England",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T02:50:00.000Z",
+          "end": "2026-12-15T04:40:00.000Z",
+          "startEpochSeconds": 1797303000,
+          "endEpochSeconds": 1797309600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797309600000:england vs czechia",
+          "title": "England vs Czechia",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T04:40:00.000Z",
+          "end": "2026-12-15T06:30:00.000Z",
+          "startEpochSeconds": 1797309600,
+          "endEpochSeconds": 1797316200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797316200000:spain vs portugal",
+          "title": "Spain vs Portugal",
+          "description": "We look back at some of the classic UEFA Nations League matches.",
+          "start": "2026-12-15T06:30:00.000Z",
+          "end": "2026-12-15T07:00:00.000Z",
+          "startEpochSeconds": 1797316200,
+          "endEpochSeconds": 1797318000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797318000000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T07:00:00.000Z",
+          "end": "2026-12-15T07:30:00.000Z",
+          "startEpochSeconds": 1797318000,
+          "endEpochSeconds": 1797319800,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797319800000:matchday 13",
+          "title": "Matchday 13",
+          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
+          "start": "2026-12-15T07:30:00.000Z",
+          "end": "2026-12-15T08:30:00.000Z",
+          "startEpochSeconds": 1797319800,
+          "endEpochSeconds": 1797323400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797323400000:malaga vs barcelona",
+          "title": "Malaga vs Barcelona",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T08:30:00.000Z",
+          "end": "2026-12-15T09:00:00.000Z",
+          "startEpochSeconds": 1797323400,
+          "endEpochSeconds": 1797325200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797325200000:real betis vs racing de santander",
+          "title": "Real Betis vs Racing de Santander",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T09:00:00.000Z",
+          "end": "2026-12-15T09:30:00.000Z",
+          "startEpochSeconds": 1797325200,
+          "endEpochSeconds": 1797327000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797327000000:atletico madrid vs valencia",
+          "title": "Atletico Madrid vs Valencia",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T09:30:00.000Z",
+          "end": "2026-12-15T10:00:00.000Z",
+          "startEpochSeconds": 1797327000,
+          "endEpochSeconds": 1797328800,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797328800000:como 1907 vs bologna",
+          "title": "Como 1907 vs Bologna",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T10:00:00.000Z",
+          "end": "2026-12-15T10:30:00.000Z",
+          "startEpochSeconds": 1797328800,
+          "endEpochSeconds": 1797330600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797330600000:lazio vs roma",
+          "title": "Lazio vs Roma",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T10:30:00.000Z",
+          "end": "2026-12-15T11:00:00.000Z",
+          "startEpochSeconds": 1797330600,
+          "endEpochSeconds": 1797332400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797332400000:inter vs torino",
+          "title": "Inter vs Torino",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T11:00:00.000Z",
+          "end": "2026-12-15T11:30:00.000Z",
+          "startEpochSeconds": 1797332400,
+          "endEpochSeconds": 1797334200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797334200000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T11:30:00.000Z",
+          "end": "2026-12-15T12:00:00.000Z",
+          "startEpochSeconds": 1797334200,
+          "endEpochSeconds": 1797336000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797336000000:matchday 13",
+          "title": "Matchday 13",
+          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
+          "start": "2026-12-15T12:00:00.000Z",
+          "end": "2026-12-15T13:00:00.000Z",
+          "startEpochSeconds": 1797336000,
+          "endEpochSeconds": 1797339600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797339600000:england vs spain",
+          "title": "England vs Spain",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T13:00:00.000Z",
+          "end": "2026-12-15T14:50:00.000Z",
+          "startEpochSeconds": 1797339600,
+          "endEpochSeconds": 1797346200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797346200000:croatia vs england",
+          "title": "Croatia vs England",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T14:50:00.000Z",
+          "end": "2026-12-15T16:40:00.000Z",
+          "startEpochSeconds": 1797346200,
+          "endEpochSeconds": 1797352800,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797352800000:england vs czechia",
+          "title": "England vs Czechia",
+          "description": "The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027The UEFA Nations League 2026/27 is the fifth edition of the European international football competition. It features 54 national teams divided into four leagues. The league phase takes place in the fall of 2026, with the title decided at the Nations League Finals in June 2027",
+          "start": "2026-12-15T16:40:00.000Z",
+          "end": "2026-12-15T18:30:00.000Z",
+          "startEpochSeconds": 1797352800,
+          "endEpochSeconds": 1797359400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797359400000:spain vs portugal",
+          "title": "Spain vs Portugal",
+          "description": "We look back at some of the classic UEFA Nations League matches.",
+          "start": "2026-12-15T18:30:00.000Z",
+          "end": "2026-12-15T19:00:00.000Z",
+          "startEpochSeconds": 1797359400,
+          "endEpochSeconds": 1797361200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797361200000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T19:00:00.000Z",
+          "end": "2026-12-15T19:30:00.000Z",
+          "startEpochSeconds": 1797361200,
+          "endEpochSeconds": 1797363000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797363000000:matchday 13",
+          "title": "Matchday 13",
+          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
+          "start": "2026-12-15T19:30:00.000Z",
+          "end": "2026-12-15T20:30:00.000Z",
+          "startEpochSeconds": 1797363000,
+          "endEpochSeconds": 1797366600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797366600000:malaga vs barcelona",
+          "title": "Malaga vs Barcelona",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T20:30:00.000Z",
+          "end": "2026-12-15T21:00:00.000Z",
+          "startEpochSeconds": 1797366600,
+          "endEpochSeconds": 1797368400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797368400000:real betis vs racing de santander",
+          "title": "Real Betis vs Racing de Santander",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T21:00:00.000Z",
+          "end": "2026-12-15T21:30:00.000Z",
+          "startEpochSeconds": 1797368400,
+          "endEpochSeconds": 1797370200,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797370200000:atletico madrid vs valencia",
+          "title": "Atletico Madrid vs Valencia",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T21:30:00.000Z",
+          "end": "2026-12-15T22:00:00.000Z",
+          "startEpochSeconds": 1797370200,
+          "endEpochSeconds": 1797372000,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797372000000:como 1907 vs bologna",
+          "title": "Como 1907 vs Bologna",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T22:00:00.000Z",
+          "end": "2026-12-15T22:30:00.000Z",
+          "startEpochSeconds": 1797372000,
+          "endEpochSeconds": 1797373800,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797373800000:lazio vs roma",
+          "title": "Lazio vs Roma",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T22:30:00.000Z",
+          "end": "2026-12-15T23:00:00.000Z",
+          "startEpochSeconds": 1797373800,
+          "endEpochSeconds": 1797375600,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797375600000:inter vs torino",
+          "title": "Inter vs Torino",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T23:00:00.000Z",
+          "end": "2026-12-15T23:30:00.000Z",
+          "startEpochSeconds": 1797375600,
+          "endEpochSeconds": 1797377400,
+          "source": "bein_au"
+        },
+        {
+          "id": "C938A2D0-375A-4876-B05D-08EE29D33B07:1797377400000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T23:30:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z",
+          "startEpochSeconds": 1797377400,
+          "endEpochSeconds": 1797379200,
+          "source": "bein_au"
         }
       ]
     },
@@ -1307,196 +1267,6 @@
       "name": "beIN SPORTS 2",
       "region": "en-au",
       "programmes": [
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796854800000:athletic bilbao vs real madrid",
-          "title": "Athletic Bilbao vs Real Madrid",
-          "description": "Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.Extensive coverage from every round of the Spanish LaLiga, Spain's top division of football with the World's biggest teams.",
-          "start": "2026-12-09T22:20:00.000Z",
-          "end": "2026-12-10T00:10:00.000Z",
-          "startEpochSeconds": 1796854800,
-          "endEpochSeconds": 1796861400,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796861400000:southampton vs burnley",
-          "title": "Southampton vs Burnley",
-          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
-          "start": "2026-12-10T00:10:00.000Z",
-          "end": "2026-12-10T02:00:00.000Z",
-          "startEpochSeconds": 1796861400,
-          "endEpochSeconds": 1796868000,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796868000000:west ham vs middlesbrough",
-          "title": "West Ham vs Middlesbrough",
-          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
-          "start": "2026-12-10T02:00:00.000Z",
-          "end": "2026-12-10T03:50:00.000Z",
-          "startEpochSeconds": 1796868000,
-          "endEpochSeconds": 1796874600,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796874600000:vini jr",
-          "title": "Vini Jr",
-          "description": "Relive every goal from the best players in 2024/25 season.Relive every goal from the best players in 2024/25 season.",
-          "start": "2026-12-10T03:50:00.000Z",
-          "end": "2026-12-10T04:00:00.000Z",
-          "startEpochSeconds": 1796874600,
-          "endEpochSeconds": 1796875200,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796875200000:joe hart",
-          "title": "Joe Hart",
-          "description": "Joe Hart sits down to talk about his time at Manchester City, his England career, and the challenges of goalkeeping at the highest levelIn this beIN Stories original series, Mikael Silvestre talks to legends of the game about the defining moments of their careers.",
-          "start": "2026-12-10T04:00:00.000Z",
-          "end": "2026-12-10T05:00:00.000Z",
-          "startEpochSeconds": 1796875200,
-          "endEpochSeconds": 1796878800,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796878800000:joe cole",
-          "title": "Joe Cole",
-          "description": "Joe Cole & Mikael Silvestre on London market stalls, appalling training grounds, Jose Mourinho and coaching ambitionsIn this beIN Stories original series, Mikael Silvestre talks to legends of the game about the defining moments of their careers.",
-          "start": "2026-12-10T05:00:00.000Z",
-          "end": "2026-12-10T06:00:00.000Z",
-          "startEpochSeconds": 1796878800,
-          "endEpochSeconds": 1796882400,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796882400000:ashley cole",
-          "title": "Ashley Cole",
-          "description": "Ashley Cole & Mikael Silvestre on flying pizzas, Mourinho vs Wenger vs Ferguson, and the World Cup England could have won.In this beIN Stories original series, Mikael Silvestre talks to legends of the game about the defining moments of their careers.",
-          "start": "2026-12-10T06:00:00.000Z",
-          "end": "2026-12-10T07:00:00.000Z",
-          "startEpochSeconds": 1796882400,
-          "endEpochSeconds": 1796886000,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796886000000:man united vs coventry",
-          "title": "Man United vs Coventry",
-          "description": "Enjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTSEnjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTS",
-          "start": "2026-12-10T07:00:00.000Z",
-          "end": "2026-12-10T09:00:00.000Z",
-          "startEpochSeconds": 1796886000,
-          "endEpochSeconds": 1796893200,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796893200000:man united vs coventry",
-          "title": "Man United vs Coventry",
-          "description": "Directly after the final whistle of every Manchester United match the MUTV team review the game and all the talking points.Directly after the final whistle of every Manchester United match the MUTV team review the game and all the talking points.",
-          "start": "2026-12-10T09:00:00.000Z",
-          "end": "2026-12-10T09:30:00.000Z",
-          "startEpochSeconds": 1796893200,
-          "endEpochSeconds": 1796895000,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796895000000:van persie",
-          "title": "Van Persie",
-          "description": "Enjoy exclusive access to programming related to the Red Devils as part of MUTV, only on beIN SportsIn this MUTV special, enjoy every goal from this United legend, from 1 yard tap-ins to 30 yard screamers and everything in between.",
-          "start": "2026-12-10T09:30:00.000Z",
-          "end": "2026-12-10T10:00:00.000Z",
-          "startEpochSeconds": 1796895000,
-          "endEpochSeconds": 1796896800,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796896800000:barcelona vs osasuna - 2016/17",
-          "title": "Barcelona vs Osasuna - 2016/17",
-          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
-          "start": "2026-12-10T10:00:00.000Z",
-          "end": "2026-12-10T10:30:00.000Z",
-          "startEpochSeconds": 1796896800,
-          "endEpochSeconds": 1796898600,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796898600000:real madrid vs celta vigo - 2017/18",
-          "title": "Real Madrid vs Celta Vigo - 2017/18",
-          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
-          "start": "2026-12-10T10:30:00.000Z",
-          "end": "2026-12-10T11:00:00.000Z",
-          "startEpochSeconds": 1796898600,
-          "endEpochSeconds": 1796900400,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796900400000:toulouse vs psg",
-          "title": "Toulouse vs PSG",
-          "description": "Catch every PSG match from Ligue 1 and Coupe de France amongst others only on beIN SportsCatch every PSG match from Ligue 1 and Coupe de France amongst others only on beIN Sports",
-          "start": "2026-12-10T11:00:00.000Z",
-          "end": "2026-12-10T13:00:00.000Z",
-          "startEpochSeconds": 1796900400,
-          "endEpochSeconds": 1796907600,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796907600000:frosinone vs inter",
-          "title": "Frosinone vs Inter",
-          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
-          "start": "2026-12-10T13:00:00.000Z",
-          "end": "2026-12-10T14:50:00.000Z",
-          "startEpochSeconds": 1796907600,
-          "endEpochSeconds": 1796914200,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796914200000:juventus vs udinese",
-          "title": "Juventus vs Udinese",
-          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
-          "start": "2026-12-10T14:50:00.000Z",
-          "end": "2026-12-10T16:40:00.000Z",
-          "startEpochSeconds": 1796914200,
-          "endEpochSeconds": 1796920800,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796920800000:milan vs parma",
-          "title": "Milan vs Parma",
-          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
-          "start": "2026-12-10T16:40:00.000Z",
-          "end": "2026-12-10T18:30:00.000Z",
-          "startEpochSeconds": 1796920800,
-          "endEpochSeconds": 1796927400,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796927400000:celtic vs rangers - 2017/18",
-          "title": "Celtic vs Rangers - 2017/18",
-          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
-          "start": "2026-12-10T18:30:00.000Z",
-          "end": "2026-12-10T19:00:00.000Z",
-          "startEpochSeconds": 1796927400,
-          "endEpochSeconds": 1796929200,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796929200000:rangers vs celtic 2024/25",
-          "title": "Rangers vs Celtic 2024/25",
-          "description": "Rewind the clock and enjoy some of the classic matches from SPFL.Rewind the clock and enjoy some of the classic matches from SPFL.",
-          "start": "2026-12-10T19:00:00.000Z",
-          "end": "2026-12-10T20:50:00.000Z",
-          "startEpochSeconds": 1796929200,
-          "endEpochSeconds": 1796935800,
-          "source": "bein_au"
-        },
-        {
-          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796935800000:rangers vs celtic 2024/25",
-          "title": "Rangers vs Celtic 2024/25",
-          "description": "Rewind the clock and enjoy some of the classic matches from SPFL.Rewind the clock and enjoy some of the classic matches from SPFL.",
-          "start": "2026-12-10T20:50:00.000Z",
-          "end": "2026-12-10T22:40:00.000Z",
-          "startEpochSeconds": 1796935800,
-          "endEpochSeconds": 1796942400,
-          "source": "bein_au"
-        },
         {
           "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1796942400000:celtic vs rangers 2025/26",
           "title": "Celtic vs Rangers 2025/26",
@@ -2426,6 +2196,236 @@
           "startEpochSeconds": 1797285600,
           "endEpochSeconds": 1797292800,
           "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797292800000:episode number 17",
+          "title": "Episode Number 17",
+          "description": "The official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supportersThe official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supporters",
+          "start": "2026-12-15T00:00:00.000Z",
+          "end": "2026-12-15T00:30:00.000Z",
+          "startEpochSeconds": 1797292800,
+          "endEpochSeconds": 1797294600,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797294600000:liverpool vs porto - ucl",
+          "title": "Liverpool vs Porto - UCL",
+          "description": "Enjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTSEnjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTS",
+          "start": "2026-12-15T00:30:00.000Z",
+          "end": "2026-12-15T01:00:00.000Z",
+          "startEpochSeconds": 1797294600,
+          "endEpochSeconds": 1797296400,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797296400000:bolton vs wrexham",
+          "title": "Bolton vs Wrexham",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T02:50:00.000Z",
+          "startEpochSeconds": 1797296400,
+          "endEpochSeconds": 1797303000,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797303000000:stoke vs west brom",
+          "title": "Stoke vs West Brom",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T02:50:00.000Z",
+          "end": "2026-12-15T04:40:00.000Z",
+          "startEpochSeconds": 1797303000,
+          "endEpochSeconds": 1797309600,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797309600000:charlton vs swansea",
+          "title": "Charlton vs Swansea",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T04:40:00.000Z",
+          "end": "2026-12-15T06:30:00.000Z",
+          "startEpochSeconds": 1797309600,
+          "endEpochSeconds": 1797316200,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797316200000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T06:30:00.000Z",
+          "end": "2026-12-15T07:00:00.000Z",
+          "startEpochSeconds": 1797316200,
+          "endEpochSeconds": 1797318000,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797318000000:liverpool vs leeds",
+          "title": "Liverpool vs Leeds",
+          "description": "Enjoy every Liverpool match from the Premier League, FA Cup and Carabao Cup and friendlies, from LFCTV on beIN SPORTSEnjoy every Liverpool match from the Premier League, FA Cup and Carabao Cup and friendlies, from LFCTV on beIN SPORTS",
+          "start": "2026-12-15T07:00:00.000Z",
+          "end": "2026-12-15T09:00:00.000Z",
+          "startEpochSeconds": 1797318000,
+          "endEpochSeconds": 1797325200,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797325200000:episode number 17",
+          "title": "Episode Number 17",
+          "description": "The official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supportersThe official LFCTV weekly magazine program featuring news, stories, videos and social media highlights from across Liverpool football club, its players and supporters",
+          "start": "2026-12-15T09:00:00.000Z",
+          "end": "2026-12-15T09:30:00.000Z",
+          "startEpochSeconds": 1797325200,
+          "endEpochSeconds": 1797327000,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797327000000:liverpool vs porto - ucl",
+          "title": "Liverpool vs Porto - UCL",
+          "description": "Enjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTSEnjoy match highlights from Liverpool's Premier League, FA Cup, Carabao Cup and UEFA Champions League games from LFCTV on beIN SPORTS",
+          "start": "2026-12-15T09:30:00.000Z",
+          "end": "2026-12-15T10:00:00.000Z",
+          "startEpochSeconds": 1797327000,
+          "endEpochSeconds": 1797328800,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797328800000:hibernian vs rangers - final",
+          "title": "Hibernian vs Rangers - Final",
+          "description": "40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?",
+          "start": "2026-12-15T10:00:00.000Z",
+          "end": "2026-12-15T12:00:00.000Z",
+          "startEpochSeconds": 1797328800,
+          "endEpochSeconds": 1797336000,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797336000000:rangers vs celtic - 2017/18",
+          "title": "Rangers vs Celtic - 2017/18",
+          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
+          "start": "2026-12-15T12:00:00.000Z",
+          "end": "2026-12-15T12:30:00.000Z",
+          "startEpochSeconds": 1797336000,
+          "endEpochSeconds": 1797337800,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797337800000:celtic vs rangers - 2018/19",
+          "title": "Celtic vs Rangers - 2018/19",
+          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
+          "start": "2026-12-15T12:30:00.000Z",
+          "end": "2026-12-15T13:00:00.000Z",
+          "startEpochSeconds": 1797337800,
+          "endEpochSeconds": 1797339600,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797339600000:rangers vs celtic - 2018/19",
+          "title": "Rangers vs Celtic - 2018/19",
+          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
+          "start": "2026-12-15T13:00:00.000Z",
+          "end": "2026-12-15T13:30:00.000Z",
+          "startEpochSeconds": 1797339600,
+          "endEpochSeconds": 1797341400,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797341400000:celtic vs rangers - 2019/20",
+          "title": "Celtic vs Rangers - 2019/20",
+          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
+          "start": "2026-12-15T13:30:00.000Z",
+          "end": "2026-12-15T14:00:00.000Z",
+          "startEpochSeconds": 1797341400,
+          "endEpochSeconds": 1797343200,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797343200000:atalanta vs genoa",
+          "title": "Atalanta vs Genoa",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T14:00:00.000Z",
+          "end": "2026-12-15T15:50:00.000Z",
+          "startEpochSeconds": 1797343200,
+          "endEpochSeconds": 1797349800,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797349800000:inter vs torino",
+          "title": "Inter vs Torino",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T15:50:00.000Z",
+          "end": "2026-12-15T17:40:00.000Z",
+          "startEpochSeconds": 1797349800,
+          "endEpochSeconds": 1797356400,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797356400000:juventus vs monza",
+          "title": "Juventus vs Monza",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T17:40:00.000Z",
+          "end": "2026-12-15T19:30:00.000Z",
+          "startEpochSeconds": 1797356400,
+          "endEpochSeconds": 1797363000,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797363000000:napoli vs milan",
+          "title": "Napoli vs Milan",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T19:30:00.000Z",
+          "end": "2026-12-15T20:00:00.000Z",
+          "startEpochSeconds": 1797363000,
+          "endEpochSeconds": 1797364800,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797364800000:lazio vs roma",
+          "title": "Lazio vs Roma",
+          "description": "Exclusive coverage from every round of the Serie A, Italy's top division of football.Exclusive coverage from every round of the Serie A, Italy's top division of football.",
+          "start": "2026-12-15T20:00:00.000Z",
+          "end": "2026-12-15T20:30:00.000Z",
+          "startEpochSeconds": 1797364800,
+          "endEpochSeconds": 1797366600,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797366600000:chicharito",
+          "title": "Chicharito",
+          "description": "Enjoy exclusive access to programming related to the Red Devils as part of MUTV, only on beIN SportsIn this MUTV special, enjoy every goal from this United legend, from 1 yard tap-ins to 30 yard screamers and everything in between.",
+          "start": "2026-12-15T20:30:00.000Z",
+          "end": "2026-12-15T21:00:00.000Z",
+          "startEpochSeconds": 1797366600,
+          "endEpochSeconds": 1797368400,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797368400000:crystal palace vs man united",
+          "title": "Crystal Palace vs Man United",
+          "description": "Enjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTSEnjoy every Manchester United match from the Premier League, FA Cup and Carabao Cup and friendlies, from MUTV on beIN SPORTS",
+          "start": "2026-12-15T21:00:00.000Z",
+          "end": "2026-12-15T23:00:00.000Z",
+          "startEpochSeconds": 1797368400,
+          "endEpochSeconds": 1797375600,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797375600000:crystal palace vs man united",
+          "title": "Crystal Palace vs Man United",
+          "description": "Directly after the final whistle of every Manchester United match the MUTV team review the game and all the talking points.Directly after the final whistle of every Manchester United match the MUTV team review the game and all the talking points.",
+          "start": "2026-12-15T23:00:00.000Z",
+          "end": "2026-12-15T23:30:00.000Z",
+          "startEpochSeconds": 1797375600,
+          "endEpochSeconds": 1797377400,
+          "source": "bein_au"
+        },
+        {
+          "id": "63A30D9C-609D-4A30-8730-2CA391DF287A:1797377400000:hibernian vs rangers - final",
+          "title": "Hibernian vs Rangers - Final",
+          "description": "40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?",
+          "start": "2026-12-15T23:30:00.000Z",
+          "end": "2026-12-16T01:30:00.000Z",
+          "startEpochSeconds": 1797377400,
+          "endEpochSeconds": 1797384600,
+          "source": "bein_au"
         }
       ]
     },
@@ -2434,296 +2434,6 @@
       "name": "beIN SPORTS 3",
       "region": "en-au",
       "programmes": [
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796854200000:toulouse vs psg",
-          "title": "Toulouse vs PSG",
-          "description": "Catch every PSG match from Ligue 1 and Coupe de France amongst others only on beIN SportsCatch every PSG match from Ligue 1 and Coupe de France amongst others only on beIN Sports",
-          "start": "2026-12-09T22:10:00.000Z",
-          "end": "2026-12-10T00:10:00.000Z",
-          "startEpochSeconds": 1796854200,
-          "endEpochSeconds": 1796861400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796861400000:barcelona vs real madrid - 2018/19",
-          "title": "Barcelona vs Real Madrid - 2018/19",
-          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
-          "start": "2026-12-10T00:10:00.000Z",
-          "end": "2026-12-10T01:50:00.000Z",
-          "startEpochSeconds": 1796861400,
-          "endEpochSeconds": 1796867400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796867400000:celta vigo vs real madrid - 2018/19",
-          "title": "Celta Vigo vs Real Madrid - 2018/19",
-          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
-          "start": "2026-12-10T01:50:00.000Z",
-          "end": "2026-12-10T03:40:00.000Z",
-          "startEpochSeconds": 1796867400,
-          "endEpochSeconds": 1796874000,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796874000000:espanyol vs barcelona - 2018/19",
-          "title": "Espanyol vs Barcelona - 2018/19",
-          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
-          "start": "2026-12-10T03:40:00.000Z",
-          "end": "2026-12-10T05:25:00.000Z",
-          "startEpochSeconds": 1796874000,
-          "endEpochSeconds": 1796880300,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796880300000:samuel eto'o",
-          "title": "Samuel Eto'o",
-          "description": "Narrates in detail the huge contribution of six outstanding players have made to Spanish football.Narrates in detail the huge contribution of six outstanding players have made to Spanish football.",
-          "start": "2026-12-10T05:25:00.000Z",
-          "end": "2026-12-10T06:00:00.000Z",
-          "startEpochSeconds": 1796880300,
-          "endEpochSeconds": 1796882400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796882400000:roberto carlos",
-          "title": "Roberto Carlos",
-          "description": "Narrates in detail the huge contribution of six outstanding players have made to Spanish football.Narrates in detail the huge contribution of six outstanding players have made to Spanish football.",
-          "start": "2026-12-10T06:00:00.000Z",
-          "end": "2026-12-10T06:30:00.000Z",
-          "startEpochSeconds": 1796882400,
-          "endEpochSeconds": 1796884200,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796884200000:der klassiker – kompany v kovac",
-          "title": "Der Klassiker – Kompany v Kovac",
-          "description": "Unique insights and behind the scenes stories about Bundesliga clubs and players.Unique insights and behind the scenes stories about Bundesliga clubs and players.",
-          "start": "2026-12-10T06:30:00.000Z",
-          "end": "2026-12-10T07:00:00.000Z",
-          "startEpochSeconds": 1796884200,
-          "endEpochSeconds": 1796886000,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796886000000:roots – kane, maza & romulo",
-          "title": "Roots – Kane, Maza & Romulo",
-          "description": "Unique insights and behind the scenes stories about Bundesliga clubs and players.Unique insights and behind the scenes stories about Bundesliga clubs and players.",
-          "start": "2026-12-10T07:00:00.000Z",
-          "end": "2026-12-10T07:30:00.000Z",
-          "startEpochSeconds": 1796886000,
-          "endEpochSeconds": 1796887800,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796887800000:episode number 16",
-          "title": "Episode Number 16",
-          "description": "Weekly preview show with all relevant information on upcoming matches and the latest news from the BundesligaWeekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga",
-          "start": "2026-12-10T07:30:00.000Z",
-          "end": "2026-12-10T08:00:00.000Z",
-          "startEpochSeconds": 1796887800,
-          "endEpochSeconds": 1796889600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796889600000:bayern vs paderborn",
-          "title": "Bayern vs Paderborn",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T08:00:00.000Z",
-          "end": "2026-12-10T08:30:00.000Z",
-          "startEpochSeconds": 1796889600,
-          "endEpochSeconds": 1796891400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796891400000:schalke vs dortmund",
-          "title": "Schalke vs Dortmund",
-          "description": "Exclusive coverage from the highest tier and premier professional football league in Germany, the German Bundesliga.",
-          "start": "2026-12-10T08:30:00.000Z",
-          "end": "2026-12-10T09:00:00.000Z",
-          "startEpochSeconds": 1796891400,
-          "endEpochSeconds": 1796893200,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796893200000:matchday 12",
-          "title": "Matchday 12",
-          "description": "All the action from the latest round of games in the German Bundesliga, Germany's top division of football.All the action from the latest round of games in the German Bundesliga, Germany's top division of football.",
-          "start": "2026-12-10T09:00:00.000Z",
-          "end": "2026-12-10T10:00:00.000Z",
-          "startEpochSeconds": 1796893200,
-          "endEpochSeconds": 1796896800,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796896800000:roots – kane, maza & romulo",
-          "title": "Roots – Kane, Maza & Romulo",
-          "description": "Unique insights and behind the scenes stories about Bundesliga clubs and players.Unique insights and behind the scenes stories about Bundesliga clubs and players.",
-          "start": "2026-12-10T10:00:00.000Z",
-          "end": "2026-12-10T10:30:00.000Z",
-          "startEpochSeconds": 1796896800,
-          "endEpochSeconds": 1796898600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796898600000:episode number 16",
-          "title": "Episode Number 16",
-          "description": "Weekly preview show with all relevant information on upcoming matches and the latest news from the BundesligaWeekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga",
-          "start": "2026-12-10T10:30:00.000Z",
-          "end": "2026-12-10T11:00:00.000Z",
-          "startEpochSeconds": 1796898600,
-          "endEpochSeconds": 1796900400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796900400000:southampton vs burnley",
-          "title": "Southampton vs Burnley",
-          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
-          "start": "2026-12-10T11:00:00.000Z",
-          "end": "2026-12-10T12:50:00.000Z",
-          "startEpochSeconds": 1796900400,
-          "endEpochSeconds": 1796907000,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796907000000:coventry vs luton - 2022/23",
-          "title": "Coventry vs Luton - 2022/23",
-          "description": "Rewind the clock and enjoy some of the classic matches from the EFL Championship.Rewind the clock and enjoy some of the classic matches from the EFL Championship.",
-          "start": "2026-12-10T12:50:00.000Z",
-          "end": "2026-12-10T13:00:00.000Z",
-          "startEpochSeconds": 1796907000,
-          "endEpochSeconds": 1796907600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796907600000:dortmund vs augsburg - 2023/24",
-          "title": "Dortmund vs Augsburg - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the Bundesliga.Rewind the clock and enjoy some of the classic matches from the Bundesliga.",
-          "start": "2026-12-10T13:00:00.000Z",
-          "end": "2026-12-10T14:50:00.000Z",
-          "startEpochSeconds": 1796907600,
-          "endEpochSeconds": 1796914200,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796914200000:dortmund vs bayern - 2023/24",
-          "title": "Dortmund vs Bayern - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the Bundesliga.Rewind the clock and enjoy some of the classic matches from the Bundesliga.",
-          "start": "2026-12-10T14:50:00.000Z",
-          "end": "2026-12-10T16:40:00.000Z",
-          "startEpochSeconds": 1796914200,
-          "endEpochSeconds": 1796920800,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796920800000:dortmund vs fc union - 2023/24",
-          "title": "Dortmund vs FC Union - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the Bundesliga.Rewind the clock and enjoy some of the classic matches from the Bundesliga.",
-          "start": "2026-12-10T16:40:00.000Z",
-          "end": "2026-12-10T18:30:00.000Z",
-          "startEpochSeconds": 1796920800,
-          "endEpochSeconds": 1796927400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796927400000:bayern vs hoffenheim - 2022/23",
-          "title": "Bayern vs Hoffenheim - 2022/23",
-          "description": "Rewind the clock and enjoy some of the classic matches from the Bundesliga.Rewind the clock and enjoy some of the classic matches from the Bundesliga.",
-          "start": "2026-12-10T18:30:00.000Z",
-          "end": "2026-12-10T19:00:00.000Z",
-          "startEpochSeconds": 1796927400,
-          "endEpochSeconds": 1796929200,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796929200000:dortmund vs stuttgart - 2022/23",
-          "title": "Dortmund vs Stuttgart - 2022/23",
-          "description": "Rewind the clock and enjoy some of the classic matches from the Bundesliga.Rewind the clock and enjoy some of the classic matches from the Bundesliga.",
-          "start": "2026-12-10T19:00:00.000Z",
-          "end": "2026-12-10T19:30:00.000Z",
-          "startEpochSeconds": 1796929200,
-          "endEpochSeconds": 1796931000,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796931000000:millwall vs blackburn - 2022/23",
-          "title": "Millwall vs Blackburn - 2022/23",
-          "description": "Rewind the clock and enjoy some of the classic matches from the EFL Championship.Rewind the clock and enjoy some of the classic matches from the EFL Championship.",
-          "start": "2026-12-10T19:30:00.000Z",
-          "end": "2026-12-10T19:40:00.000Z",
-          "startEpochSeconds": 1796931000,
-          "endEpochSeconds": 1796931600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796931600000:leeds vs leicester - 2023/24",
-          "title": "Leeds vs Leicester - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the EFL Championship.Rewind the clock and enjoy some of the classic matches from the EFL Championship.",
-          "start": "2026-12-10T19:40:00.000Z",
-          "end": "2026-12-10T19:52:00.000Z",
-          "startEpochSeconds": 1796931600,
-          "endEpochSeconds": 1796932320,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796932320000:leicester vs sheffield wednesday",
-          "title": "Leicester vs Sheffield Wednesday",
-          "description": "Catch the best of the action from EFL League One 2026/27, the thrilling third tier of English Football League.Catch the best of the action from EFL League One 2026/27, the thrilling third tier of English Football League.",
-          "start": "2026-12-10T19:52:00.000Z",
-          "end": "2026-12-10T22:10:00.000Z",
-          "startEpochSeconds": 1796932320,
-          "endEpochSeconds": 1796940600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796940600000:leeds vs leicester - 2023/24",
-          "title": "Leeds vs Leicester - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the EFL Championship.Rewind the clock and enjoy some of the classic matches from the EFL Championship.",
-          "start": "2026-12-10T22:10:00.000Z",
-          "end": "2026-12-10T22:20:00.000Z",
-          "startEpochSeconds": 1796940600,
-          "endEpochSeconds": 1796941200,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796941200000:leeds vs southampton - 2023/24",
-          "title": "Leeds vs Southampton - 2023/24",
-          "description": "Rewind the clock and enjoy some of the classic matches from the EFL Championship.Rewind the clock and enjoy some of the classic matches from the EFL Championship.",
-          "start": "2026-12-10T22:20:00.000Z",
-          "end": "2026-12-10T22:30:00.000Z",
-          "startEpochSeconds": 1796941200,
-          "endEpochSeconds": 1796941800,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796941800000:matchday 14",
-          "title": "Matchday 14",
-          "description": "Full Impact captures the excitement and tension of the weekend highlights, delivering an unparalleled review of Serie A.",
-          "start": "2026-12-10T22:30:00.000Z",
-          "end": "2026-12-10T23:00:00.000Z",
-          "startEpochSeconds": 1796941800,
-          "endEpochSeconds": 1796943600,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796943600000:episode number 16",
-          "title": "Episode Number 16",
-          "description": "Weekly preview show with all relevant information on upcoming matches and the latest news from the BundesligaWeekly preview show with all relevant information on upcoming matches and the latest news from the Bundesliga",
-          "start": "2026-12-10T23:00:00.000Z",
-          "end": "2026-12-10T23:30:00.000Z",
-          "startEpochSeconds": 1796943600,
-          "endEpochSeconds": 1796945400,
-          "source": "bein_au"
-        },
-        {
-          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796945400000:matchday 15",
-          "title": "Matchday 15",
-          "description": "Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.Catch all the highlights from the latest round of games in LaLiga EA Sports, Spain's top division of football.",
-          "start": "2026-12-10T23:30:00.000Z",
-          "end": "2026-12-11T00:00:00.000Z",
-          "startEpochSeconds": 1796945400,
-          "endEpochSeconds": 1796947200,
-          "source": "bein_au"
-        },
         {
           "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1796947200000:toulouse vs psg",
           "title": "Toulouse vs PSG",
@@ -3583,6 +3293,276 @@
           "startEpochSeconds": 1797289200,
           "endEpochSeconds": 1797295800,
           "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797295800000:juventus vs monza",
+          "title": "Juventus vs Monza",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T00:50:00.000Z",
+          "end": "2026-12-15T02:40:00.000Z",
+          "startEpochSeconds": 1797295800,
+          "endEpochSeconds": 1797302400,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797302400000:napoli vs juventus - 2022/23",
+          "title": "Napoli vs Juventus - 2022/23",
+          "description": "Rewind the clock and enjoy some of the classic matches from Serie ARewind the clock and enjoy some of the classic matches from Serie A",
+          "start": "2026-12-15T02:40:00.000Z",
+          "end": "2026-12-15T02:50:00.000Z",
+          "startEpochSeconds": 1797302400,
+          "endEpochSeconds": 1797303000,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797303000000:napoli vs milan",
+          "title": "Napoli vs Milan",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T02:50:00.000Z",
+          "end": "2026-12-15T04:40:00.000Z",
+          "startEpochSeconds": 1797303000,
+          "endEpochSeconds": 1797309600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797309600000:matchday 18",
+          "title": "Matchday 18",
+          "description": "Get ready for a thrilling recap of the latest round of games in the Scottish Professional Football League 2026/27 season.Get ready for a thrilling recap of the latest round of games in the Scottish Professional Football League 2026/27 season.",
+          "start": "2026-12-15T04:40:00.000Z",
+          "end": "2026-12-15T04:55:00.000Z",
+          "startEpochSeconds": 1797309600,
+          "endEpochSeconds": 1797310500,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797310500000:hibernian vs rangers - final",
+          "title": "Hibernian vs Rangers - Final",
+          "description": "40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?40 clubs battle through the high-stakes summer group stages, aiming for a spot in the knockouts against Scotland's European elite. Who will lift the first major silverware of the Scottish football season?",
+          "start": "2026-12-15T04:55:00.000Z",
+          "end": "2026-12-15T06:45:00.000Z",
+          "startEpochSeconds": 1797310500,
+          "endEpochSeconds": 1797317100,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797317100000:rangers vs celtic - 2018/19",
+          "title": "Rangers vs Celtic - 2018/19",
+          "description": "Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.Rewind the clock and enjoy some of the classic Old Firm derbies from past seasons.",
+          "start": "2026-12-15T06:45:00.000Z",
+          "end": "2026-12-15T07:15:00.000Z",
+          "startEpochSeconds": 1797317100,
+          "endEpochSeconds": 1797318900,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797318900000:matchday 18",
+          "title": "Matchday 18",
+          "description": "Get ready for a thrilling recap of the latest round of games in the Scottish Professional Football League 2026/27 season.Get ready for a thrilling recap of the latest round of games in the Scottish Professional Football League 2026/27 season.",
+          "start": "2026-12-15T07:15:00.000Z",
+          "end": "2026-12-15T07:30:00.000Z",
+          "startEpochSeconds": 1797318900,
+          "endEpochSeconds": 1797319800,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797319800000:malaga vs barcelona",
+          "title": "Malaga vs Barcelona",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T07:30:00.000Z",
+          "end": "2026-12-15T08:00:00.000Z",
+          "startEpochSeconds": 1797319800,
+          "endEpochSeconds": 1797321600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797321600000:real madrid vs osasuna",
+          "title": "Real Madrid vs Osasuna",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T08:00:00.000Z",
+          "end": "2026-12-15T08:30:00.000Z",
+          "startEpochSeconds": 1797321600,
+          "endEpochSeconds": 1797323400,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797323400000:atletico madrid vs valencia",
+          "title": "Atletico Madrid vs Valencia",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T08:30:00.000Z",
+          "end": "2026-12-15T09:00:00.000Z",
+          "startEpochSeconds": 1797323400,
+          "endEpochSeconds": 1797325200,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797325200000:real betis vs racing de santander",
+          "title": "Real Betis vs Racing de Santander",
+          "description": "Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.Exclusive coverage from the Spanish LaLiga, Spain's top division of football, with the world's biggest teams and best players.",
+          "start": "2026-12-15T09:00:00.000Z",
+          "end": "2026-12-15T09:30:00.000Z",
+          "startEpochSeconds": 1797325200,
+          "endEpochSeconds": 1797327000,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797327000000:real betis vs real madrid - 2017/18",
+          "title": "Real Betis vs Real Madrid - 2017/18",
+          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
+          "start": "2026-12-15T09:30:00.000Z",
+          "end": "2026-12-15T10:00:00.000Z",
+          "startEpochSeconds": 1797327000,
+          "endEpochSeconds": 1797328800,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797328800000:atletico madrid vs sevilla - 2022/23",
+          "title": "Atletico Madrid vs Sevilla - 2022/23",
+          "description": "Relive the best and memorable LaLiga matches over the years in this series of classics.Relive the best and memorable LaLiga matches over the years in this series of classics.",
+          "start": "2026-12-15T10:00:00.000Z",
+          "end": "2026-12-15T10:30:00.000Z",
+          "startEpochSeconds": 1797328800,
+          "endEpochSeconds": 1797330600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797330600000:marcos senna",
+          "title": "Marcos Senna",
+          "description": "A 26-minute programme in which nine LALIGA legends are invited to choose their ideal eleven. Each episode features a different legend, who is invited to design a line-up following different indications; the best opponents they faced, the best players from LALIGA EA SPORTS 23/24 and the best teammates they played with.Nine LaLiga legends are invited to choose their ideal eleven. Each episode features a different legend selecting from the best opponents they faced, their favourite teammates they played with and the cream of current LaLiga talent.",
+          "start": "2026-12-15T10:30:00.000Z",
+          "end": "2026-12-15T11:00:00.000Z",
+          "startEpochSeconds": 1797330600,
+          "endEpochSeconds": 1797332400,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797332400000:juventus vs monza",
+          "title": "Juventus vs Monza",
+          "description": "The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.The giants of Italian football go head to head for the Serie A scudetto, Italy's top division of football.",
+          "start": "2026-12-15T11:00:00.000Z",
+          "end": "2026-12-15T12:50:00.000Z",
+          "startEpochSeconds": 1797332400,
+          "endEpochSeconds": 1797339000,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797339000000:milan vs roma - 2020/21",
+          "title": "Milan vs Roma - 2020/21",
+          "description": "Rewind the clock and enjoy some of the classics from Europe's premier club football competitions.Rewind the clock and enjoy some of the classic matches from Serie A",
+          "start": "2026-12-15T12:50:00.000Z",
+          "end": "2026-12-15T13:00:00.000Z",
+          "startEpochSeconds": 1797339000,
+          "endEpochSeconds": 1797339600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797339600000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T13:00:00.000Z",
+          "end": "2026-12-15T13:30:00.000Z",
+          "startEpochSeconds": 1797339600,
+          "endEpochSeconds": 1797341400,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797341400000:bolton vs wrexham",
+          "title": "Bolton vs Wrexham",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T13:30:00.000Z",
+          "end": "2026-12-15T15:20:00.000Z",
+          "startEpochSeconds": 1797341400,
+          "endEpochSeconds": 1797348000,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797348000000:stoke vs west brom",
+          "title": "Stoke vs West Brom",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T15:20:00.000Z",
+          "end": "2026-12-15T17:10:00.000Z",
+          "startEpochSeconds": 1797348000,
+          "endEpochSeconds": 1797354600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797354600000:charlton vs swansea",
+          "title": "Charlton vs Swansea",
+          "description": "The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.The EFL Championship 2026/27 season sees some of biggest teams in English football compete fiercely for a spot in the Premier League.",
+          "start": "2026-12-15T17:10:00.000Z",
+          "end": "2026-12-15T19:00:00.000Z",
+          "startEpochSeconds": 1797354600,
+          "endEpochSeconds": 1797361200,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797361200000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T19:00:00.000Z",
+          "end": "2026-12-15T19:30:00.000Z",
+          "startEpochSeconds": 1797361200,
+          "endEpochSeconds": 1797363000,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797363000000:man city vs bradford city - qf",
+          "title": "Man City vs Bradford City - QF",
+          "description": "Get ready for the 2025/26 Carabao Cup, the EFL knockout cup, where teams from the EFL and Premier League compete fiercely for a coveted spot at the iconic Wembley Stadium.Get ready for the 2026/27 Carabao Cup, the EFL knockout cup, where teams from the EFL and Premier League compete fiercely for a coveted spot at the iconic Wembley Stadium.",
+          "start": "2026-12-15T19:30:00.000Z",
+          "end": "2026-12-15T22:30:00.000Z",
+          "startEpochSeconds": 1797363000,
+          "endEpochSeconds": 1797373800,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797373800000:chelsea vs liverpool - 2023/24",
+          "title": "Chelsea vs Liverpool - 2023/24",
+          "description": "We look back into the Carabao Cup archives.We look back into the Carabao Cup archives.",
+          "start": "2026-12-15T22:30:00.000Z",
+          "end": "2026-12-15T22:45:00.000Z",
+          "startEpochSeconds": 1797373800,
+          "endEpochSeconds": 1797374700,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797374700000:liverpool vs fulham - 2023/24",
+          "title": "Liverpool vs Fulham - 2023/24",
+          "description": "We look back into the Carabao Cup archives.We look back into the Carabao Cup archives.",
+          "start": "2026-12-15T22:45:00.000Z",
+          "end": "2026-12-15T23:00:00.000Z",
+          "startEpochSeconds": 1797374700,
+          "endEpochSeconds": 1797375600,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797375600000:matchday 21",
+          "title": "Matchday 21",
+          "description": "Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.Don't miss out on the thrilling action and highlights from the latest games in the 2026/27 season of the EFL Championship, League One, and League Two.",
+          "start": "2026-12-15T23:00:00.000Z",
+          "end": "2026-12-15T23:30:00.000Z",
+          "startEpochSeconds": 1797375600,
+          "endEpochSeconds": 1797377400,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797377400000:arsenal vs man city - 2017/18",
+          "title": "Arsenal vs Man City - 2017/18",
+          "description": "We look back into the Carabao Cup archives.",
+          "start": "2026-12-15T23:30:00.000Z",
+          "end": "2026-12-15T23:45:00.000Z",
+          "startEpochSeconds": 1797377400,
+          "endEpochSeconds": 1797378300,
+          "source": "bein_au"
+        },
+        {
+          "id": "2E8A6222-8D90-4291-81E3-AF2F72557746:1797378300000:man city vs bradford city - qf",
+          "title": "Man City vs Bradford City - QF",
+          "description": "Get ready for the 2025/26 Carabao Cup, the EFL knockout cup, where teams from the EFL and Premier League compete fiercely for a coveted spot at the iconic Wembley Stadium.Get ready for the 2026/27 Carabao Cup, the EFL knockout cup, where teams from the EFL and Premier League compete fiercely for a coveted spot at the iconic Wembley Stadium.",
+          "start": "2026-12-15T23:45:00.000Z",
+          "end": "2026-12-16T01:35:00.000Z",
+          "startEpochSeconds": 1797378300,
+          "endEpochSeconds": 1797384900,
+          "source": "bein_au"
         }
       ]
     },
@@ -3591,96 +3571,6 @@
       "name": "beIN SPORTS 1",
       "region": "en-au",
       "programmes": [
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796860800000:day 1",
-          "title": "Day 1",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T00:00:00.000Z",
-          "end": "2026-12-10T03:00:00.000Z",
-          "startEpochSeconds": 1796860800,
-          "endEpochSeconds": 1796871600,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796871600000:evening 1",
-          "title": "Evening 1",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T03:00:00.000Z",
-          "end": "2026-12-10T06:00:00.000Z",
-          "startEpochSeconds": 1796871600,
-          "endEpochSeconds": 1796882400,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796882400000:federer v djokovic 2012",
-          "title": "Federer v Djokovic 2012",
-          "description": "We delve into the ATP archives for another classic encounter when Roger Federer met Novak Djokovic in the final at Cincinnati in 2012.Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
-          "start": "2026-12-10T06:00:00.000Z",
-          "end": "2026-12-10T07:00:00.000Z",
-          "startEpochSeconds": 1796882400,
-          "endEpochSeconds": 1796886000,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796886000000:day 1",
-          "title": "Day 1",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T07:00:00.000Z",
-          "end": "2026-12-10T10:00:00.000Z",
-          "startEpochSeconds": 1796886000,
-          "endEpochSeconds": 1796896800,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796896800000:evening 1",
-          "title": "Evening 1",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T10:00:00.000Z",
-          "end": "2026-12-10T13:00:00.000Z",
-          "startEpochSeconds": 1796896800,
-          "endEpochSeconds": 1796907600,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796907600000:day 2",
-          "title": "Day 2",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T13:00:00.000Z",
-          "end": "2026-12-10T18:00:00.000Z",
-          "startEpochSeconds": 1796907600,
-          "endEpochSeconds": 1796925600,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796925600000:rafael nadal being iconic",
-          "title": "Rafael Nadal Being Iconic",
-          "description": "In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.",
-          "start": "2026-12-10T18:00:00.000Z",
-          "end": "2026-12-10T18:30:00.000Z",
-          "startEpochSeconds": 1796925600,
-          "endEpochSeconds": 1796927400,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796927400000:evening 2",
-          "title": "Evening 2",
-          "description": "ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1ATP Next Gen Finals will feature the world's top seven 21-and-under male players and one wild card battle it out in Italy to be #1",
-          "start": "2026-12-10T18:30:00.000Z",
-          "end": "2026-12-10T23:30:00.000Z",
-          "startEpochSeconds": 1796927400,
-          "endEpochSeconds": 1796945400,
-          "source": "bein_au"
-        },
-        {
-          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796945400000:nadal number 1 story",
-          "title": "Nadal Number 1 Story",
-          "description": "In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.",
-          "start": "2026-12-10T23:30:00.000Z",
-          "end": "2026-12-11T00:00:00.000Z",
-          "startEpochSeconds": 1796945400,
-          "endEpochSeconds": 1796947200,
-          "source": "bein_au"
-        },
         {
           "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1796947200000:day 2",
           "title": "Day 2",
@@ -4279,6 +4169,216 @@
           "end": "2026-12-15T00:30:00.000Z",
           "startEpochSeconds": 1797291000,
           "endEpochSeconds": 1797294600,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797294600000:nadal number 1 story",
+          "title": "Nadal Number 1 Story",
+          "description": "In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.In this series of features, we look back at some of the most memorable moments, rivalries, achievements and special features at ATP Masters events.",
+          "start": "2026-12-15T00:30:00.000Z",
+          "end": "2026-12-15T01:00:00.000Z",
+          "startEpochSeconds": 1797294600,
+          "endEpochSeconds": 1797296400,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797296400000:queen's sfs boulter v vekic / raducanu v jovic",
+          "title": "Queen's SFs Boulter v Vekic / Raducanu v Jovic",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T04:00:00.000Z",
+          "startEpochSeconds": 1797296400,
+          "endEpochSeconds": 1797307200,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797307200000:queen's final vekic v raducanu",
+          "title": "Queen's Final Vekic v Raducanu",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T04:00:00.000Z",
+          "end": "2026-12-15T05:30:00.000Z",
+          "startEpochSeconds": 1797307200,
+          "endEpochSeconds": 1797312600,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797312600000:london",
+          "title": "London",
+          "description": "A look back at the best of the action from the tournament.A look back at the best of the action from the tournament.",
+          "start": "2026-12-15T05:30:00.000Z",
+          "end": "2026-12-15T06:30:00.000Z",
+          "startEpochSeconds": 1797312600,
+          "endEpochSeconds": 1797316200,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797316200000:nadal v federer 2004",
+          "title": "Nadal v Federer 2004",
+          "description": "We delve into the ATP archives for another classic encounter when Rafael Nadal met Roger Federer in the 3rd Round at Miami in 2004.Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T06:30:00.000Z",
+          "end": "2026-12-15T06:45:00.000Z",
+          "startEpochSeconds": 1797316200,
+          "endEpochSeconds": 1797317100,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797317100000:nadal v federer 2005",
+          "title": "Nadal v Federer 2005",
+          "description": "We delve into the ATP archives for another classic encounter when Rafael Nadal met Roger Federer in the Final at Miami in 2005.Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T06:45:00.000Z",
+          "end": "2026-12-15T07:00:00.000Z",
+          "startEpochSeconds": 1797317100,
+          "endEpochSeconds": 1797318000,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797318000000:rome final sinner v ruud",
+          "title": "Rome Final Sinner v Ruud",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T07:00:00.000Z",
+          "end": "2026-12-15T08:30:00.000Z",
+          "startEpochSeconds": 1797318000,
+          "endEpochSeconds": 1797323400,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797323400000:rome",
+          "title": "Rome",
+          "description": "A look back at the best of the action from the tournament.A look back at the best of the action from the tournament.",
+          "start": "2026-12-15T08:30:00.000Z",
+          "end": "2026-12-15T09:30:00.000Z",
+          "startEpochSeconds": 1797323400,
+          "endEpochSeconds": 1797327000,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797327000000:nadal v federer 2013",
+          "title": "Nadal v Federer 2013",
+          "description": "Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T09:30:00.000Z",
+          "end": "2026-12-15T09:45:00.000Z",
+          "startEpochSeconds": 1797327000,
+          "endEpochSeconds": 1797327900,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797327900000:djokovic v nadal 2016",
+          "title": "Djokovic v Nadal 2016",
+          "description": "Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T09:45:00.000Z",
+          "end": "2026-12-15T10:00:00.000Z",
+          "startEpochSeconds": 1797327900,
+          "endEpochSeconds": 1797328800,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797328800000:goyang sono skygunners vs tsg ghosthawks",
+          "title": "Goyang Sono Skygunners vs TSG Ghosthawks",
+          "description": "Get ready for top-tier Asian basketball as the 2026-27 East Asia Super League as twelve elite clubs from across East and Southeast Asia battle for regional supremacy in a thrilling new season.Get ready for top-tier Asian basketball in the 2026-27 East Asia Super League as twelve elite clubs from across East and Southeast Asia battle for regional supremacy in a thrilling new season.",
+          "start": "2026-12-15T10:00:00.000Z",
+          "end": "2026-12-15T12:00:00.000Z",
+          "startEpochSeconds": 1797328800,
+          "endEpochSeconds": 1797336000,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797336000000:turin",
+          "title": "Turin",
+          "description": "A look back at the best of the action from the tournament.A look back at the best of the action from the tournament.",
+          "start": "2026-12-15T12:00:00.000Z",
+          "end": "2026-12-15T13:00:00.000Z",
+          "startEpochSeconds": 1797336000,
+          "endEpochSeconds": 1797339600,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797339600000:queen's sfs boulter v vekic / raducanu v jovic",
+          "title": "Queen's SFs Boulter v Vekic / Raducanu v Jovic",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T13:00:00.000Z",
+          "end": "2026-12-15T16:00:00.000Z",
+          "startEpochSeconds": 1797339600,
+          "endEpochSeconds": 1797350400,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797350400000:queen's final vekic v raducanu",
+          "title": "Queen's Final Vekic v Raducanu",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T16:00:00.000Z",
+          "end": "2026-12-15T17:30:00.000Z",
+          "startEpochSeconds": 1797350400,
+          "endEpochSeconds": 1797355800,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797355800000:london",
+          "title": "London",
+          "description": "A look back at the best of the action from the tournament.A look back at the best of the action from the tournament.",
+          "start": "2026-12-15T17:30:00.000Z",
+          "end": "2026-12-15T18:30:00.000Z",
+          "startEpochSeconds": 1797355800,
+          "endEpochSeconds": 1797359400,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797359400000:nadal v federer 2004",
+          "title": "Nadal v Federer 2004",
+          "description": "We delve into the ATP archives for another classic encounter when Rafael Nadal met Roger Federer in the 3rd Round at Miami in 2004.Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T18:30:00.000Z",
+          "end": "2026-12-15T18:45:00.000Z",
+          "startEpochSeconds": 1797359400,
+          "endEpochSeconds": 1797360300,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797360300000:nadal v federer 2005",
+          "title": "Nadal v Federer 2005",
+          "description": "We delve into the ATP archives for another classic encounter when Rafael Nadal met Roger Federer in the Final at Miami in 2005.Watch classic matches, moment and highlights of ATP Tour from tournaments around the world.",
+          "start": "2026-12-15T18:45:00.000Z",
+          "end": "2026-12-15T19:00:00.000Z",
+          "startEpochSeconds": 1797360300,
+          "endEpochSeconds": 1797361200,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797361200000:rome sf 1 ruud v darderi",
+          "title": "Rome SF 1 Ruud v Darderi",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T19:00:00.000Z",
+          "end": "2026-12-15T20:30:00.000Z",
+          "startEpochSeconds": 1797361200,
+          "endEpochSeconds": 1797366600,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797366600000:rome sf 2 sinner v medvedev",
+          "title": "Rome SF 2 Sinner v Medvedev",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T20:30:00.000Z",
+          "end": "2026-12-15T22:00:00.000Z",
+          "startEpochSeconds": 1797366600,
+          "endEpochSeconds": 1797372000,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797372000000:rome final sinner v ruud",
+          "title": "Rome Final Sinner v Ruud",
+          "description": "Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.Exclusive coverage of the 2026 ATP Tour on beIN SPORTS as the world's best male players battle it out across the globe to be #1.",
+          "start": "2026-12-15T22:00:00.000Z",
+          "end": "2026-12-15T23:30:00.000Z",
+          "startEpochSeconds": 1797372000,
+          "endEpochSeconds": 1797377400,
+          "source": "bein_au"
+        },
+        {
+          "id": "164C0EDA-EBCE-4AA6-9DDA-D603E0948B9F:1797377400000:rome",
+          "title": "Rome",
+          "description": "A look back at the best of the action from the tournament.A look back at the best of the action from the tournament.",
+          "start": "2026-12-15T23:30:00.000Z",
+          "end": "2026-12-16T00:30:00.000Z",
+          "startEpochSeconds": 1797377400,
+          "endEpochSeconds": 1797381000,
           "source": "bein_au"
         }
       ]
