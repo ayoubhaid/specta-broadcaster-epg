@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "fr-fr",
   "timezone": "UTC",
-  "generatedAt": "2026-12-12T05:53:42.133Z",
+  "generatedAt": "2026-12-13T13:25:31.426Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 10,
-    "programmesFound": 542,
+    "programmesFound": 517,
     "successfulRequests": 50,
     "failedRequests": 0
   },
@@ -20,86 +20,6 @@
       "name": "beIN SPORTS MAX 9",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797048000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T11:00:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797073200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797073200000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T11:00:00.000Z",
-          "end": "2026-12-12T14:24:00.000Z",
-          "startEpochSeconds": 1797073200,
-          "endEpochSeconds": 1797085440,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797085440000:football : bundesliga - paderborn / elversberg",
-          "title": "Football : Bundesliga - Paderborn / Elversberg",
-          "description": "",
-          "start": "2026-12-12T14:24:00.000Z",
-          "end": "2026-12-12T16:30:00.000Z",
-          "startEpochSeconds": 1797085440,
-          "endEpochSeconds": 1797093000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797093000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T16:30:00.000Z",
-          "end": "2026-12-12T17:25:00.000Z",
-          "startEpochSeconds": 1797093000,
-          "endEpochSeconds": 1797096300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797096300000:rugby : champions cup - leinster / sale sharks",
-          "title": "Rugby : Champions Cup - Leinster / Sale Sharks",
-          "description": "",
-          "start": "2026-12-12T17:25:00.000Z",
-          "end": "2026-12-12T19:30:00.000Z",
-          "startEpochSeconds": 1797096300,
-          "endEpochSeconds": 1797103800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797103800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T19:30:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797103800,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797120000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -339,6 +259,66 @@
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "FB208953-1C70-4D1E-B918-103AB02AB181:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -348,186 +328,6 @@
       "region": "fr-fr",
       "programmes": [
         {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797048000000:michael olise, when the game speaks",
-          "title": "Michael Olise, When the Game Speaks",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T04:30:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797049800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797049800000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T04:30:00.000Z",
-          "end": "2026-12-12T04:45:00.000Z",
-          "startEpochSeconds": 1797049800,
-          "endEpochSeconds": 1797050700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797050700000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T04:45:00.000Z",
-          "end": "2026-12-12T05:00:00.000Z",
-          "startEpochSeconds": 1797050700,
-          "endEpochSeconds": 1797051600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797051600000:football : bundesliga - hambourg / schalke 04",
-          "title": "Football : Bundesliga - Hambourg / Schalke 04",
-          "description": "",
-          "start": "2026-12-12T05:00:00.000Z",
-          "end": "2026-12-12T07:00:00.000Z",
-          "startEpochSeconds": 1797051600,
-          "endEpochSeconds": 1797058800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797058800000:football : ligue 2 bkt - nancy / clermont foot",
-          "title": "Football : Ligue 2 BKT - Nancy / Clermont Foot",
-          "description": "",
-          "start": "2026-12-12T07:00:00.000Z",
-          "end": "2026-12-12T09:00:00.000Z",
-          "startEpochSeconds": 1797058800,
-          "endEpochSeconds": 1797066000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797066000000:salon vip",
-          "title": "Salon VIP",
-          "description": "",
-          "start": "2026-12-12T09:00:00.000Z",
-          "end": "2026-12-12T09:30:00.000Z",
-          "startEpochSeconds": 1797066000,
-          "endEpochSeconds": 1797067800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797067800000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "NBA",
-          "start": "2026-12-12T09:30:00.000Z",
-          "end": "2026-12-12T09:45:00.000Z",
-          "startEpochSeconds": 1797067800,
-          "endEpochSeconds": 1797068700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797068700000:basket-ball : euroligue masculine - panathinaïkos / olympiakos",
-          "title": "Basket-ball : Euroligue masculine - Panathinaïkos / Olympiakos",
-          "description": "",
-          "start": "2026-12-12T09:45:00.000Z",
-          "end": "2026-12-12T11:45:00.000Z",
-          "startEpochSeconds": 1797068700,
-          "endEpochSeconds": 1797075900,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797075900000:nba extra",
-          "title": "NBA Extra",
-          "description": "",
-          "start": "2026-12-12T11:45:00.000Z",
-          "end": "2026-12-12T12:30:00.000Z",
-          "startEpochSeconds": 1797075900,
-          "endEpochSeconds": 1797078600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797078600000:rugby pack",
-          "title": "Rugby Pack",
-          "description": "",
-          "start": "2026-12-12T12:30:00.000Z",
-          "end": "2026-12-12T13:00:00.000Z",
-          "startEpochSeconds": 1797078600,
-          "endEpochSeconds": 1797080400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797080400000:rugby : champions cup - lions / toulouse",
-          "title": "Rugby : Champions Cup - Lions / Toulouse",
-          "description": "",
-          "start": "2026-12-12T13:00:00.000Z",
-          "end": "2026-12-12T15:00:00.000Z",
-          "startEpochSeconds": 1797080400,
-          "endEpochSeconds": 1797087600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797087600000:rugby pack",
-          "title": "Rugby Pack",
-          "description": "",
-          "start": "2026-12-12T15:00:00.000Z",
-          "end": "2026-12-12T15:15:00.000Z",
-          "startEpochSeconds": 1797087600,
-          "endEpochSeconds": 1797088500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797088500000:rugby : champions cup - montpellier / blue bulls",
-          "title": "Rugby : Champions Cup - Montpellier / Blue Bulls",
-          "description": "",
-          "start": "2026-12-12T15:15:00.000Z",
-          "end": "2026-12-12T17:15:00.000Z",
-          "startEpochSeconds": 1797088500,
-          "endEpochSeconds": 1797095700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797095700000:rugby pack",
-          "title": "Rugby Pack",
-          "description": "",
-          "start": "2026-12-12T17:15:00.000Z",
-          "end": "2026-12-12T17:30:00.000Z",
-          "startEpochSeconds": 1797095700,
-          "endEpochSeconds": 1797096600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797096600000:rugby : champions cup - saracens / la rochelle",
-          "title": "Rugby : Champions Cup - Saracens / La Rochelle",
-          "description": "",
-          "start": "2026-12-12T17:30:00.000Z",
-          "end": "2026-12-12T19:30:00.000Z",
-          "startEpochSeconds": 1797096600,
-          "endEpochSeconds": 1797103800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797103800000:rugby pack",
-          "title": "Rugby Pack",
-          "description": "",
-          "start": "2026-12-12T19:30:00.000Z",
-          "end": "2026-12-12T20:00:00.000Z",
-          "startEpochSeconds": 1797103800,
-          "endEpochSeconds": 1797105600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797105600000:rugby : challenge cup - toulon / black lion",
-          "title": "Rugby : Challenge Cup - Toulon / Black Lion",
-          "description": "",
-          "start": "2026-12-12T20:00:00.000Z",
-          "end": "2026-12-12T22:00:00.000Z",
-          "startEpochSeconds": 1797105600,
-          "endEpochSeconds": 1797112800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797112800000:afrique du sud : le rugby dans la peau",
-          "title": "Afrique du Sud : Le rugby dans la peau",
-          "description": "",
-          "start": "2026-12-12T22:00:00.000Z",
-          "end": "2026-12-12T22:30:00.000Z",
-          "startEpochSeconds": 1797112800,
-          "endEpochSeconds": 1797114600,
-          "source": "bein_fr"
-        },
-        {
           "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797114600000:basket-ball : nba - miami heat / cleveland cavaliers",
           "title": "Basket-ball : NBA - Miami Heat / Cleveland Cavaliers",
           "description": "",
@@ -535,36 +335,6 @@
           "end": "2026-12-13T00:30:00.000Z",
           "startEpochSeconds": 1797114600,
           "endEpochSeconds": 1797121800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797121800000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "NBA",
-          "start": "2026-12-13T00:30:00.000Z",
-          "end": "2026-12-13T00:45:00.000Z",
-          "startEpochSeconds": 1797121800,
-          "endEpochSeconds": 1797122700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797122700000:nba extra",
-          "title": "NBA Extra",
-          "description": "",
-          "start": "2026-12-13T00:45:00.000Z",
-          "end": "2026-12-13T01:30:00.000Z",
-          "startEpochSeconds": 1797122700,
-          "endEpochSeconds": 1797125400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797125400000:basket-ball : nba - miami heat / new york knicks",
-          "title": "Basket-ball : NBA - Miami Heat / New York Knicks",
-          "description": "",
-          "start": "2026-12-13T01:30:00.000Z",
-          "end": "2026-12-13T04:15:00.000Z",
-          "startEpochSeconds": 1797125400,
-          "endEpochSeconds": 1797135300,
           "source": "bein_fr"
         },
         {
@@ -1486,6 +1256,216 @@
           "startEpochSeconds": 1797462900,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797465600000:basket-ball : nba - boston celtics / washington wizards",
+          "title": "Basket-ball : NBA - Boston Celtics / Washington Wizards",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T02:45:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797475500,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797475500000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T02:45:00.000Z",
+          "end": "2026-12-17T03:00:00.000Z",
+          "startEpochSeconds": 1797475500,
+          "endEpochSeconds": 1797476400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797476400000:football : ligue 2 bkt - sochaux / montpellier",
+          "title": "Football : Ligue 2 BKT - Sochaux / Montpellier",
+          "description": "",
+          "start": "2026-12-17T03:00:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z",
+          "startEpochSeconds": 1797476400,
+          "endEpochSeconds": 1797483600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797483600000:football : coupe de la ligue anglaise - liverpool / bournemouth",
+          "title": "Football : Coupe de la Ligue anglaise - Liverpool / Bournemouth",
+          "description": "",
+          "start": "2026-12-17T05:00:00.000Z",
+          "end": "2026-12-17T07:00:00.000Z",
+          "startEpochSeconds": 1797483600,
+          "endEpochSeconds": 1797490800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797490800000:made in england",
+          "title": "Made in England",
+          "description": "",
+          "start": "2026-12-17T07:00:00.000Z",
+          "end": "2026-12-17T07:30:00.000Z",
+          "startEpochSeconds": 1797490800,
+          "endEpochSeconds": 1797492600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797492600000:this is paris",
+          "title": "This is Paris",
+          "description": "",
+          "start": "2026-12-17T07:30:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797492600,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797494400000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T08:15:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797495300,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797495300000:basket-ball : nba - boston celtics / washington wizards",
+          "title": "Basket-ball : NBA - Boston Celtics / Washington Wizards",
+          "description": "",
+          "start": "2026-12-17T08:15:00.000Z",
+          "end": "2026-12-17T10:00:00.000Z",
+          "startEpochSeconds": 1797495300,
+          "endEpochSeconds": 1797501600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797501600000:basket-ball : nba - minnesota timberwolves / los angeles lakers",
+          "title": "Basket-ball : NBA - Minnesota Timberwolves / Los Angeles Lakers",
+          "description": "",
+          "start": "2026-12-17T10:00:00.000Z",
+          "end": "2026-12-17T11:45:00.000Z",
+          "startEpochSeconds": 1797501600,
+          "endEpochSeconds": 1797507900,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797507900000:nba extra",
+          "title": "NBA Extra",
+          "description": "",
+          "start": "2026-12-17T11:45:00.000Z",
+          "end": "2026-12-17T12:30:00.000Z",
+          "startEpochSeconds": 1797507900,
+          "endEpochSeconds": 1797510600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797510600000:football : championnat du portugal - benfica lisbonne / sporting braga",
+          "title": "Football : Championnat du Portugal - Benfica Lisbonne / Sporting Braga",
+          "description": "",
+          "start": "2026-12-17T12:30:00.000Z",
+          "end": "2026-12-17T14:30:00.000Z",
+          "startEpochSeconds": 1797510600,
+          "endEpochSeconds": 1797517800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797517800000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T14:30:00.000Z",
+          "end": "2026-12-17T14:45:00.000Z",
+          "startEpochSeconds": 1797517800,
+          "endEpochSeconds": 1797518700,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797518700000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T14:45:00.000Z",
+          "end": "2026-12-17T15:00:00.000Z",
+          "startEpochSeconds": 1797518700,
+          "endEpochSeconds": 1797519600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797519600000:made in england",
+          "title": "Made in England",
+          "description": "",
+          "start": "2026-12-17T15:00:00.000Z",
+          "end": "2026-12-17T15:30:00.000Z",
+          "startEpochSeconds": 1797519600,
+          "endEpochSeconds": 1797521400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797521400000:football : coupe intercontinentale de la fifa - paris-sg - adversaire à déterminer",
+          "title": "Football : Coupe intercontinentale de la FIFA - Paris-SG - Adversaire à déterminer",
+          "description": "",
+          "start": "2026-12-17T15:30:00.000Z",
+          "end": "2026-12-17T17:30:00.000Z",
+          "startEpochSeconds": 1797521400,
+          "endEpochSeconds": 1797528600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797528600000:bein story",
+          "title": "beIN STORY",
+          "description": "Golfs municipaux (1re partie)",
+          "start": "2026-12-17T17:30:00.000Z",
+          "end": "2026-12-17T18:30:00.000Z",
+          "startEpochSeconds": 1797528600,
+          "endEpochSeconds": 1797532200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797532200000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T18:30:00.000Z",
+          "end": "2026-12-17T18:45:00.000Z",
+          "startEpochSeconds": 1797532200,
+          "endEpochSeconds": 1797533100,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797533100000:basket-ball : avant-match",
+          "title": "Basket-ball : avant-match",
+          "description": "",
+          "start": "2026-12-17T18:45:00.000Z",
+          "end": "2026-12-17T19:00:00.000Z",
+          "startEpochSeconds": 1797533100,
+          "endEpochSeconds": 1797534000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797534000000:basket-ball : euroligue masculine - lyon-villeurbanne / dubaï",
+          "title": "Basket-ball : Euroligue masculine - Lyon-Villeurbanne / Dubaï",
+          "description": "",
+          "start": "2026-12-17T19:00:00.000Z",
+          "end": "2026-12-17T21:00:00.000Z",
+          "startEpochSeconds": 1797534000,
+          "endEpochSeconds": 1797541200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797541200000:bein story",
+          "title": "beIN STORY",
+          "description": "Golfs municipaux (2e partie)",
+          "start": "2026-12-17T21:00:00.000Z",
+          "end": "2026-12-17T22:00:00.000Z",
+          "startEpochSeconds": 1797541200,
+          "endEpochSeconds": 1797544800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "66265DD1-D2AA-4A89-9412-2455186E90ED:1797544800000:football : coupe intercontinentale de la fifa - paris-sg - adversaire à déterminer",
+          "title": "Football : Coupe intercontinentale de la FIFA - Paris-SG - Adversaire à déterminer",
+          "description": "",
+          "start": "2026-12-17T22:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797544800,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -1494,96 +1474,6 @@
       "name": "beIN SPORTS MAX 5",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797053400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T05:30:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797053400,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T12:54:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797080040,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797080040000:rugby : challenge cup - ulster / bayonne",
-          "title": "Rugby : Challenge Cup - Ulster / Bayonne",
-          "description": "",
-          "start": "2026-12-12T12:54:00.000Z",
-          "end": "2026-12-12T15:00:00.000Z",
-          "startEpochSeconds": 1797080040,
-          "endEpochSeconds": 1797087600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797087600000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T15:00:00.000Z",
-          "end": "2026-12-12T15:09:00.000Z",
-          "startEpochSeconds": 1797087600,
-          "endEpochSeconds": 1797088140,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797088140000:rugby : champions cup - leicester tigers / asm clermont",
-          "title": "Rugby : Champions Cup - Leicester Tigers / ASM Clermont",
-          "description": "",
-          "start": "2026-12-12T15:09:00.000Z",
-          "end": "2026-12-12T17:15:00.000Z",
-          "startEpochSeconds": 1797088140,
-          "endEpochSeconds": 1797095700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797095700000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T17:15:00.000Z",
-          "end": "2026-12-12T17:24:00.000Z",
-          "startEpochSeconds": 1797095700,
-          "endEpochSeconds": 1797096240,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797096240000:rugby : challenge cup - trévise / lyon",
-          "title": "Rugby : Challenge Cup - Trévise / Lyon",
-          "description": "",
-          "start": "2026-12-12T17:24:00.000Z",
-          "end": "2026-12-12T19:30:00.000Z",
-          "startEpochSeconds": 1797096240,
-          "endEpochSeconds": 1797103800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797103800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T19:30:00.000Z",
-          "end": "2026-12-12T19:54:00.000Z",
-          "startEpochSeconds": 1797103800,
-          "endEpochSeconds": 1797105240,
-          "source": "bein_fr"
-        },
-        {
-          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797105240000:rugby : challenge cup - newcastle red bulls / castres",
-          "title": "Rugby : Challenge Cup - Newcastle Red Bulls / Castres",
-          "description": "",
-          "start": "2026-12-12T19:54:00.000Z",
-          "end": "2026-12-12T22:00:00.000Z",
-          "startEpochSeconds": 1797105240,
-          "endEpochSeconds": 1797112800,
-          "source": "bein_fr"
-        },
         {
           "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797112800000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -1873,6 +1763,66 @@
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "A4425E44-B004-4137-ACB4-458BA4D710F8:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -1881,86 +1831,6 @@
       "name": "beIN SPORTS MAX 7",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797048000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T12:00:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797076800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797076800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T12:00:00.000Z",
-          "end": "2026-12-12T14:24:00.000Z",
-          "startEpochSeconds": 1797076800,
-          "endEpochSeconds": 1797085440,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797085440000:football : bundesliga - cologne / leipzig",
-          "title": "Football : Bundesliga - Cologne / Leipzig",
-          "description": "",
-          "start": "2026-12-12T14:24:00.000Z",
-          "end": "2026-12-12T16:30:00.000Z",
-          "startEpochSeconds": 1797085440,
-          "endEpochSeconds": 1797093000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797093000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T16:30:00.000Z",
-          "end": "2026-12-12T19:55:00.000Z",
-          "startEpochSeconds": 1797093000,
-          "endEpochSeconds": 1797105300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797105300000:rugby : champions cup - cardiff rugby / bath",
-          "title": "Rugby : Champions Cup - Cardiff Rugby / Bath",
-          "description": "",
-          "start": "2026-12-12T19:55:00.000Z",
-          "end": "2026-12-12T22:00:00.000Z",
-          "startEpochSeconds": 1797105300,
-          "endEpochSeconds": 1797112800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797112800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T22:00:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797112800,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797120000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -2210,6 +2080,66 @@
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "9B4708C5-F5F0-452A-8157-4661C30FAE6A:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -2219,186 +2149,6 @@
       "region": "fr-fr",
       "programmes": [
         {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797032700000:bein zap",
-          "title": "beIN Zap",
-          "description": "",
-          "start": "2026-12-11T23:45:00.000Z",
-          "end": "2026-12-12T00:15:00.000Z",
-          "startEpochSeconds": 1797032700,
-          "endEpochSeconds": 1797034500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797051600000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T05:00:00.000Z",
-          "end": "2026-12-12T07:00:00.000Z",
-          "startEpochSeconds": 1797051600,
-          "endEpochSeconds": 1797058800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797058800000:basket-ball : ncaa - alabama / houston",
-          "title": "Basket-ball : NCAA - Alabama / Houston",
-          "description": "",
-          "start": "2026-12-12T07:00:00.000Z",
-          "end": "2026-12-12T08:45:00.000Z",
-          "startEpochSeconds": 1797058800,
-          "endEpochSeconds": 1797065100,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797065100000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T08:45:00.000Z",
-          "end": "2026-12-12T09:00:00.000Z",
-          "startEpochSeconds": 1797065100,
-          "endEpochSeconds": 1797066000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797066000000:rugby : champions cup - glasgow warriors / pau",
-          "title": "Rugby : Champions Cup - Glasgow Warriors / Pau",
-          "description": "",
-          "start": "2026-12-12T09:00:00.000Z",
-          "end": "2026-12-12T11:00:00.000Z",
-          "startEpochSeconds": 1797066000,
-          "endEpochSeconds": 1797073200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797073200000:rugby : champions cup - stade français paris / northampton saints",
-          "title": "Rugby : Champions Cup - Stade Français Paris / Northampton Saints",
-          "description": "",
-          "start": "2026-12-12T11:00:00.000Z",
-          "end": "2026-12-12T13:00:00.000Z",
-          "startEpochSeconds": 1797073200,
-          "endEpochSeconds": 1797080400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797080400000:entretien gabby williams",
-          "title": "Entretien Gabby Williams",
-          "description": "",
-          "start": "2026-12-12T13:00:00.000Z",
-          "end": "2026-12-12T13:30:00.000Z",
-          "startEpochSeconds": 1797080400,
-          "endEpochSeconds": 1797082200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797082200000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T13:30:00.000Z",
-          "end": "2026-12-12T13:45:00.000Z",
-          "startEpochSeconds": 1797082200,
-          "endEpochSeconds": 1797083100,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797083100000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T13:45:00.000Z",
-          "end": "2026-12-12T14:00:00.000Z",
-          "startEpochSeconds": 1797083100,
-          "endEpochSeconds": 1797084000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797084000000:europe arena",
-          "title": "Europe Arena",
-          "description": "",
-          "start": "2026-12-12T14:00:00.000Z",
-          "end": "2026-12-12T14:30:00.000Z",
-          "startEpochSeconds": 1797084000,
-          "endEpochSeconds": 1797085800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797085800000:football : bundesliga - multiplex",
-          "title": "Football : Bundesliga - Multiplex",
-          "description": "",
-          "start": "2026-12-12T14:30:00.000Z",
-          "end": "2026-12-12T16:30:00.000Z",
-          "startEpochSeconds": 1797085800,
-          "endEpochSeconds": 1797093000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797093000000:europe arena",
-          "title": "Europe Arena",
-          "description": "",
-          "start": "2026-12-12T16:30:00.000Z",
-          "end": "2026-12-12T16:45:00.000Z",
-          "startEpochSeconds": 1797093000,
-          "endEpochSeconds": 1797093900,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797093900000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T16:45:00.000Z",
-          "end": "2026-12-12T17:00:00.000Z",
-          "startEpochSeconds": 1797093900,
-          "endEpochSeconds": 1797094800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797094800000:nba extra",
-          "title": "NBA Extra",
-          "description": "",
-          "start": "2026-12-12T17:00:00.000Z",
-          "end": "2026-12-12T17:45:00.000Z",
-          "startEpochSeconds": 1797094800,
-          "endEpochSeconds": 1797097500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797097500000:handball : avant-match",
-          "title": "Handball : avant-match",
-          "description": "",
-          "start": "2026-12-12T17:45:00.000Z",
-          "end": "2026-12-12T18:00:00.000Z",
-          "startEpochSeconds": 1797097500,
-          "endEpochSeconds": 1797098400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797098400000:handball : daikin starligue - nîmes / toulouse",
-          "title": "Handball : Daikin StarLigue - Nîmes / Toulouse",
-          "description": "",
-          "start": "2026-12-12T18:00:00.000Z",
-          "end": "2026-12-12T19:45:00.000Z",
-          "startEpochSeconds": 1797098400,
-          "endEpochSeconds": 1797104700,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797104700000:volley-ball : alterna volstar - nice / saint-nazaire",
-          "title": "Volley-ball : Alterna VOLSTAR - Nice / Saint-Nazaire",
-          "description": "",
-          "start": "2026-12-12T19:45:00.000Z",
-          "end": "2026-12-12T21:45:00.000Z",
-          "startEpochSeconds": 1797104700,
-          "endEpochSeconds": 1797111900,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797111900000:handball : euro féminin - pays-bas / france",
-          "title": "Handball : Euro féminin - Pays-Bas / France",
-          "description": "",
-          "start": "2026-12-12T21:45:00.000Z",
-          "end": "2026-12-12T23:15:00.000Z",
-          "startEpochSeconds": 1797111900,
-          "endEpochSeconds": 1797117300,
-          "source": "bein_fr"
-        },
-        {
           "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797117300000:football américain : nfl - new england patriots / minnesota vikings",
           "title": "Football américain : NFL - New England Patriots / Minnesota Vikings",
           "description": "",
@@ -2406,16 +2156,6 @@
           "end": "2026-12-13T01:45:00.000Z",
           "startEpochSeconds": 1797117300,
           "endEpochSeconds": 1797126300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797126300000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-13T01:45:00.000Z",
-          "end": "2026-12-13T05:00:00.000Z",
-          "startEpochSeconds": 1797126300,
-          "endEpochSeconds": 1797138000,
           "source": "bein_fr"
         },
         {
@@ -3087,6 +2827,176 @@
           "startEpochSeconds": 1797462900,
           "endEpochSeconds": 1797468300,
           "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797468300000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T00:45:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z",
+          "startEpochSeconds": 1797468300,
+          "endEpochSeconds": 1797483600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797483600000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T05:00:00.000Z",
+          "end": "2026-12-17T07:00:00.000Z",
+          "startEpochSeconds": 1797483600,
+          "endEpochSeconds": 1797490800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797490800000:football américain : nfl - jacksonville jaguars / pittsburgh steelers",
+          "title": "Football américain : NFL - Jacksonville Jaguars / Pittsburgh Steelers",
+          "description": "",
+          "start": "2026-12-17T07:00:00.000Z",
+          "end": "2026-12-17T09:30:00.000Z",
+          "startEpochSeconds": 1797490800,
+          "endEpochSeconds": 1797499800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797499800000:handball : euro féminin - tour principal",
+          "title": "Handball : Euro féminin - Tour principal",
+          "description": "",
+          "start": "2026-12-17T09:30:00.000Z",
+          "end": "2026-12-17T11:00:00.000Z",
+          "startEpochSeconds": 1797499800,
+          "endEpochSeconds": 1797505200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797505200000:rugby : champions cup - racing 92 / gloucester",
+          "title": "Rugby : Champions Cup - Racing 92 / Gloucester",
+          "description": "",
+          "start": "2026-12-17T11:00:00.000Z",
+          "end": "2026-12-17T13:00:00.000Z",
+          "startEpochSeconds": 1797505200,
+          "endEpochSeconds": 1797512400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797512400000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T13:00:00.000Z",
+          "end": "2026-12-17T13:15:00.000Z",
+          "startEpochSeconds": 1797512400,
+          "endEpochSeconds": 1797513300,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797513300000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T13:15:00.000Z",
+          "end": "2026-12-17T13:30:00.000Z",
+          "startEpochSeconds": 1797513300,
+          "endEpochSeconds": 1797514200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797514200000:basket-ball : nba - boston celtics / washington wizards",
+          "title": "Basket-ball : NBA - Boston Celtics / Washington Wizards",
+          "description": "",
+          "start": "2026-12-17T13:30:00.000Z",
+          "end": "2026-12-17T15:15:00.000Z",
+          "startEpochSeconds": 1797514200,
+          "endEpochSeconds": 1797520500,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797520500000:basket-ball : nba - minnesota timberwolves / los angeles lakers",
+          "title": "Basket-ball : NBA - Minnesota Timberwolves / Los Angeles Lakers",
+          "description": "",
+          "start": "2026-12-17T15:15:00.000Z",
+          "end": "2026-12-17T17:00:00.000Z",
+          "startEpochSeconds": 1797520500,
+          "endEpochSeconds": 1797526800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797526800000:nba extra",
+          "title": "NBA Extra",
+          "description": "",
+          "start": "2026-12-17T17:00:00.000Z",
+          "end": "2026-12-17T17:45:00.000Z",
+          "startEpochSeconds": 1797526800,
+          "endEpochSeconds": 1797529500,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797529500000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T17:45:00.000Z",
+          "end": "2026-12-17T18:00:00.000Z",
+          "startEpochSeconds": 1797529500,
+          "endEpochSeconds": 1797530400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797530400000:bein zap",
+          "title": "beIN Zap",
+          "description": "",
+          "start": "2026-12-17T18:00:00.000Z",
+          "end": "2026-12-17T18:30:00.000Z",
+          "startEpochSeconds": 1797530400,
+          "endEpochSeconds": 1797532200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797532200000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T18:30:00.000Z",
+          "end": "2026-12-17T18:45:00.000Z",
+          "startEpochSeconds": 1797532200,
+          "endEpochSeconds": 1797533100,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797533100000:volley-ball : avant-match",
+          "title": "Volley-ball : Avant-match",
+          "description": "",
+          "start": "2026-12-17T18:45:00.000Z",
+          "end": "2026-12-17T19:00:00.000Z",
+          "startEpochSeconds": 1797533100,
+          "endEpochSeconds": 1797534000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797534000000:volley-ball : alterna volstar - toulouse / poitiers",
+          "title": "Volley-ball : Alterna VOLSTAR - Toulouse / Poitiers",
+          "description": "",
+          "start": "2026-12-17T19:00:00.000Z",
+          "end": "2026-12-17T21:30:00.000Z",
+          "startEpochSeconds": 1797534000,
+          "endEpochSeconds": 1797543000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797543000000:rugby : champions cup - lions / toulouse",
+          "title": "Rugby : Champions Cup - Lions / Toulouse",
+          "description": "",
+          "start": "2026-12-17T21:30:00.000Z",
+          "end": "2026-12-17T23:30:00.000Z",
+          "startEpochSeconds": 1797543000,
+          "endEpochSeconds": 1797550200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6DB008B8-66DA-423E-805D-616211D4B174:1797550200000:basket-ball : euroligue masculine - virtus bologne / lyon-villeurbanne",
+          "title": "Basket-ball : Euroligue masculine - Virtus Bologne / Lyon-Villeurbanne",
+          "description": "",
+          "start": "2026-12-17T23:30:00.000Z",
+          "end": "2026-12-18T01:30:00.000Z",
+          "startEpochSeconds": 1797550200,
+          "endEpochSeconds": 1797557400,
+          "source": "bein_fr"
         }
       ]
     },
@@ -3095,86 +3005,6 @@
       "name": "beIN SPORTS MAX 10",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797048000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T09:00:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797066000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797066000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T09:00:00.000Z",
-          "end": "2026-12-12T13:50:00.000Z",
-          "startEpochSeconds": 1797066000,
-          "endEpochSeconds": 1797083400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797083400000:handball : euro féminin - monténégro / espagne",
-          "title": "Handball : Euro féminin - Monténégro / Espagne",
-          "description": "",
-          "start": "2026-12-12T13:50:00.000Z",
-          "end": "2026-12-12T15:45:00.000Z",
-          "startEpochSeconds": 1797083400,
-          "endEpochSeconds": 1797090300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797090300000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T15:45:00.000Z",
-          "end": "2026-12-12T16:20:00.000Z",
-          "startEpochSeconds": 1797090300,
-          "endEpochSeconds": 1797092400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797092400000:handball : euro féminin - hongrie / roumanie",
-          "title": "Handball : Euro féminin - Hongrie / Roumanie",
-          "description": "",
-          "start": "2026-12-12T16:20:00.000Z",
-          "end": "2026-12-12T18:15:00.000Z",
-          "startEpochSeconds": 1797092400,
-          "endEpochSeconds": 1797099300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797099300000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T18:15:00.000Z",
-          "end": "2026-12-12T18:45:00.000Z",
-          "startEpochSeconds": 1797099300,
-          "endEpochSeconds": 1797101100,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797101100000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T18:45:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797101100,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797120000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -3404,6 +3234,66 @@
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "6F425028-14F0-4E38-B776-71A9DB3F3493:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -3413,216 +3303,6 @@
       "region": "fr-fr",
       "programmes": [
         {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797031800000:football : championnat du portugal - santa clara / fc porto",
-          "title": "Football : Championnat du Portugal - Santa Clara / FC Porto",
-          "description": "",
-          "start": "2026-12-11T23:30:00.000Z",
-          "end": "2026-12-12T01:30:00.000Z",
-          "startEpochSeconds": 1797031800,
-          "endEpochSeconds": 1797039000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797048900000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T04:15:00.000Z",
-          "end": "2026-12-12T04:30:00.000Z",
-          "startEpochSeconds": 1797048900,
-          "endEpochSeconds": 1797049800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797049800000:this is paris",
-          "title": "This is Paris",
-          "description": "",
-          "start": "2026-12-12T04:30:00.000Z",
-          "end": "2026-12-12T05:00:00.000Z",
-          "startEpochSeconds": 1797049800,
-          "endEpochSeconds": 1797051600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797051600000:football : süper lig - istanbul basaksehir / fenerbahçe",
-          "title": "Football : Süper Lig - Istanbul Basaksehir / Fenerbahçe",
-          "description": "",
-          "start": "2026-12-12T05:00:00.000Z",
-          "end": "2026-12-12T07:00:00.000Z",
-          "startEpochSeconds": 1797051600,
-          "endEpochSeconds": 1797058800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797058800000:terrains d'espoirs",
-          "title": "Terrains d'espoirs",
-          "description": "",
-          "start": "2026-12-12T07:00:00.000Z",
-          "end": "2026-12-12T07:30:00.000Z",
-          "startEpochSeconds": 1797058800,
-          "endEpochSeconds": 1797060600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797060600000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T07:30:00.000Z",
-          "end": "2026-12-12T07:45:00.000Z",
-          "startEpochSeconds": 1797060600,
-          "endEpochSeconds": 1797061500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797061500000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T07:45:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797061500,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797062400000:football : bundesliga - hambourg / schalke 04",
-          "title": "Football : Bundesliga - Hambourg / Schalke 04",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T10:00:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797069600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797069600000:football : ligue 2 bkt - nancy / clermont foot",
-          "title": "Football : Ligue 2 BKT - Nancy / Clermont Foot",
-          "description": "",
-          "start": "2026-12-12T10:00:00.000Z",
-          "end": "2026-12-12T12:00:00.000Z",
-          "startEpochSeconds": 1797069600,
-          "endEpochSeconds": 1797076800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797076800000:this is paris",
-          "title": "This is Paris",
-          "description": "",
-          "start": "2026-12-12T12:00:00.000Z",
-          "end": "2026-12-12T12:30:00.000Z",
-          "startEpochSeconds": 1797076800,
-          "endEpochSeconds": 1797078600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797078600000:avant-match ligue 2",
-          "title": "Avant-match Ligue 2",
-          "description": "",
-          "start": "2026-12-12T12:30:00.000Z",
-          "end": "2026-12-12T13:00:00.000Z",
-          "startEpochSeconds": 1797078600,
-          "endEpochSeconds": 1797080400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797080400000:football : ligue 2 bkt - pau / saint-etienne",
-          "title": "Football : Ligue 2 BKT - Pau / Saint-Etienne",
-          "description": "",
-          "start": "2026-12-12T13:00:00.000Z",
-          "end": "2026-12-12T15:00:00.000Z",
-          "startEpochSeconds": 1797080400,
-          "endEpochSeconds": 1797087600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797087600000:football : après-match ligue 2",
-          "title": "Football : après-match Ligue 2",
-          "description": "",
-          "start": "2026-12-12T15:00:00.000Z",
-          "end": "2026-12-12T15:30:00.000Z",
-          "startEpochSeconds": 1797087600,
-          "endEpochSeconds": 1797089400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797089400000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T15:30:00.000Z",
-          "end": "2026-12-12T15:45:00.000Z",
-          "startEpochSeconds": 1797089400,
-          "endEpochSeconds": 1797090300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797090300000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T15:45:00.000Z",
-          "end": "2026-12-12T16:00:00.000Z",
-          "startEpochSeconds": 1797090300,
-          "endEpochSeconds": 1797091200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797091200000:football : süper lig - eyüpspor / galatasaray",
-          "title": "Football : Süper Lig - Eyüpspor / Galatasaray",
-          "description": "",
-          "start": "2026-12-12T16:00:00.000Z",
-          "end": "2026-12-12T18:00:00.000Z",
-          "startEpochSeconds": 1797091200,
-          "endEpochSeconds": 1797098400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797098400000:ça se passe sur bein sports",
-          "title": "Ça se passe sur beIN SPORTS",
-          "description": "",
-          "start": "2026-12-12T18:00:00.000Z",
-          "end": "2026-12-12T18:15:00.000Z",
-          "startEpochSeconds": 1797098400,
-          "endEpochSeconds": 1797099300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797099300000:avant-match ligue 2",
-          "title": "Avant-match Ligue 2",
-          "description": "",
-          "start": "2026-12-12T18:15:00.000Z",
-          "end": "2026-12-12T19:00:00.000Z",
-          "startEpochSeconds": 1797099300,
-          "endEpochSeconds": 1797102000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797102000000:football : ligue 2 bkt - metz / reims",
-          "title": "Football : Ligue 2 BKT - Metz / Reims",
-          "description": "",
-          "start": "2026-12-12T19:00:00.000Z",
-          "end": "2026-12-12T21:00:00.000Z",
-          "startEpochSeconds": 1797102000,
-          "endEpochSeconds": 1797109200,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797109200000:football : après-match ligue 2",
-          "title": "Football : après-match Ligue 2",
-          "description": "",
-          "start": "2026-12-12T21:00:00.000Z",
-          "end": "2026-12-12T21:30:00.000Z",
-          "startEpochSeconds": 1797109200,
-          "endEpochSeconds": 1797111000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797111000000:football : bundesliga - borussia dortmund / augsbourg",
-          "title": "Football : Bundesliga - Borussia Dortmund / Augsbourg",
-          "description": "",
-          "start": "2026-12-12T21:30:00.000Z",
-          "end": "2026-12-12T23:30:00.000Z",
-          "startEpochSeconds": 1797111000,
-          "endEpochSeconds": 1797118200,
-          "source": "bein_fr"
-        },
-        {
           "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797118200000:football : ligue 2 bkt - red star / grenoble",
           "title": "Football : Ligue 2 BKT - Red Star / Grenoble",
           "description": "",
@@ -3630,26 +3310,6 @@
           "end": "2026-12-13T01:30:00.000Z",
           "startEpochSeconds": 1797118200,
           "endEpochSeconds": 1797125400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797125400000:football : ligue 2 bkt - nancy / clermont foot",
-          "title": "Football : Ligue 2 BKT - Nancy / Clermont Foot",
-          "description": "",
-          "start": "2026-12-13T01:30:00.000Z",
-          "end": "2026-12-13T03:30:00.000Z",
-          "startEpochSeconds": 1797125400,
-          "endEpochSeconds": 1797132600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797132600000:grand zap coupe du monde",
-          "title": "Grand Zap Coupe du monde",
-          "description": "",
-          "start": "2026-12-13T03:30:00.000Z",
-          "end": "2026-12-13T04:30:00.000Z",
-          "startEpochSeconds": 1797132600,
-          "endEpochSeconds": 1797136200,
           "source": "bein_fr"
         },
         {
@@ -4401,6 +4061,196 @@
           "startEpochSeconds": 1797458400,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797465600000:football : ligue 2 bkt - nancy / clermont foot",
+          "title": "Football : Ligue 2 BKT - Nancy / Clermont Foot",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T02:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797472800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797472800000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T02:00:00.000Z",
+          "end": "2026-12-17T02:15:00.000Z",
+          "startEpochSeconds": 1797472800,
+          "endEpochSeconds": 1797473700,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797473700000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T02:15:00.000Z",
+          "end": "2026-12-17T02:30:00.000Z",
+          "startEpochSeconds": 1797473700,
+          "endEpochSeconds": 1797474600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797474600000:basket-ball : nba - minnesota timberwolves / los angeles lakers",
+          "title": "Basket-ball : NBA - Minnesota Timberwolves / Los Angeles Lakers",
+          "description": "",
+          "start": "2026-12-17T02:30:00.000Z",
+          "end": "2026-12-17T05:15:00.000Z",
+          "startEpochSeconds": 1797474600,
+          "endEpochSeconds": 1797484500,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797484500000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T05:15:00.000Z",
+          "end": "2026-12-17T05:30:00.000Z",
+          "startEpochSeconds": 1797484500,
+          "endEpochSeconds": 1797485400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797485400000:salon vip",
+          "title": "Salon VIP",
+          "description": "",
+          "start": "2026-12-17T05:30:00.000Z",
+          "end": "2026-12-17T06:00:00.000Z",
+          "startEpochSeconds": 1797485400,
+          "endEpochSeconds": 1797487200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797487200000:football : bundesliga - cologne / leipzig",
+          "title": "Football : Bundesliga - Cologne / Leipzig",
+          "description": "",
+          "start": "2026-12-17T06:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797487200,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797494400000:bein zap",
+          "title": "beIN Zap",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T08:30:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797496200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797496200000:terrains d'espoirs",
+          "title": "Terrains d'espoirs",
+          "description": "",
+          "start": "2026-12-17T08:30:00.000Z",
+          "end": "2026-12-17T09:00:00.000Z",
+          "startEpochSeconds": 1797496200,
+          "endEpochSeconds": 1797498000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797498000000:football : ligue 2 bkt - pau / saint-etienne",
+          "title": "Football : Ligue 2 BKT - Pau / Saint-Etienne",
+          "description": "",
+          "start": "2026-12-17T09:00:00.000Z",
+          "end": "2026-12-17T11:00:00.000Z",
+          "startEpochSeconds": 1797498000,
+          "endEpochSeconds": 1797505200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797505200000:football : coupe de la ligue anglaise - liverpool / bournemouth",
+          "title": "Football : Coupe de la Ligue anglaise - Liverpool / Bournemouth",
+          "description": "",
+          "start": "2026-12-17T11:00:00.000Z",
+          "end": "2026-12-17T13:00:00.000Z",
+          "startEpochSeconds": 1797505200,
+          "endEpochSeconds": 1797512400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797512400000:football : bundesliga - borussia dortmund / augsbourg",
+          "title": "Football : Bundesliga - Borussia Dortmund / Augsbourg",
+          "description": "",
+          "start": "2026-12-17T13:00:00.000Z",
+          "end": "2026-12-17T15:00:00.000Z",
+          "startEpochSeconds": 1797512400,
+          "endEpochSeconds": 1797519600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797519600000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T15:00:00.000Z",
+          "end": "2026-12-17T15:15:00.000Z",
+          "startEpochSeconds": 1797519600,
+          "endEpochSeconds": 1797520500,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797520500000:ça se passe sur bein sports",
+          "title": "Ça se passe sur beIN SPORTS",
+          "description": "",
+          "start": "2026-12-17T15:15:00.000Z",
+          "end": "2026-12-17T15:30:00.000Z",
+          "startEpochSeconds": 1797520500,
+          "endEpochSeconds": 1797521400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797521400000:football : bundesliga - hoffenheim / bayern munich",
+          "title": "Football : Bundesliga - Hoffenheim / Bayern Munich",
+          "description": "",
+          "start": "2026-12-17T15:30:00.000Z",
+          "end": "2026-12-17T17:30:00.000Z",
+          "startEpochSeconds": 1797521400,
+          "endEpochSeconds": 1797528600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797528600000:this is paris",
+          "title": "This is Paris",
+          "description": "",
+          "start": "2026-12-17T17:30:00.000Z",
+          "end": "2026-12-17T18:00:00.000Z",
+          "startEpochSeconds": 1797528600,
+          "endEpochSeconds": 1797530400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797530400000:football : ligue 2 bkt - sochaux / montpellier",
+          "title": "Football : Ligue 2 BKT - Sochaux / Montpellier",
+          "description": "",
+          "start": "2026-12-17T18:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797530400,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797537600000:football : coupe de la ligue anglaise - fleetwood town / everton",
+          "title": "Football : Coupe de la Ligue anglaise - Fleetwood Town / Everton",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-17T22:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797544800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "1E886E98-3104-4D8E-A97F-734B23108E8A:1797544800000:football : bundesliga - hoffenheim / bayern munich",
+          "title": "Football : Bundesliga - Hoffenheim / Bayern Munich",
+          "description": "",
+          "start": "2026-12-17T22:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797544800,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -4409,116 +4259,6 @@
       "name": "beIN SPORTS MAX 6",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797053400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T05:30:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797053400,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T11:55:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797076500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797076500000:football : bundesliga 2 - hertha berlin / darmstadt 98",
-          "title": "Football : Bundesliga 2 - Hertha Berlin / Darmstadt 98",
-          "description": "",
-          "start": "2026-12-12T11:55:00.000Z",
-          "end": "2026-12-12T14:00:00.000Z",
-          "startEpochSeconds": 1797076500,
-          "endEpochSeconds": 1797084000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797084000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T14:00:00.000Z",
-          "end": "2026-12-12T14:24:00.000Z",
-          "startEpochSeconds": 1797084000,
-          "endEpochSeconds": 1797085440,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797085440000:football : bundesliga - borussia dortmund / augsbourg",
-          "title": "Football : Bundesliga - Borussia Dortmund / Augsbourg",
-          "description": "",
-          "start": "2026-12-12T14:24:00.000Z",
-          "end": "2026-12-12T16:30:00.000Z",
-          "startEpochSeconds": 1797085440,
-          "endEpochSeconds": 1797093000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797093000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T16:30:00.000Z",
-          "end": "2026-12-12T16:55:00.000Z",
-          "startEpochSeconds": 1797093000,
-          "endEpochSeconds": 1797094500,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797094500000:football : coupe intercontinentale de la fifa - palmeiras / mamelodi sundowns",
-          "title": "Football : Coupe intercontinentale de la FIFA - Palmeiras / Mamelodi Sundowns",
-          "description": "",
-          "start": "2026-12-12T16:55:00.000Z",
-          "end": "2026-12-12T19:00:00.000Z",
-          "startEpochSeconds": 1797094500,
-          "endEpochSeconds": 1797102000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797102000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T19:00:00.000Z",
-          "end": "2026-12-12T19:55:00.000Z",
-          "startEpochSeconds": 1797102000,
-          "endEpochSeconds": 1797105300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797105300000:rugby : champions cup - bristol bears / munster",
-          "title": "Rugby : Champions Cup - Bristol Bears / Munster",
-          "description": "",
-          "start": "2026-12-12T19:55:00.000Z",
-          "end": "2026-12-12T22:00:00.000Z",
-          "startEpochSeconds": 1797105300,
-          "endEpochSeconds": 1797112800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797112800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T22:00:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797112800,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797120000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -4768,6 +4508,66 @@
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "BBD26D71-897D-4799-87A1-A87120130D48:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -4776,106 +4576,6 @@
       "name": "beIN SPORTS MAX 4",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797048000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T12:53:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797079980,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797079980000:football : ligue 2 bkt - red star / grenoble",
-          "title": "Football : Ligue 2 BKT - Red Star / Grenoble",
-          "description": "",
-          "start": "2026-12-12T12:53:00.000Z",
-          "end": "2026-12-12T15:00:00.000Z",
-          "startEpochSeconds": 1797079980,
-          "endEpochSeconds": 1797087600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797087600000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T15:00:00.000Z",
-          "end": "2026-12-12T17:24:00.000Z",
-          "startEpochSeconds": 1797087600,
-          "endEpochSeconds": 1797096240,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797096240000:football : bundesliga - mönchengladbach / eintracht francfort",
-          "title": "Football : Bundesliga - Mönchengladbach / Eintracht Francfort",
-          "description": "",
-          "start": "2026-12-12T17:24:00.000Z",
-          "end": "2026-12-12T19:30:00.000Z",
-          "startEpochSeconds": 1797096240,
-          "endEpochSeconds": 1797103800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797103800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T19:30:00.000Z",
-          "end": "2026-12-12T20:25:00.000Z",
-          "startEpochSeconds": 1797103800,
-          "endEpochSeconds": 1797107100,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797107100000:football : championnat du portugal - gil vicente / sporting club portugal",
-          "title": "Football : Championnat du Portugal - Gil Vicente / Sporting Club Portugal",
-          "description": "",
-          "start": "2026-12-12T20:25:00.000Z",
-          "end": "2026-12-12T22:30:00.000Z",
-          "startEpochSeconds": 1797107100,
-          "endEpochSeconds": 1797114600,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797114600000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T22:30:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797114600,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797120000000:hockey sur glace : nhl - ottawa senators / edmonton oilers",
-          "title": "Hockey sur glace : NHL - Ottawa Senators / Edmonton Oilers",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T03:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797130800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797130800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T03:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797130800,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -5175,6 +4875,76 @@
           "startEpochSeconds": 1797456600,
           "endEpochSeconds": 1797465600,
           "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T19:35:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797536100,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797536100000:basket-ball : euroligue masculine - real madrid / valence",
+          "title": "Basket-ball : Euroligue masculine - Real Madrid / Valence",
+          "description": "",
+          "start": "2026-12-17T19:35:00.000Z",
+          "end": "2026-12-17T21:45:00.000Z",
+          "startEpochSeconds": 1797536100,
+          "endEpochSeconds": 1797543900,
+          "source": "bein_fr"
+        },
+        {
+          "id": "EF7E0369-CFD9-4607-9238-EC483E6D58A3:1797543900000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T21:45:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797543900,
+          "endEpochSeconds": 1797552000,
+          "source": "bein_fr"
         }
       ]
     },
@@ -5183,86 +4953,6 @@
       "name": "beIN SPORTS MAX 8",
       "region": "fr-fr",
       "programmes": [
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797048000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T04:00:00.000Z",
-          "end": "2026-12-12T08:00:00.000Z",
-          "startEpochSeconds": 1797048000,
-          "endEpochSeconds": 1797062400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797062400000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T08:00:00.000Z",
-          "end": "2026-12-12T12:00:00.000Z",
-          "startEpochSeconds": 1797062400,
-          "endEpochSeconds": 1797076800,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797076800000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T12:00:00.000Z",
-          "end": "2026-12-12T14:24:00.000Z",
-          "startEpochSeconds": 1797076800,
-          "endEpochSeconds": 1797085440,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797085440000:football : bundesliga - stuttgart / fc union berlin",
-          "title": "Football : Bundesliga - Stuttgart / FC Union Berlin",
-          "description": "",
-          "start": "2026-12-12T14:24:00.000Z",
-          "end": "2026-12-12T16:30:00.000Z",
-          "startEpochSeconds": 1797085440,
-          "endEpochSeconds": 1797093000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797093000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T16:30:00.000Z",
-          "end": "2026-12-12T18:50:00.000Z",
-          "startEpochSeconds": 1797093000,
-          "endEpochSeconds": 1797101400,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797101400000:handball : euro féminin - danemark / norvège",
-          "title": "Handball : Euro féminin - Danemark / Norvège",
-          "description": "",
-          "start": "2026-12-12T18:50:00.000Z",
-          "end": "2026-12-12T20:45:00.000Z",
-          "startEpochSeconds": 1797101400,
-          "endEpochSeconds": 1797108300,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797108300000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-12T20:45:00.000Z",
-          "end": "2026-12-13T00:00:00.000Z",
-          "startEpochSeconds": 1797108300,
-          "endEpochSeconds": 1797120000,
-          "source": "bein_fr"
-        },
-        {
-          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797120000000:bein sports, le plus grand des spectacles",
-          "title": "beIN SPORTS, le plus grand des spectacles",
-          "description": "",
-          "start": "2026-12-13T00:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z",
-          "startEpochSeconds": 1797120000,
-          "endEpochSeconds": 1797134400,
-          "source": "bein_fr"
-        },
         {
           "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797134400000:bein sports, le plus grand des spectacles",
           "title": "beIN SPORTS, le plus grand des spectacles",
@@ -5501,6 +5191,66 @@
           "end": "2026-12-17T00:00:00.000Z",
           "startEpochSeconds": 1797451200,
           "endEpochSeconds": 1797465600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797465600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T00:00:00.000Z",
+          "end": "2026-12-17T04:00:00.000Z",
+          "startEpochSeconds": 1797465600,
+          "endEpochSeconds": 1797480000,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797480000000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T08:00:00.000Z",
+          "startEpochSeconds": 1797480000,
+          "endEpochSeconds": 1797494400,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797494400000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T08:00:00.000Z",
+          "end": "2026-12-17T12:00:00.000Z",
+          "startEpochSeconds": 1797494400,
+          "endEpochSeconds": 1797508800,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797508800000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T12:00:00.000Z",
+          "end": "2026-12-17T16:00:00.000Z",
+          "startEpochSeconds": 1797508800,
+          "endEpochSeconds": 1797523200,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797523200000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T16:00:00.000Z",
+          "end": "2026-12-17T20:00:00.000Z",
+          "startEpochSeconds": 1797523200,
+          "endEpochSeconds": 1797537600,
+          "source": "bein_fr"
+        },
+        {
+          "id": "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A:1797537600000:bein sports, le plus grand des spectacles",
+          "title": "beIN SPORTS, le plus grand des spectacles",
+          "description": "",
+          "start": "2026-12-17T20:00:00.000Z",
+          "end": "2026-12-18T00:00:00.000Z",
+          "startEpochSeconds": 1797537600,
+          "endEpochSeconds": 1797552000,
           "source": "bein_fr"
         }
       ]
