@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-25T13:49:36.000Z",
+  "generatedAt": "2026-12-25T22:59:11.000Z",
   "diagnostic": false,
   "window": {
-    "from": "2026-12-25T11:49:36.000Z",
-    "to": "2026-12-27T05:49:36.000Z",
+    "from": "2026-12-25T20:59:11.000Z",
+    "to": "2026-12-27T14:59:11.000Z",
     "maxPerChannel": 80
   },
   "totals": {
     "channels": 200,
-    "programmes": 7407
+    "programmes": 7249
   },
   "providers": [
     {
@@ -52,16 +52,16 @@
       "providerName": "beIN SPORTS MENA",
       "file": "data/source-feeds/bein_mena.json",
       "channels": 40,
-      "programmes": 2704,
+      "programmes": 2692,
       "publishedChannels": 30,
-      "publishedProgrammes": 1863,
+      "publishedProgrammes": 1850,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
         "title": 0,
         "time": 0,
         "range": 0,
-        "duration": 1
+        "duration": 2
       },
       "error": null
     },
@@ -106,9 +106,9 @@
       "providerName": "DAZN",
       "file": "data/review/dazn_unclassified.json",
       "channels": 98,
-      "programmes": 7226,
+      "programmes": 6360,
       "publishedChannels": 11,
-      "publishedProgrammes": 534,
+      "publishedProgrammes": 459,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -124,9 +124,9 @@
       "providerName": "elCinema Arabic TV Guide",
       "file": "data/review/elcinema_ar_unclassified.json",
       "channels": 100,
-      "programmes": 3457,
+      "programmes": 3392,
       "publishedChannels": 21,
-      "publishedProgrammes": 878,
+      "publishedProgrammes": 905,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -142,9 +142,9 @@
       "providerName": "Golf Channel US",
       "file": "data/review/golfchannel_us_unclassified.json",
       "channels": 1,
-      "programmes": 18,
+      "programmes": 19,
       "publishedChannels": 1,
-      "publishedProgrammes": 18,
+      "publishedProgrammes": 19,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -178,9 +178,9 @@
       "providerName": "Sky Sports UK",
       "file": "data/review/sky_uk_unclassified.json",
       "channels": 21,
-      "programmes": 2641,
+      "programmes": 2622,
       "publishedChannels": 21,
-      "publishedProgrammes": 2641,
+      "publishedProgrammes": 2622,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -196,9 +196,9 @@
       "providerName": "SNRT Morocco",
       "file": "data/source-feeds/snrt_ma.json",
       "channels": 7,
-      "programmes": 1800,
+      "programmes": 1916,
       "publishedChannels": 7,
-      "publishedProgrammes": 1770,
+      "publishedProgrammes": 1886,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -214,9 +214,9 @@
       "providerName": "SuperSport",
       "file": "data/review/supersport_unclassified.json",
       "channels": 62,
-      "programmes": 9512,
+      "programmes": 6644,
       "publishedChannels": 17,
-      "publishedProgrammes": 2762,
+      "publishedProgrammes": 1918,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -2424,44 +2424,16 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1325",
+        "key": "elcinema:1193",
         "provider": "elcinema",
-        "name": "BEIN MOVIES FAMILY",
+        "name": "Al Nahar TV",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1395",
+        "key": "elcinema:1296",
         "provider": "elcinema",
-        "name": "OSN TV Crime",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1211",
-        "provider": "elcinema",
-        "name": "OSN TV Movies Action",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1393",
-        "provider": "elcinema",
-        "name": "OSN TV One",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1392",
-        "provider": "elcinema",
-        "name": "OSN TV Movies Family",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1257",
-        "provider": "elcinema",
-        "name": "OSN TV Comedy",
+        "name": "MTV",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2473,9 +2445,30 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1399",
+        "key": "elcinema:1168",
         "provider": "elcinema",
-        "name": "MBC Masr Drama",
+        "name": "LBCI",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1390",
+        "provider": "elcinema",
+        "name": "OSN TV Yahala Bil Arabi",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1188",
+        "provider": "elcinema",
+        "name": "Sharjah TV",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1330",
+        "provider": "elcinema",
+        "name": "Star Action",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2525,13 +2518,6 @@
         "key": "elcinema:1373",
         "provider": "elcinema",
         "name": "Mix ONE",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1193",
-        "provider": "elcinema",
-        "name": "Al Nahar TV",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2704,9 +2690,23 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1325",
+        "provider": "elcinema",
+        "name": "BEIN MOVIES FAMILY",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1212",
         "provider": "elcinema",
         "name": "Star Movies",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1399",
+        "provider": "elcinema",
+        "name": "MBC Masr Drama",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2728,6 +2728,13 @@
         "key": "elcinema:1382",
         "provider": "elcinema",
         "name": "Alaraby TV 2",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1392",
+        "provider": "elcinema",
+        "name": "OSN TV Movies Family",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2760,6 +2767,13 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1395",
+        "provider": "elcinema",
+        "name": "OSN TV Crime",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1349",
         "provider": "elcinema",
         "name": "Iraqia TV",
@@ -2788,13 +2802,6 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1330",
-        "provider": "elcinema",
-        "name": "Star Action",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1329",
         "provider": "elcinema",
         "name": "Star World",
@@ -2819,20 +2826,6 @@
         "key": "elcinema:1371",
         "provider": "elcinema",
         "name": "Mix Bel Araby",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1168",
-        "provider": "elcinema",
-        "name": "LBCI",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1390",
-        "provider": "elcinema",
-        "name": "OSN TV Yahala Bil Arabi",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2875,6 +2868,20 @@
         "key": "elcinema:1298",
         "provider": "elcinema",
         "name": "Amman",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1211",
+        "provider": "elcinema",
+        "name": "OSN TV Movies Action",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1393",
+        "provider": "elcinema",
+        "name": "OSN TV One",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2942,9 +2949,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1296",
+        "key": "elcinema:1257",
         "provider": "elcinema",
-        "name": "MTV",
+        "name": "OSN TV Comedy",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2952,13 +2959,6 @@
         "key": "elcinema:1283",
         "provider": "elcinema",
         "name": "Dubai Zaman",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1188",
-        "provider": "elcinema",
-        "name": "Sharjah TV",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4447,128 +4447,9 @@
         "candidates": []
       },
       {
-        "key": "supersport:acta",
-        "provider": "supersport",
-        "name": "SuperSport Action Africa",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:afr2",
-        "provider": "supersport",
-        "name": "SuperSport Africa 2",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:afrsa",
-        "provider": "supersport",
-        "name": "SuperSport Africa SA",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:blta",
-        "provider": "supersport",
-        "name": "SuperSport Blitz Africa",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:epln",
-        "provider": "supersport",
-        "name": "SuperSport Premier League Nigeria",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:evsa",
-        "provider": "supersport",
-        "name": "SuperSport Events SA",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "supersport:extr2",
         "provider": "supersport",
         "name": "SuperSport Extra 2",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:ftba",
-        "provider": "supersport",
-        "name": "SuperSport Football Africa",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:ftpa",
-        "provider": "supersport",
-        "name": "SuperSport Football Plus Africa",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:ftpc",
-        "provider": "supersport",
-        "name": "Football Plus Canal+",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:ftpn",
-        "provider": "supersport",
-        "name": "SuperSport Football Plus Nigeria",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:gaf2",
-        "provider": "supersport",
-        "name": "SuperSport GOtv Africa 2",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:gftb",
-        "provider": "supersport",
-        "name": "SuperSport GOtv Football",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:gftp",
-        "provider": "supersport",
-        "name": "SuperSport GOtv Football Plus",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:glig",
-        "provider": "supersport",
-        "name": "SuperSport GOtv LaLiga",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:liga",
-        "provider": "supersport",
-        "name": "SuperSport LaLiga Africa",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:lign",
-        "provider": "supersport",
-        "name": "SuperSport LaLiga Nigeria",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:mspa",
-        "provider": "supersport",
-        "name": "SuperSport Motorsport Africa",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4622,44 +4503,30 @@
         "candidates": []
       },
       {
-        "key": "supersport:ssm3",
+        "key": "supersport:acta",
         "provider": "supersport",
-        "name": "Maximo 3",
+        "name": "SuperSport Action Africa",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "supersport:ssp1",
+        "key": "supersport:glig",
         "provider": "supersport",
-        "name": "SuperSport Play",
+        "name": "SuperSport GOtv LaLiga",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "supersport:sswa",
+        "key": "supersport:liga",
         "provider": "supersport",
-        "name": "SuperSport Swahili",
+        "name": "SuperSport LaLiga Africa",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "supersport:vr2",
+        "key": "supersport:lign",
         "provider": "supersport",
-        "name": "SuperSport Variety 2",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:sch",
-        "provider": "supersport",
-        "name": "SuperSport Schools",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "supersport:gola",
-        "provider": "supersport",
-        "name": "SuperSport Golf Africa",
+        "name": "SuperSport LaLiga Nigeria",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4671,9 +4538,58 @@
         "candidates": []
       },
       {
-        "key": "supersport:cria",
+        "key": "supersport:ssm3",
         "provider": "supersport",
-        "name": "SuperSport Cricket Africa",
+        "name": "Maximo 3",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:wwe",
+        "provider": "supersport",
+        "name": "WWE Channel",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:afrsa",
+        "provider": "supersport",
+        "name": "SuperSport Africa SA",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:blta",
+        "provider": "supersport",
+        "name": "SuperSport Blitz Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:tena",
+        "provider": "supersport",
+        "name": "SuperSport Tennis Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:ftba",
+        "provider": "supersport",
+        "name": "SuperSport Football Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:gftb",
+        "provider": "supersport",
+        "name": "SuperSport GOtv Football",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:sch",
+        "provider": "supersport",
+        "name": "SuperSport Schools",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4685,6 +4601,41 @@
         "candidates": []
       },
       {
+        "key": "supersport:epln",
+        "provider": "supersport",
+        "name": "SuperSport Premier League Nigeria",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:extr",
+        "provider": "supersport",
+        "name": "SuperSport Extra",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:ftpa",
+        "provider": "supersport",
+        "name": "SuperSport Football Plus Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:ftpc",
+        "provider": "supersport",
+        "name": "Football Plus Canal+",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:ftpn",
+        "provider": "supersport",
+        "name": "SuperSport Football Plus Nigeria",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "supersport:gepl",
         "provider": "supersport",
         "name": "SuperSport GOtv Premier League",
@@ -4692,16 +4643,23 @@
         "candidates": []
       },
       {
-        "key": "supersport:gsda",
+        "key": "supersport:gftp",
         "provider": "supersport",
-        "name": "SuperSport Grandstand Africa",
+        "name": "SuperSport GOtv Football Plus",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "supersport:afr1",
+        "key": "supersport:sswa",
         "provider": "supersport",
-        "name": "SuperSport Africa ROA",
+        "name": "SuperSport Swahili",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:gola",
+        "provider": "supersport",
+        "name": "SuperSport Golf Africa",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4713,9 +4671,44 @@
         "candidates": []
       },
       {
-        "key": "supersport:extr",
+        "key": "supersport:mspa",
         "provider": "supersport",
-        "name": "SuperSport Extra",
+        "name": "SuperSport Motorsport Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:cria",
+        "provider": "supersport",
+        "name": "SuperSport Cricket Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:gsda",
+        "provider": "supersport",
+        "name": "SuperSport Grandstand Africa",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:ssp1",
+        "provider": "supersport",
+        "name": "SuperSport Play",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:afr1",
+        "provider": "supersport",
+        "name": "SuperSport Africa ROA",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:evsa",
+        "provider": "supersport",
+        "name": "SuperSport Events SA",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4734,16 +4727,23 @@
         "candidates": []
       },
       {
-        "key": "supersport:tena",
+        "key": "supersport:afr2",
         "provider": "supersport",
-        "name": "SuperSport Tennis Africa",
+        "name": "SuperSport Africa 2",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "supersport:wwe",
+        "key": "supersport:gaf2",
         "provider": "supersport",
-        "name": "WWE Channel",
+        "name": "SuperSport GOtv Africa 2",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:vr2",
+        "provider": "supersport",
+        "name": "SuperSport Variety 2",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4770,6 +4770,6 @@
     "title": 0,
     "time": 0,
     "range": 0,
-    "duration": 31
+    "duration": 32
   }
 }
