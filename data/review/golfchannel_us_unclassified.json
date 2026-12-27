@@ -5,11 +5,11 @@
   "sourceUrl": "https://www.golfchannel.com/watch/on-air-schedule",
   "region": "US",
   "timezone": "America/New_York",
-  "generatedAt": "2026-12-27T13:17:51.742Z",
+  "generatedAt": "2026-12-27T22:21:10.015Z",
   "coverage": {
     "daysRequested": 2,
     "channelsFound": 1,
-    "programmesFound": 19,
+    "programmesFound": 20,
     "successfulRequests": 1,
     "failedRequests": 0
   },
@@ -20,19 +20,6 @@
       "region": "US",
       "canonicalChannelId": "",
       "programmes": [
-        {
-          "id": "e3f664f1679f9427e4bfdec1",
-          "title": "2026: Texas Children&#x27;s Houston Open, Final Round",
-          "description": "",
-          "start": "2026-12-27T14:00:00.000Z",
-          "end": "2026-12-27T15:00:00.000Z",
-          "startEpochSeconds": 1798380000,
-          "endEpochSeconds": 1798383600,
-          "source": "golfchannel",
-          "sourceChannelId": "golfchannel",
-          "sourceUrl": "https://www.golfchannel.com/watch/on-air-schedule",
-          "sourceTimezone": "America/New_York"
-        },
         {
           "id": "18adb169aedf927a13585fdc",
           "title": "Ben Crenshaw vs. Jack Nicklaus",
@@ -255,13 +242,39 @@
           "sourceTimezone": "America/New_York"
         },
         {
-          "id": "07849891ec40978d40affbb7",
+          "id": "191268bfa7bb75017e3e55ea",
           "title": "Nick Price vs. Payne Stewart",
           "description": "",
           "start": "2026-12-30T08:00:00.000Z",
-          "end": "2026-12-30T09:00:00.000Z",
+          "end": "2026-12-30T09:30:00.000Z",
           "startEpochSeconds": 1798617600,
-          "endEpochSeconds": 1798621200,
+          "endEpochSeconds": 1798623000,
+          "source": "golfchannel",
+          "sourceChannelId": "golfchannel",
+          "sourceUrl": "https://www.golfchannel.com/watch/on-air-schedule",
+          "sourceTimezone": "America/New_York"
+        },
+        {
+          "id": "bfb83cfdda97fc99cd890195",
+          "title": "Jack Nicklaus vs. Gary Player at Sunningdale",
+          "description": "",
+          "start": "2026-12-30T09:30:00.000Z",
+          "end": "2026-12-30T11:00:00.000Z",
+          "startEpochSeconds": 1798623000,
+          "endEpochSeconds": 1798628400,
+          "source": "golfchannel",
+          "sourceChannelId": "golfchannel",
+          "sourceUrl": "https://www.golfchannel.com/watch/on-air-schedule",
+          "sourceTimezone": "America/New_York"
+        },
+        {
+          "id": "c9529da9174e2bc41cff6f90",
+          "title": "Masters Highlights",
+          "description": "",
+          "start": "2026-12-30T11:00:00.000Z",
+          "end": "2026-12-30T12:00:00.000Z",
+          "startEpochSeconds": 1798628400,
+          "endEpochSeconds": 1798632000,
           "source": "golfchannel",
           "sourceChannelId": "golfchannel",
           "sourceUrl": "https://www.golfchannel.com/watch/on-air-schedule",
