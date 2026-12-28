@@ -6,11 +6,11 @@
   "apiBase": "https://www.beinsports.com/api/opta",
   "region": "en-us",
   "timezone": "UTC",
-  "generatedAt": "2026-12-28T06:21:58.585Z",
+  "generatedAt": "2026-12-28T22:27:38.139Z",
   "coverage": {
     "daysRequested": 5,
     "channelsFound": 13,
-    "programmesFound": 993,
+    "programmesFound": 994,
     "successfulRequests": 65,
     "failedRequests": 0
   },
@@ -4440,18 +4440,28 @@
           "title": "SIGN OFF",
           "description": "",
           "start": "2026-12-28T11:00:00.000Z",
-          "end": "2026-12-28T15:00:00.000Z",
+          "end": "2026-12-28T14:55:00.000Z",
           "startEpochSeconds": 1798455600,
-          "endEpochSeconds": 1798470000,
+          "endEpochSeconds": 1798469700,
           "source": "bein_us"
         },
         {
-          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1798470000000:sign off",
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1798469700000:globe soccer awards 2026",
+          "title": "Globe Soccer Awards 2026",
+          "description": "",
+          "start": "2026-12-28T14:55:00.000Z",
+          "end": "2026-12-28T17:00:00.000Z",
+          "startEpochSeconds": 1798469700,
+          "endEpochSeconds": 1798477200,
+          "source": "bein_us"
+        },
+        {
+          "id": "A5A48DB1-C00B-4DB9-9FC6-5E5F25C18830:1798477200000:sign off",
           "title": "SIGN OFF",
           "description": "",
-          "start": "2026-12-28T15:00:00.000Z",
+          "start": "2026-12-28T17:00:00.000Z",
           "end": "2026-12-28T19:00:00.000Z",
-          "startEpochSeconds": 1798470000,
+          "startEpochSeconds": 1798477200,
           "endEpochSeconds": 1798484400,
           "source": "bein_us"
         },
