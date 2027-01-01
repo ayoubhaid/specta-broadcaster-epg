@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-01T06:56:10.000Z",
+  "generatedAt": "2027-01-01T19:55:02.000Z",
   "diagnostic": false,
   "window": {
-    "from": "2027-01-01T04:56:10.000Z",
-    "to": "2027-01-02T22:56:10.000Z",
+    "from": "2027-01-01T17:55:02.000Z",
+    "to": "2027-01-03T11:55:02.000Z",
     "maxPerChannel": 80
   },
   "totals": {
     "channels": 199,
-    "programmes": 7635
+    "programmes": 7389
   },
   "providers": [
     {
@@ -52,9 +52,9 @@
       "providerName": "beIN SPORTS MENA",
       "file": "data/source-feeds/bein_mena.json",
       "channels": 40,
-      "programmes": 2672,
+      "programmes": 2676,
       "publishedChannels": 30,
-      "publishedProgrammes": 1829,
+      "publishedProgrammes": 1833,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -106,9 +106,9 @@
       "providerName": "DAZN",
       "file": "data/review/dazn_unclassified.json",
       "channels": 97,
-      "programmes": 7729,
+      "programmes": 6414,
       "publishedChannels": 11,
-      "publishedProgrammes": 612,
+      "publishedProgrammes": 505,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -123,10 +123,10 @@
       "provider": "elcinema",
       "providerName": "elCinema Arabic TV Guide",
       "file": "data/review/elcinema_ar_unclassified.json",
-      "channels": 102,
-      "programmes": 3511,
+      "channels": 100,
+      "programmes": 3372,
       "publishedChannels": 20,
-      "publishedProgrammes": 787,
+      "publishedProgrammes": 742,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -142,9 +142,9 @@
       "providerName": "Golf Channel US",
       "file": "data/review/golfchannel_us_unclassified.json",
       "channels": 1,
-      "programmes": 20,
+      "programmes": 19,
       "publishedChannels": 1,
-      "publishedProgrammes": 20,
+      "publishedProgrammes": 19,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -178,9 +178,9 @@
       "providerName": "Sky Sports UK",
       "file": "data/review/sky_uk_unclassified.json",
       "channels": 21,
-      "programmes": 2502,
+      "programmes": 2514,
       "publishedChannels": 21,
-      "publishedProgrammes": 2502,
+      "publishedProgrammes": 2514,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -213,10 +213,10 @@
       "provider": "supersport",
       "providerName": "SuperSport",
       "file": "data/review/supersport_unclassified.json",
-      "channels": 58,
-      "programmes": 8692,
+      "channels": 59,
+      "programmes": 8698,
       "publishedChannels": 17,
-      "publishedProgrammes": 2576,
+      "publishedProgrammes": 2574,
       "autoResolved": 0,
       "rejected": {
         "row": 0,
@@ -2410,23 +2410,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1212",
+        "key": "elcinema:1322",
         "provider": "elcinema",
-        "name": "Star Movies",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1366",
-        "provider": "elcinema",
-        "name": "Thikrayat Tv",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1405",
-        "provider": "elcinema",
-        "name": "One Drama",
+        "name": "BEIN MOVIES PREMIERE",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2438,37 +2424,51 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1304",
+        "key": "elcinema:1330",
         "provider": "elcinema",
-        "name": "Nessma",
+        "name": "Star Action",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1394",
+        "key": "elcinema:1242",
         "provider": "elcinema",
-        "name": "OSN TV Showcase",
+        "name": "Network Arabic",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1328",
+        "key": "elcinema:1156",
         "provider": "elcinema",
-        "name": "beIN Series HD 2",
+        "name": "Nile Drama",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1257",
+        "key": "elcinema:1127",
         "provider": "elcinema",
-        "name": "OSN TV Comedy",
+        "name": "MBC",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1301",
+        "key": "elcinema:1264",
         "provider": "elcinema",
-        "name": "Alsumaria",
+        "name": "Al Dafrah",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1349",
+        "provider": "elcinema",
+        "name": "Iraqia TV",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1371",
+        "provider": "elcinema",
+        "name": "Mix Bel Araby",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2508,6 +2508,13 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1366",
+        "provider": "elcinema",
+        "name": "Thikrayat Tv",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1373",
         "provider": "elcinema",
         "name": "Mix ONE",
@@ -2529,6 +2536,13 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1301",
+        "provider": "elcinema",
+        "name": "Alsumaria",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1252",
         "provider": "elcinema",
         "name": "Al Kahera Wal Nas TV 2",
@@ -2536,9 +2550,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1322",
+        "key": "elcinema:1328",
         "provider": "elcinema",
-        "name": "BEIN MOVIES PREMIERE",
+        "name": "beIN Series HD 2",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2655,13 +2669,6 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1264",
-        "provider": "elcinema",
-        "name": "Al Dafrah",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1309",
         "provider": "elcinema",
         "name": "beIN Drama",
@@ -2690,9 +2697,23 @@
         "candidates": []
       },
       {
+        "key": "elcinema:1212",
+        "provider": "elcinema",
+        "name": "Star Movies",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
         "key": "elcinema:1399",
         "provider": "elcinema",
         "name": "MBC Masr Drama",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1394",
+        "provider": "elcinema",
+        "name": "OSN TV Showcase",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2707,6 +2728,13 @@
         "key": "elcinema:1382",
         "provider": "elcinema",
         "name": "Alaraby TV 2",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "elcinema:1405",
+        "provider": "elcinema",
+        "name": "One Drama",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2732,23 +2760,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1156",
-        "provider": "elcinema",
-        "name": "Nile Drama",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1198",
         "provider": "elcinema",
         "name": "CBC",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1349",
-        "provider": "elcinema",
-        "name": "Iraqia TV",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2760,30 +2774,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1242",
-        "provider": "elcinema",
-        "name": "Network Arabic",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
         "key": "elcinema:1299",
         "provider": "elcinema",
         "name": "Roya",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1404",
-        "provider": "elcinema",
-        "name": "One Movies",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1330",
-        "provider": "elcinema",
-        "name": "Star Action",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2812,13 +2805,6 @@
         "key": "elcinema:1168",
         "provider": "elcinema",
         "name": "LBCI",
-        "reason": "unmapped",
-        "candidates": []
-      },
-      {
-        "key": "elcinema:1371",
-        "provider": "elcinema",
-        "name": "Mix Bel Araby",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2886,16 +2872,16 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1127",
+        "key": "elcinema:1297",
         "provider": "elcinema",
-        "name": "MBC",
+        "name": "SBC",
         "reason": "unmapped",
         "candidates": []
       },
       {
-        "key": "elcinema:1297",
+        "key": "elcinema:1304",
         "provider": "elcinema",
-        "name": "SBC",
+        "name": "Nessma",
         "reason": "unmapped",
         "candidates": []
       },
@@ -2949,9 +2935,9 @@
         "candidates": []
       },
       {
-        "key": "elcinema:1355",
+        "key": "elcinema:1257",
         "provider": "elcinema",
-        "name": "Mix",
+        "name": "OSN TV Comedy",
         "reason": "unmapped",
         "candidates": []
       },
@@ -4723,6 +4709,13 @@
         "key": "supersport:wwe",
         "provider": "supersport",
         "name": "WWE Channel",
+        "reason": "unmapped",
+        "candidates": []
+      },
+      {
+        "key": "supersport:dock",
+        "provider": "supersport",
+        "name": "DOCKSTAR",
         "reason": "unmapped",
         "candidates": []
       },
